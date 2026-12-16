@@ -59,9 +59,10 @@ function card(j, isFlagSec) {
     '<div class="rfrow ' + sev + '"><span class="rflab">' + (sev === "high" ? "▲ ALTA" : sev === "mid" ? "△ MEDIA" : "· BAJA") +
     " · " + esc(label) + '</span><span class="rfwhy">' + esc(why) + "</span></div>").join("");
   const senior = /senior|\bsr\b|lead|principal|staff/i.test(j.title) ? "SENIOR" : /junior|\bjr\b|trainee|entry/i.test(j.title) ? "JUNIOR" : "";
+  const langTag = (j.lang === "es" ? "" : " · " + (j.lang || "").toUpperCase());
   return '<article class="card' + (isFlagSec && (j.flags || []).length ? " flagwrap" + sevCls : "") + '">' +
     '<div class="top"><span class="badge' + (j.mx ? "" : " intl") + '">' + esc(j.source.split("+")[0].toUpperCase()) + (j.mx ? "" : " · INTL") +
-    '</span><span class="date">' + dateLabel(j) + (j.isUrgent ? " · URGENTE" : "") + "</span></div>" +
+    '</span><span class="date">' + dateLabel(j) + (j.isUrgent ? " · URGENTE" : "") + langTag + "</span></div>" +
     '<div class="title">' + esc(j.title) + "</div>" +
     '<div class="co">' + esc(j.company) + ' <span class="loc">· ' + esc(j.location) + (j.remote ? " · REMOTE" : "") + (senior ? " · " + senior : "") + "</span></div>" +
     salaryLabel(j) +
@@ -77,22 +78,28 @@ function render() {
   const list = JOBS.filter(match).sort(sortFn);
   document.getElementById("grid").innerHTML = list.length
     ? list.map((j) => card(j, false)).join("") : '<div class="empty">sin resultados con estos filtros</div>';
+  const rems = JOBS.filter((j) => match(j) && j.remote).sort((a, b) => (b.remoteOpen === true) - (a.remoteOpen === true) || (b.postedAt || "").localeCompare(a.postedAt || ""));
+  document.getElementById("remgrid").innerHTML = rems.length
+    ? rems.map((j) => card(j, false)).join("") : '<div class="empty">—</div>';
   const flagged = JOBS.filter((j) => match(j) && (j.flags || []).length).sort((a, b) => b.flagScore - a.flagScore);
   document.getElementById("rfgrid").innerHTML = flagged.map((j) => card(j, true)).join("") || '<div class="empty">—</div>';
   document.getElementById("c-ofertas").textContent = list.length + " de " + JOBS.length + " visibles";
+  document.getElementById("c-rem").textContent = rems.length + " remotas (aplicables desde MX: " + JOBS.filter((j) => j.remoteOpen).length + " LATAM/INTL + nacionales)";
   document.getElementById("c-flags").textContent = flagged.length + " ofertas con señales (en la vista actual)";
 }
 
+const intlRem = JOBS.filter((j) => j.remote && (j.remoteOpen || !j.mx || j.lang !== "es"));
+document.getElementById("n-rem").textContent = "(" + intlRem.length + ")";
 // header stats
 document.getElementById("n-ofertas").textContent = "(" + JOBS.length + ")";
 document.getElementById("n-flags").textContent = "(" + JOBS.filter((j) => (j.flags || []).length).length + ")";
 document.getElementById("stats").innerHTML = [
   [JOBS.length, "OFERTAS"],
-  [JOBS.filter((j) => j.mx).length, "COBERTURA MX"],
+  [JOBS.filter((j) => j.mx).length, "MX / LATAM APLICABLES"],
+  [JOBS.filter((j) => j.remote).length, "REMOTAS (EN+ES)"],
   [JOBS.filter((j) => j.salary).length, "CON SUELDO"],
   [JOBS.filter((j) => (j.stack || []).includes("KMP") || (j.stack || []).includes("Compose Multiplatform")).length, "KMP / COMPOSE MP"],
   [JOBS.filter((j) => (j.flags || []).length).length, "CON RED FLAGS"],
-  [JOBS.filter((j) => j.remote).length, "REMOTE"],
 ].map(([n, l]) => '<div class="stat"><div class="n">' + n + '</div><div class="l">' + l + "</div></div>").join("");
 [...new Set(JOBS.map((j) => j.source.split("+")[0]))].forEach((s) =>
   document.getElementById("src").insertAdjacentHTML("beforeend", "<option>" + esc(s) + "</option>"));

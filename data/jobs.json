@@ -37,7 +37,9 @@
     "Marcado como urgente por la plataforma."
    ]
   ],
-  "flagScore": 1
+  "flagScore": 1,
+  "remoteOpen": false,
+  "lang": "es"
  },
  {
   "source": "Computrabajo",
@@ -67,7 +69,9 @@
   "mx": true,
   "week": false,
   "flags": [],
-  "flagScore": 0
+  "flagScore": 0,
+  "remoteOpen": false,
+  "lang": "es"
  },
  {
   "source": "Computrabajo",
@@ -99,7 +103,9 @@
     "Pide Android + iOS + backend en la misma posición sin pagar acorde."
    ]
   ],
-  "flagScore": 2
+  "flagScore": 2,
+  "remoteOpen": false,
+  "lang": "es"
  },
  {
   "source": "Computrabajo",
@@ -135,7 +141,9 @@
     "«familia» — «somos una familia» (dilución de límites laborales)"
    ]
   ],
-  "flagScore": 1
+  "flagScore": 1,
+  "remoteOpen": false,
+  "lang": "es"
  },
  {
   "source": "Computrabajo",
@@ -181,7 +189,9 @@
   "mx": true,
   "week": true,
   "flags": [],
-  "flagScore": 0
+  "flagScore": 0,
+  "remoteOpen": false,
+  "lang": "es"
  },
  {
   "source": "Computrabajo",
@@ -234,7 +244,9 @@
     "«ventas» — responsabilidades comerciales en rol técnico"
    ]
   ],
-  "flagScore": 1
+  "flagScore": 1,
+  "remoteOpen": false,
+  "lang": "es"
  },
  {
   "source": "Computrabajo",
@@ -294,7 +306,9 @@
     "Pide Android + iOS + backend en la misma posición sin pagar acorde."
    ]
   ],
-  "flagScore": 4
+  "flagScore": 4,
+  "remoteOpen": false,
+  "lang": "es"
  },
  {
   "source": "Computrabajo",
@@ -328,7 +342,9 @@
     "«venta» — responsabilidades comerciales en rol técnico"
    ]
   ],
-  "flagScore": 1
+  "flagScore": 1,
+  "remoteOpen": false,
+  "lang": "es"
  },
  {
   "source": "Computrabajo",
@@ -370,7 +386,9 @@
   "mx": true,
   "week": true,
   "flags": [],
-  "flagScore": 0
+  "flagScore": 0,
+  "remoteOpen": false,
+  "lang": "es"
  },
  {
   "source": "Computrabajo",
@@ -411,10 +429,12 @@
   "mx": true,
   "week": false,
   "flags": [],
-  "flagScore": 0
+  "flagScore": 0,
+  "remoteOpen": false,
+  "lang": "es"
  },
  {
-  "source": "LinkedIn+Career sites",
+  "source": "LinkedIn+Career sites+LinkedIn Remote",
   "title": "Senior Software Engineer - Java, Kotlin & AI",
   "company": "Encora Inc.",
   "location": "Mexico City, Mexico",
@@ -441,7 +461,9 @@
     "Título senior pero la oferta no publica compensación — negocia antes de invertir tiempo en el proceso."
    ]
   ],
-  "flagScore": 1
+  "flagScore": 1,
+  "remoteOpen": false,
+  "lang": "en"
  },
  {
   "source": "LinkedIn",
@@ -477,10 +499,12 @@
     "Título senior pero la oferta no publica compensación — negocia antes de invertir tiempo en el proceso."
    ]
   ],
-  "flagScore": 3
+  "flagScore": 3,
+  "remoteOpen": false,
+  "lang": "en"
  },
  {
-  "source": "LinkedIn",
+  "source": "LinkedIn+LinkedIn Remote",
   "title": "Senior Software Engineer - React Native - Consumer",
   "company": "Kraken",
   "location": "Mexico",
@@ -508,10 +532,12 @@
     "Título senior pero la oferta no publica compensación — negocia antes de invertir tiempo en el proceso."
    ]
   ],
-  "flagScore": 1
+  "flagScore": 1,
+  "remoteOpen": false,
+  "lang": "en"
  },
  {
-  "source": "LinkedIn",
+  "source": "LinkedIn+LinkedIn Remote",
   "title": "Full Stack Engineer",
   "company": "Qualcomm",
   "location": "Tijuana, Baja California, Mexico",
@@ -536,10 +562,12 @@
   "mx": true,
   "week": true,
   "flags": [],
-  "flagScore": 0
+  "flagScore": 0,
+  "remoteOpen": false,
+  "lang": "en"
  },
  {
-  "source": "LinkedIn",
+  "source": "LinkedIn+LinkedIn Remote",
   "title": "React Native Sr. Developer",
   "company": "Concentrix",
   "location": "Mexico",
@@ -577,10 +605,12 @@
     "Pide Android + iOS + backend en la misma posición sin pagar acorde."
    ]
   ],
-  "flagScore": 5
+  "flagScore": 5,
+  "remoteOpen": false,
+  "lang": "en"
  },
  {
-  "source": "LinkedIn",
+  "source": "LinkedIn+LinkedIn Remote",
   "title": "Smart TV/OTT Software Developer",
   "company": "DCM Infotech Limited",
   "location": "Mexico City, Mexico",
@@ -608,10 +638,12 @@
     "Título senior pero la oferta no publica compensación — negocia antes de invertir tiempo en el proceso."
    ]
   ],
-  "flagScore": 1
+  "flagScore": 1,
+  "remoteOpen": false,
+  "lang": "en"
  },
  {
-  "source": "LinkedIn",
+  "source": "LinkedIn+LinkedIn Remote",
   "title": "Senior OTT Software Developer",
   "company": "ProcessQ",
   "location": "Mexico City, Mexico",
@@ -644,10 +676,12 @@
     "Título senior pero la oferta no publica compensación — negocia antes de invertir tiempo en el proceso."
    ]
   ],
-  "flagScore": 3
+  "flagScore": 3,
+  "remoteOpen": false,
+  "lang": "en"
  },
  {
-  "source": "LinkedIn",
+  "source": "LinkedIn+LinkedIn Remote",
   "title": "Senior Full Stack Engineer (Mobile Frontend Oriented) (Mexico)",
   "company": "Félix",
   "location": "Mexico",
@@ -687,10 +721,12 @@
     "33 bullets de requisitos/responsabilidades sin compensación acorde."
    ]
   ],
-  "flagScore": 5
+  "flagScore": 5,
+  "remoteOpen": false,
+  "lang": "en"
  },
  {
-  "source": "LinkedIn",
+  "source": "LinkedIn+LinkedIn Remote",
   "title": "Senior AI-Native Product Engineer, Full Stack",
   "company": "Zillow",
   "location": "Mexico City, Mexico",
@@ -718,10 +754,12 @@
     "Pide Android + iOS + backend en la misma posición sin pagar acorde."
    ]
   ],
-  "flagScore": 3
+  "flagScore": 3,
+  "remoteOpen": false,
+  "lang": "en"
  },
  {
-  "source": "LinkedIn",
+  "source": "LinkedIn+LinkedIn Remote",
   "title": "React Native Technical Lead",
   "company": "E-Solutions",
   "location": "Mexico",
@@ -761,10 +799,12 @@
     "Pide Android + iOS + backend en la misma posición sin pagar acorde."
    ]
   ],
-  "flagScore": 5
+  "flagScore": 5,
+  "remoteOpen": false,
+  "lang": "en"
  },
  {
-  "source": "LinkedIn",
+  "source": "LinkedIn+LinkedIn Remote",
   "title": "Mobile DevOps Engineer (iOS & Android)",
   "company": "Luxoft",
   "location": "Mexico",
@@ -794,10 +834,12 @@
     "Título senior pero la oferta no publica compensación — negocia antes de invertir tiempo en el proceso."
    ]
   ],
-  "flagScore": 1
+  "flagScore": 1,
+  "remoteOpen": false,
+  "lang": "en"
  },
  {
-  "source": "LinkedIn",
+  "source": "LinkedIn+LinkedIn Remote",
   "title": "Desarrollador Android",
   "company": "GF Inbursa",
   "location": "Tlalpan, Mexico City, Mexico",
@@ -823,10 +865,12 @@
     "Título senior pero la oferta no publica compensación — negocia antes de invertir tiempo en el proceso."
    ]
   ],
-  "flagScore": 1
+  "flagScore": 1,
+  "remoteOpen": false,
+  "lang": "es"
  },
  {
-  "source": "LinkedIn",
+  "source": "LinkedIn+LinkedIn Remote",
   "title": "Software Engineer II, Android",
   "company": "Crunchyroll",
   "location": "Mexico City Metropolitan Area",
@@ -863,10 +907,12 @@
     "38 bullets de requisitos/responsabilidades sin compensación acorde."
    ]
   ],
-  "flagScore": 4
+  "flagScore": 4,
+  "remoteOpen": false,
+  "lang": "en"
  },
  {
-  "source": "LinkedIn",
+  "source": "LinkedIn+LinkedIn Remote",
   "title": "Android Mobile Developer",
   "company": "Ecart Pay",
   "location": "Nuevo León, Mexico",
@@ -904,10 +950,12 @@
     "Pide Android + iOS + backend en la misma posición sin pagar acorde."
    ]
   ],
-  "flagScore": 4
+  "flagScore": 4,
+  "remoteOpen": false,
+  "lang": "en"
  },
  {
-  "source": "LinkedIn",
+  "source": "LinkedIn+LinkedIn Remote",
   "title": "Android Engineer",
   "company": "Inetum",
   "location": "Mexico City, Mexico",
@@ -958,10 +1006,12 @@
     "«Sueldo base» — sueldo base + comisiones (riesgo de inestabilidad)"
    ]
   ],
-  "flagScore": 6
+  "flagScore": 6,
+  "remoteOpen": false,
+  "lang": "es"
  },
  {
-  "source": "LinkedIn",
+  "source": "LinkedIn+LinkedIn Remote",
   "title": "Desarrollador Android Senior - Trabajo Remoto | REF#307499",
   "company": "BairesDev",
   "location": "Nuevo León, Mexico",
@@ -996,10 +1046,12 @@
     "«liderando proyectos de tecnología para clientes como Google, Rolls-Roy» — liderazgo pedido como IC"
    ]
   ],
-  "flagScore": 4
+  "flagScore": 4,
+  "remoteOpen": false,
+  "lang": "es"
  },
  {
-  "source": "LinkedIn",
+  "source": "LinkedIn+LinkedIn Remote",
   "title": "Full Stack Team Lead",
   "company": "Autofleet",
   "location": "Mexico City, Mexico City, Mexico",
@@ -1030,10 +1082,12 @@
     "Pide Android + iOS + backend en la misma posición sin pagar acorde."
    ]
   ],
-  "flagScore": 3
+  "flagScore": 3,
+  "remoteOpen": false,
+  "lang": "en"
  },
  {
-  "source": "LinkedIn",
+  "source": "LinkedIn+LinkedIn Remote",
   "title": "Engineering Manager (Mobile App)",
   "company": "Félix",
   "location": "Mexico",
@@ -1069,7 +1123,9 @@
     "Pide Android + iOS + backend en la misma posición sin pagar acorde."
    ]
   ],
-  "flagScore": 4
+  "flagScore": 4,
+  "remoteOpen": false,
+  "lang": "en"
  },
  {
   "source": "Indeed",
@@ -1122,7 +1178,9 @@
   "mx": true,
   "week": true,
   "flags": [],
-  "flagScore": 0
+  "flagScore": 0,
+  "remoteOpen": false,
+  "lang": "es"
  },
  {
   "source": "Indeed",
@@ -1198,7 +1256,9 @@
     "Lista 14 tecnologías/áreas para un solo puesto: Kotlin, Jetpack Compose, Android SDK, Jetpack, MVVM, Clean Architecture, Play Store, Git, CI/CD, Testing, REST, iOS/Swift, Security, Compose…"
    ]
   ],
-  "flagScore": 2
+  "flagScore": 2,
+  "remoteOpen": false,
+  "lang": "es"
  },
  {
   "source": "Indeed",
@@ -1260,7 +1320,9 @@
     "Pide Android + iOS + backend en la misma posición sin pagar acorde."
    ]
   ],
-  "flagScore": 3
+  "flagScore": 3,
+  "remoteOpen": false,
+  "lang": "es"
  },
  {
   "source": "Indeed",
@@ -1345,7 +1407,9 @@
     "Pide Android + iOS + backend en la misma posición sin pagar acorde."
    ]
   ],
-  "flagScore": 4
+  "flagScore": 4,
+  "remoteOpen": false,
+  "lang": "es"
  },
  {
   "source": "Indeed",
@@ -1441,7 +1505,9 @@
     "Pide Android + iOS + backend en la misma posición sin pagar acorde."
    ]
   ],
-  "flagScore": 9
+  "flagScore": 9,
+  "remoteOpen": false,
+  "lang": "en"
  },
  {
   "source": "Career sites",
@@ -1498,7 +1564,9 @@
     "Pide Android + iOS + backend en la misma posición sin pagar acorde."
    ]
   ],
-  "flagScore": 3
+  "flagScore": 3,
+  "remoteOpen": false,
+  "lang": "es"
  },
  {
   "source": "Career sites",
@@ -1547,7 +1615,9 @@
     "Título senior pero la oferta no publica compensación — negocia antes de invertir tiempo en el proceso."
    ]
   ],
-  "flagScore": 1
+  "flagScore": 1,
+  "remoteOpen": false,
+  "lang": "en"
  },
  {
   "source": "Career sites",
@@ -1610,7 +1680,1399 @@
     "«hustle» — cultura hustle / work hard play hard"
    ]
   ],
-  "flagScore": 6
+  "flagScore": 6,
+  "remoteOpen": false,
+  "lang": "en"
+ },
+ {
+  "source": "LinkedIn Remote",
+  "title": "Android Developer - Remote Work",
+  "company": "INDI Staffing Services",
+  "location": "Rio de Janeiro, Brazil",
+  "remote": false,
+  "desc": "\nAt INDI, we're passionate about empowering individuals and businesses worldwide. Our cutting-edge recruiters connect leading companies with top talent, fostering a dynamic environment where innovation thrives. Join us in shaping the future of work.\n\n\nOverview of the role:\n\n\nWe are looking for Android Senior Developers to join our Development team and participate in different projects made up of multicultural teams distributed throughout the world. We are looking for proactive people, team players passionate about programming in this language and oriented to provide the best experience to the end user. This is an excellent opportunity for those professionals looking to develop in one of the fastest growing companies in the industry!\nThese developers will face numerous technical challenges, so they must use current technologies, get involved in the mobile world, web applications, devices, etc.\n\n\nKey responsibilities:\n\n\n- Able to work independently with minimal supervision, as well as collaborate with a diverse team.\n- Accountable for resolution of the most technically challenging issues facing the organization.\n- Write code with increasing quality and maintainability.\n- Guide the architecture of large features which impact all parts of the company, identifying issues and raising concerns/blockers for mitigation.\n- Research and introduce new technology to improve the applications and/or the development pipeline.\n\n\nRequirements:\n\n\n- 6+ years of experience in development.\n- 5+ years of experience in Android development.\n- Solid knowledge of design and architecture patterns.\n- Solid knowledge and management of programming fundamentals including algorithms and data structures.\n- Advanced English level.\n\n\nBenefits:\n- Flexibility: Choose where and how you work for enhanced creativity and innovation.\n- Tailored Compensation: Personalize your earnings to suit your financial goals.\n- Tech-Driven Tools: Access cutting-edge resources for seamless collaboration and productivity.\n- Autonomous Workflow: Take control of your schedule to achieve work-life balance.\n- Well-being: Enjoy generous leave policies for rest and rejuvenation.\n- Diversity &amp; Inclusion: Thrive in a diverse and inclusive environment.\n- Collaboration: Engage with industry leaders for collective growth.\n- Development: Access mentorship and growth opportunities for continuous advancement.\n\n\nIf you are interested in being part of a team composed of the best professionals and working 100% goal-oriented in an innovative environment, but with the structure and resources of a multinational market leader, do not hesitate to apply!",
+  "postedAt": "2026-12-09",
+  "salary": null,
+  "url": "https://br.linkedin.com/jobs/view/android-developer-remote-work-at-indi-staffing-services-4500265983?position=33&pageNum=0&refId=bWOefpPyZ%2Fwq0bH2Q47NqA%3D%3D&trackingId=hCTyV1Df0HvhhiDu5X1VOA%3D%3D",
+  "seniority": "Mid-Senior level",
+  "employmentType": "Full-time",
+  "stack": [
+   "CI/CD",
+   "REST"
+  ],
+  "years": 6,
+  "relevant": true,
+  "mx": true,
+  "week": true,
+  "flags": [
+   [
+    "mid",
+    "5+ años sin publicar sueldo",
+    "Exige 6+ años de experiencia y no revela banda salarial."
+   ],
+   [
+    "low",
+    "Puesto senior sin banda salarial",
+    "Título senior pero la oferta no publica compensación — negocia antes de invertir tiempo en el proceso."
+   ]
+  ],
+  "flagScore": 3,
+  "remoteOpen": false,
+  "lang": "en"
+ },
+ {
+  "source": "LinkedIn Remote",
+  "title": "Senior Android Engineer",
+  "company": "EPAM Systems",
+  "location": "Buenos Aires, Buenos Aires Province, Argentina",
+  "remote": false,
+  "desc": "We are looking for a Senior Android Engineer to build mobile applications used by tens of millions of cardholders worldwide.\n\nWe want someone with strong technical skills and creativity; someone who enjoys solving tough problems and working with innovative technologies. This person should not be shy about sharing their ideas and be obsessive about user experience and beautiful code.\n\nYou will be working in a fast-paced small-team environment with the stability of working as part of a Fortune 100 company. Your primary responsibility will be to work on a small team of designers, product owners, QA, and engineers developing and improving features.\n\nResponsibilities\n\n\n\n- Build Android applications\n- Write and delete code, while dealing with legacy code\n- Utilize build tools such as Gradle, GitHub Actions, and CircleCI\n- Apply Continuous Integration patterns and asynchronous coding patterns\n- Find and fix bugs, perform performance analysis and optimization\n- Develop unit and integration tests\n- Contribute to open source\n- Collaborate within a globally distributed team, demonstrating self-starting behavior and strong time management\n- Integrate with bespoke, lovingly hand-crafted backend services from the days of yore\n- Design solutions for open-ended problems\n\nRequirements\n\n\n\n- Bachelor's degree in Computer Science or related field, or equivalent experience\n- 3+ years of experience in Android development\n- Proficiency in Kotlin\n- Expertise in build tools such as Gradle and CircleCI\n- Background in Continuous Integration patterns and asynchronous coding\n- Skills in performance analysis, optimization, and working with legacy code\n- Understanding of unit and integration testing\n- Capability to work in a globally distributed team with strong self-management and time management skills\n- Proficiency in English at an Upper-Intermediate level (B2) or higher\n\nNice to have\n\n\n\n- Familiarity with Jetpack Compose, MVI Architecture pattern, and Kotlin Coroutines\n- Knowledge of Dagger, OkHttp, and REST APIs\n- Competency in Espresso, JUnit, and WireMock\n- Experience with GitHub Actions\n\nWe offer\n\n\n\n- International projects with top brands\n- Work with global teams of highly skilled, diverse peers\n- Healthcare benefits\n- Employee financial programs\n- Paid time off and sick leave\n- Upskilling, reskilling and certification courses\n- Unlimited access to the LinkedIn Learning library and 22,000+ courses\n- Global career opportunities\n- Volunteer and community involvement opportunities\n- EPAM Employee Groups\n- Award-winning culture recognized by Glassdoor, Newsweek and LinkedIn",
+  "postedAt": "2026-12-09",
+  "salary": null,
+  "url": "https://ar.linkedin.com/jobs/view/senior-android-engineer-at-epam-systems-4499339389?position=36&pageNum=0&refId=bWOefpPyZ%2Fwq0bH2Q47NqA%3D%3D&trackingId=tFc0Z%2B7oQMrQd9QwTEbobQ%3D%3D",
+  "seniority": "Mid-Senior level",
+  "employmentType": "Full-time",
+  "stack": [
+   "Kotlin",
+   "Jetpack Compose",
+   "Jetpack",
+   "Coroutines",
+   "Dagger",
+   "MVI",
+   "Git",
+   "CI/CD",
+   "Compose"
+  ],
+  "years": 3,
+  "relevant": true,
+  "mx": true,
+  "week": true,
+  "flags": [
+   [
+    "low",
+    "Puesto senior sin banda salarial",
+    "Título senior pero la oferta no publica compensación — negocia antes de invertir tiempo en el proceso."
+   ],
+   [
+    "mid",
+    "Lista de responsabilidades enorme",
+    "38 bullets de requisitos/responsabilidades sin compensación acorde."
+   ]
+  ],
+  "flagScore": 3,
+  "remoteOpen": false,
+  "lang": "en"
+ },
+ {
+  "source": "LinkedIn Remote",
+  "title": "Desarrollador Experto Adquirencia",
+  "company": "Banco de Chile",
+  "location": "Santiago, Santiago Metropolitan Region, Chile",
+  "remote": false,
+  "desc": "¡Buscamos a profesionales que vivan la transformación, se adapten ágilmente a los cambios y construyan con otros promoviendo ideas y desplegando las habilidades necesarias para el ejercicio de su rol!\n\nSi te apasiona el mundo de la tecnología, te invitamos a integrarte a este proceso en Banco de Chile, contribuyendo a la experiencia de nuestros clientes y formando parte de una cadena de valor colaborativa.\n\nEn Banco de Chile nos encontramos en búsqueda de un Desarrollador Experto Adquirencia quien tendrá como objetivo, diseñar, desarrollar, implementar y mantener soluciones de software para terminales de pago SmartPOS con sistema operativo Android, asegurando su correcto funcionamiento, seguridad y rendimiento en entornos transaccionales.\n\nEl cargo requiere desarrollar aplicaciones nativas en Kotlin, integrar servicios y APIs, e implementar soluciones de procesamiento de pagos bajo estándares de seguridad y protocolos financieros.\n\nPrincipales funciones\n\n\n\n- Desarrollar, implementar y mantener aplicaciones de pago y servicios de valor agregado para dispositivos SmartPOS Android, utilizando Kotlin.\n- Implementar y optimizar transacciones financieras, incluyendo ventas, anulaciones y reversas, mediante el protocolo ISO 8583.\n- Adaptar y asegurar la compatibilidad de aplicaciones con distintas marcas y modelos de dispositivos SmartPOS.\n- Desarrollar integraciones con sistemas de caja y plataformas transaccionales mediante APIs, sockets, SDKs y soluciones Cloud to Cloud.\n- Implementar protocolos de comunicación y procesamiento de pagos, incluyendo EMV para tarjetas contactless, chip y banda magnética.\n- Incorporar mecanismos de seguridad, cifrado, trazabilidad y monitoreo que permitan resguardar la información transaccional.\n- Optimizar el rendimiento de las aplicaciones, mejorando los tiempos de respuesta y la estabilidad de las soluciones.\n- Colaborar con equipos de QA y otras áreas técnicas en la identificación, análisis y resolución de incidencias.\n\nRequisitos del cargo\n\n\n\n- Título de Ingeniería en Computación, Ingeniería en Informática, Desarrollo de Software, Analista Programador o carrera afín.\n- Experiencia mínima de 2 años en desarrollo nativo Android y/o soluciones tecnológicas asociadas a medios de pago.\n- Experiencia en desarrollo, integración y despliegue de aplicaciones para dispositivos SmartPOS Android.\n- Experiencia en integración de servicios backend, APIs y plataformas transaccionales.\n- Dominio avanzado de Kotlin y conocimientos de Java para desarrollo de aplicaciones Android.\n- Conocimientos en desarrollo e integración de SDKs utilizando Java, .NET o Node.js.\n- Manejo de herramientas de desarrollo, automatización y pruebas, como Docker, GitLab CI/CD, Postman, JUnit y SonarQube.\n\nEn Banco de Chile estamos comprometidos con la Inclusión, por eso, hemos desarrollado un programa para apoyar y acompañar a trabajadores con discapacidad.\n\n ¡Postula y se parte del Chile!\n\nEnlace de postulación: Desarrollador Experto Adquirencia - Trabaja en el Chile",
+  "postedAt": "2026-12-14",
+  "salary": null,
+  "url": "https://cl.linkedin.com/jobs/view/desarrollador-experto-adquirencia-at-banco-de-chile-4501291648?position=40&pageNum=0&refId=bWOefpPyZ%2Fwq0bH2Q47NqA%3D%3D&trackingId=YQXc7tskX9yvS87WYip1Yg%3D%3D",
+  "seniority": "Not Applicable",
+  "employmentType": "Full-time",
+  "stack": [
+   "Kotlin",
+   "Java",
+   "Git",
+   "CI/CD",
+   "Testing",
+   "Node",
+   "Payments",
+   "Security"
+  ],
+  "years": 2,
+  "relevant": true,
+  "mx": false,
+  "week": true,
+  "flags": [
+   [
+    "mid",
+    "3 plataformas, 1 sueldo",
+    "Pide Android + iOS + backend en la misma posición sin pagar acorde."
+   ],
+   [
+    "low",
+    "Señal extraña",
+    "«ventas» — responsabilidades comerciales en rol técnico"
+   ]
+  ],
+  "flagScore": 3,
+  "remoteOpen": false,
+  "lang": "es"
+ },
+ {
+  "source": "LinkedIn Remote",
+  "title": "Mid-Level Mobile Developer - Android & iOS - Remote - Latin America",
+  "company": "FullStack",
+  "location": "Cuenca, Azuay, Ecuador",
+  "remote": true,
+  "desc": "About FullStack\n\nFullStack is your AI-native engineering partner, built to turn AI capability into certainty. Most companies can demo AI; few can get it to production and prove what it produced. We close that gap with three capabilities, AI built into your products from the start, elite vetted talent who apply it, and transparent execution that shows value every step of the way. With now over 600 customers in North America, FullStack is one integrated partner for all your AI engineering needs. With FullStack, you move forward with confidence.\n\nWe’re Most Proud Of\n\n\n\n- Offering life-changing career opportunities to talented software professionals across the Americas.\n- Building highly-skilled software development teams for hundreds of the world’s greatest companies.\n- Having delivered hundreds of successful custom software solutions, which have positively impacted the lives and careers of millions of users.\n- Our 4.1-star rating on GlassDoor.\n- Our client Net Promoter Score of 68, twice the industry average.\n\nThe Opportunity\n\nJoin our talent network and connect with U.S. clients for flexible, project-based development work as a Mid-Level Mobile Developer focused on both Android and iOS applications.\n\n\n\n- You will integrate directly into our client's team and work alongside their existing designers and engineers on a daily basis.\n\nWhat We're Looking For\n\n\n\n- 3+ years of professional experience developing native mobile applications.\n- Intermediate English or higher is required. Advanced English is a plus.\n- A bachelor's or technical degree in a related field is a plus, whether completed or in progress. Equivalent practical experience is equally welcome.\n- Has built and shipped production native applications on both Android and iOS.\n- Has written and delivered new production features for Android using Kotlin.\n- Has written and delivered new production features for iOS using Swift.\n- Experience maintaining or updating existing Android codebases written in Java and iOS codebases written in Objective-C is a plus.\n- Ability to work through new and difficult issues and contribute to libraries as needed.\n- Ability to create and maintain continuous integration and delivery of applications.\n- Forensic attention to detail.\n- A positive mindset and a can-do attitude.\n- Experience working on Agile/Scrum teams.\n- Meaningful experience working on large, complex systems.\n- Ability to take extreme ownership over your work. Every day is a challenge to ensure you are performing to the expectations you and your team have agreed upon.\n- Ability to identify with the goals of FullStack's clients, and dedicate yourself to delivering on the commitments you and your team make to them.\n\nNice To Have\n\nWe’re Seeking Engineers Who Are AI-enthusiastic In Their Workflow. Professional Experience Or Personal Project Work With The Following Is a Significant Plus\n\n\n\n- Cursor, Windsurf, or Google Antigravity.\n- Claude Code, Gemini CLI, Codex, or Copilot CLI.\n\nWork Authorization Requirements\n\n\n\n- Applicants must be currently authorized to work in the country of this job posting on a full-time basis.\n- FullStack will not sponsor applicants for work visas now or in the future.\n\nWhat We Offer\n\n\n\n- Competitive pay.\n- 100% remote work.\n- The ability to work with leading startups and Fortune 500 companies.\n- Continuing education opportunities.\n- Opportunity to grow and expand your career.\n\nOur talent network is committed to fostering a diverse, inclusive, and accessible environment where IT professionals can find opportunities that match their skills. We welcome individuals of all races, religions, genders, sexual orientations, national origins, abilities, and experiences. Our focus is on connecting talent with projects based on qualifications, ensuring a fair and transparent process that values diverse perspectives and global collaboration.\n\nLearn more about our Applicants Privacy Notice.",
+  "postedAt": "2026-12-10",
+  "salary": null,
+  "url": "https://ec.linkedin.com/jobs/view/mid-level-mobile-developer-android-ios-remote-latin-america-at-fullstack-4500492645?position=38&pageNum=0&refId=bWOefpPyZ%2Fwq0bH2Q47NqA%3D%3D&trackingId=QuLn2YN%2FvlUyqvy%2FU%2BEccg%3D%3D",
+  "seniority": "Associate",
+  "employmentType": "Full-time",
+  "stack": [
+   "Kotlin",
+   "Java",
+   "iOS/Swift"
+  ],
+  "years": 0,
+  "relevant": true,
+  "mx": false,
+  "week": true,
+  "flags": [
+   [
+    "mid",
+    "Lista de responsabilidades enorme",
+    "30 bullets de requisitos/responsabilidades sin compensación acorde."
+   ]
+  ],
+  "flagScore": 2,
+  "remoteOpen": true,
+  "lang": "en"
+ },
+ {
+  "source": "LinkedIn Remote",
+  "title": "Desenvolvedor(a) Android Especialista",
+  "company": "Inter",
+  "location": "Belo Horizonte, Minas Gerais, Brazil",
+  "remote": false,
+  "desc": "\nConheça o Inter \nPioneiros, mudamos o mercado ao lançar o primeiro banco digital do Brasil e seguimos criando tendências com tecnologia de ponta. Evoluímos para um Super App Financeiro Global, com soluções completas e inovação de primeira. Aqui, o trabalho tem propósito: construir oportunidades reais, transformar a vida das pessoas e o mercado financeiro. Esse é o nosso Jeito Inter de Fazer. Se você quer fazer parte dessa mudança e deixar um legado, seu lugar é aqui.\n\nVem ser Sangue Laranja.\nGet to Know Inter \nAs pioneers, we transformed the market by launching Brazil’s first digital bank and continue to shape the future with cutting-edge technology.\nWe have evolved into a Global Financial Super App, delivering complete solutions and leading innovation. Here, work has purpose: creating real opportunities, transforming people’s lives, and reshaping the financial market.\nThis is the Inter way of making things happen. If you want to be part of this transformation and leave your mark, your place is here.\nBecome Sangue Laranja. \nSobre a vaga e missão do cargo \nVocê fará parte do time de Engenharia Mobile do Inter e atuará como Desenvolvedor(a) Android Sênior/Especialista, construindo e evoluindo o app usado por milhões de clientes. Você vai liderar tecnicamente decisões de arquitetura, performance e qualidade, implementar features complexas e fortalecer o time por mentoria, code review e boas práticas.\nNo seu dia a dia, você vai: \n\n- Implementar features complexas end-to-end em Kotlin e Jetpack Compose.\n- Definir e evoluir arquitetura (Clean, multi-módulo, DI).\n- Otimizar performance e observabilidade (Profiler, métricas, memory leaks).\n- Evoluir Gradle, convention plugins e tempo de build.\n- Criar e manter testes (unitários, UI com Compose, screenshot).\n- Fazer code review, mentoria e documentação técnica.\n- Colaborar com produto, design, backend, iOS e QA.\n- Contribuir para CI/CD, segurança mobile e melhorias de processo.\nO que buscamos \nObrigatórios:\n\n- Sólida experiência em desenvolvimento Android nativo.\n- Kotlin avançado: Coroutines, Flow, escopo de contexto e concorrência.\n- Jetpack Compose avançado: composables customizados, animações, performance e interop com Views.\n- Arquitetura e modularização: Clean Architecture, projetos multi-módulo com feature modules, dependency injection.\n- Performance e observabilidade: Android Studio Profiler, métricas customizadas, detecção e correção de memory leaks.\n- Gradle e convention plugins: build logic, otimização de build, version catalogs.\n- Testes avançados: unit tests, UI tests com Compose Testing, screenshot testing\nDesejáveis:\n\n- Kotlin Multiplatform Mobile (KMM).\n- CI/CD: scripts e configuração de pipelines.\n- Segurança: ProGuard/R8, certificate pinning, secure storage.\n- SDUI e Design System.\n- Práticas de codificação com IA (agents, skills, sub-agents, rules, etc.).\n-  \nBenefícios \n\n- Vale-alimentação e Vale-refeição\n- Plano de saúde e odontológico\n- Seguro de vida\n- DayOff de Aniversário\n- Baby On Board e Sala de Amamentação\n- Licença parental estendida\n- Auxílio-creche/babá e/ou auxílio para filhos com deficiência\n- Wellhub e Grupo de Corrida Inter\n- Espaço CARE4U (Belo Horizonte): serviços de autocuidado com valores exclusivos, área de descompressão, jogos e minicampo de golfe\n- Vantagens no nosso SuperApp, como Duo Gourmet\n- Cartão Prime Inter\n- Programas de treinamento e capacitação internos\n \nEtapas do Processo Seletivo\n\n- Triagem de currículos;\n- Screening (abordagem inicial para alinhamento de expectativas sobre a vaga);\n- Assessments;\n- Entrevista com Time de Talent; \n- Teste técnico (quando necessário);\n- Entrevista com a liderança;\n- Proposta de Contratação (Offer);",
+  "postedAt": "2026-12-09",
+  "salary": null,
+  "url": "https://br.linkedin.com/jobs/view/desenvolvedor-a-android-especialista-at-inter-4475801977?position=34&pageNum=0&refId=bWOefpPyZ%2Fwq0bH2Q47NqA%3D%3D&trackingId=CowSAywOAyKu%2BbDVcV%2FZBw%3D%3D",
+  "seniority": "Not Applicable",
+  "employmentType": "Full-time",
+  "stack": [
+   "Kotlin",
+   "KMP",
+   "Jetpack Compose",
+   "Jetpack",
+   "Coroutines",
+   "Flow",
+   "Clean Architecture",
+   "Gradle",
+   "CI/CD",
+   "Testing",
+   "Compose"
+  ],
+  "years": 0,
+  "relevant": true,
+  "mx": false,
+  "week": true,
+  "flags": [
+   [
+    "mid",
+    "Lista de responsabilidades enorme",
+    "40 bullets de requisitos/responsabilidades sin compensación acorde."
+   ],
+   [
+    "mid",
+    "3 plataformas, 1 sueldo",
+    "Pide Android + iOS + backend en la misma posición sin pagar acorde."
+   ]
+  ],
+  "flagScore": 4,
+  "remoteOpen": false,
+  "lang": "pt"
+ },
+ {
+  "source": "LinkedIn Remote+Career sites",
+  "title": "Senior Android Developer (AI Driven), Brazil",
+  "company": "CI&T",
+  "location": "Brazil",
+  "remote": false,
+  "desc": "\nAt CI&amp;T, we help large enterprises transform the potential of AI into real business impact with AI Deployment, AI-native execution, and tech-integrated business solutions.\n\nWith 30 years of experience in technological transformation, we accelerate innovation with expertise in Agentic SDLC, Application modernization, Data &amp; AI, Martech and Business strategy.\n\nWe are 8,000 CI&amp;Ters across more than 25 countries, collaborating to build solutions with real impact. AI is already part of how we work, evolve, and innovate every day.\n\n\n\n\nWe are hiring a Senior Android Developer to join our Agentic Engineering team. You will combine strong mobile development expertise with AI-driven software development practices.\n\nIn this role, you will own mobile modernization projects from start to finish — using AI coding agents to speed up development, build modern applications that connect with AI capabilities, and deliver solutions that work reliably in production. You will also mentor other engineers and partner directly with clients to solve complex mobile challenges.\n\nYou will be autonomous, proactive, and focused on delivering business results without compromising quality or user experience.\n\nWhat You Will Do\n\nMobile Delivery &amp; Modernization\n\n\n\n- Own end-to-end mobile delivery: from technical planning through production, using AI to speed up work without compromising quality\n\n- Analyze, refactor, and modernize legacy mobile codebases and architectures using AI-driven development practices and coding agents\n\n- Design and build modern mobile applications that seamlessly integrate with AI capabilities, APIs, and enterprise systems\n\n\n\nArchitecture &amp; Technical Leadership\n\n\n\n- Define technical approaches across mobile architecture, AI patterns (how AI interacts with users and systems), and integration strategies\n\n- Balance performance, security, scalability, maintainability, and cost in your design decisions\n\n- Establish automated testing, monitoring, and safety practices for AI-powered mobile solutions\n\n- Troubleshoot complex production issues across mobile clients, AI models, and backend systems\n\n\n\nClient &amp; Team Impact\n\n\n\n- Partner directly with client business and technical teams to unblock critical mobile modernization challenges\n\n- Support other engineers and contribute to engineering standards and best practices\n\n- Mentor engineers on AI-native mobile development\n\n\n\nWhat You Need to Know\n\nAndroid Engineering (Required)\n\n\n\n- Strong experience in native Android development using Kotlin and Android SDK\n\n- Experience with Jetpack Compose (modern UI framework) and traditional Android UI development using XML\n\n- Strong understanding of modern mobile architectures: MVVM (architecture pattern), Clean Architecture, modularization, and SOLID principles (design principles for good code)\n\n- Experience with Kotlin Coroutines and Flow (tools for handling asynchronous tasks — work that happens in the background)\n\n- Experience integrating REST APIs (connecting to backend services) and handling authentication, networking, and local data storage\n\n- Strong experience with automated testing: unit tests, integration tests, and UI tests (using tools like JUnit, MockK, Espresso, Roborazzi)\n\n- Experience with CI/CD pipelines (automated testing and deployment), Gradle, Android build processes, and production release management\n\n- Experience maintaining, refactoring, and modernizing legacy Android applications\n\n\n\nAgentic AI Engineering (Required)\n\n\n\n- Hands-on experience with AI coding agents (Claude Code, GitHub Copilot, Cursor, or similar tools)\n\n- Experience using AI throughout the entire software development lifecycle: technical discovery, implementation, testing, documentation, code review, and troubleshooting\n\n- Ability to break down complex engineering problems into clear, actionable tasks for AI agents\n\n- Understanding of prompt engineering (writing effective instructions for AI) and specification-driven development (writing clear specs before coding)\n\n- Ability to critically review and validate AI-generated code, ensuring it meets architecture, security, and quality standards\n\n- Understanding of human-in-the-loop practices (how humans and AI work together) and AI guardrails (safety measures to prevent AI mistakes)\n\n- Ability to evaluate AI-driven outcomes, balancing productivity, quality, and token costs (how much AI processing costs)\n\n- Ability to continuously adapt to emerging AI technologies, models, tools, and practices\n\n\n\nProfessional Skills (Required)\n\n\n\n- Strong ownership and accountability for end-to-end delivery\n\n- Excellent communication and collaboration skills\n\n- Ability to interact directly with business and technical stakeholders\n\n- Strong analytical, critical thinking, and problem-solving skills\n\n- Ability to work autonomously in complex and ambiguous environments\n\n- Proactive mindset with strong focus on business outcomes and continuous improvement\n\n- Ability to mentor and support other engineers\n\n- Experience working within Agile/Scrum frameworks and tools like Jira\n\n- Intermediate English level or higher\n\n\n\n\n\n\n\n\nNice to Have\n\n\n- Experience developing custom AI agents, skills, and reusable agentic workflows (how AI systems connect and work together)\n\n- Experience with Model Context Protocol (MCP) and agent orchestration frameworks\n\n- Experience integrating Generative AI capabilities (like ChatGPT-style features) into mobile applications\n\n- Experience with LLM evaluation, monitoring, and observability (how to track AI performance)\n\n- Experience with AI model selection and token optimization (choosing the right AI and managing costs)\n\n- Experience with feature flags and progressive rollouts (safely deploying new features)\n\n- Experience with mobile production monitoring (tracking how apps perform in real use)\n\n- Previous experience in a Forward Deployed Engineer (FDE) role or similar client-facing engineering position\n\n\n \n\nQualifications\n\n\n\n- Proven experience as a Senior Android Developer or Senior Mobile Engineer\n\n- Demonstrated experience delivering enterprise-grade mobile applications to production\n\n- Demonstrated ability to apply AI-driven engineering practices to real-world software challenges\n\n- Strong technical judgment and ability to make architectural decisions\n\n- Ability to work independently and collaboratively within high-performing, cross-functional teams\n\n- Proactive, adaptable, and continuous learning mindset — able to thrive in a fast-paced, AI-driven environment\n\n\n\n\n\n\nOur benefits:\n\n \n\n-Health and dental insurance\n\n-Meal and food allowance\n\n-Childcare assistance\n\n-Extended paternity leave\n\n-Partnership with gyms and health and wellness professionals via Wellhub (Gympass) TotalPass;\n\n-Profit Sharing and Results Participation (PLR);\n\n-Life insurance\n\n-Continuous learning platform (CI&amp;T University);\n\n-Discount club\n\n-Free online platform dedicated to physical, mental, and overall well-being\n\n-Pregnancy and responsible parenting course\n\n-Partnerships with online learning platforms\n\n-Language learning platform\n\nAnd many more!\n\n \n\nMore details about our benefits here: https://ciandt.com/br/pt-br/carreiras\n\n \n\nAt CI&amp;T, inclusion starts at the first contact. If you are a person with a disability, it is important to present your assessment during the selection process. See which data needs to be included in the report by clicking here.This way, we can ensure the support and accommodations that you deserve. If you do not yet have the assessment, don't worry: we can support you in obtaining it.\n\n \n\nWe have a dedicated Health and Well-being team, inclusion specialists, and affinity groups who will be with you at every stage. Count on us to make this journey side by side.",
+  "postedAt": "2026-12-10",
+  "salary": null,
+  "url": "https://br.linkedin.com/jobs/view/senior-android-developer-ai-driven-brazil-at-ci-t-4500888192?position=32&pageNum=0&refId=bWOefpPyZ%2Fwq0bH2Q47NqA%3D%3D&trackingId=1AKd1%2BKNqbZ7y13GWI499g%3D%3D",
+  "seniority": "Not Applicable",
+  "employmentType": "Full-time",
+  "stack": [
+   "Kotlin",
+   "Jetpack Compose",
+   "Android SDK",
+   "Jetpack",
+   "Coroutines",
+   "Flow",
+   "MVVM",
+   "Clean Architecture",
+   "Gradle",
+   "Git",
+   "CI/CD",
+   "Testing",
+   "Espresso",
+   "REST",
+   "Security",
+   "Compose"
+  ],
+  "years": 0,
+  "relevant": true,
+  "mx": false,
+  "week": true,
+  "flags": [
+   [
+    "low",
+    "Puesto senior sin banda salarial",
+    "Título senior pero la oferta no publica compensación — negocia antes de invertir tiempo en el proceso."
+   ],
+   [
+    "mid",
+    "Stack inflado",
+    "Lista 16 tecnologías/áreas para un solo puesto: Kotlin, Jetpack Compose, Android SDK, Jetpack, Coroutines, Flow, MVVM, Clean Architecture, Gradle, Git, CI/CD, Testing, Espresso, REST…"
+   ],
+   [
+    "mid",
+    "Lista de responsabilidades enorme",
+    "49 bullets de requisitos/responsabilidades sin compensación acorde."
+   ]
+  ],
+  "flagScore": 5,
+  "remoteOpen": false,
+  "lang": "en"
+ },
+ {
+  "source": "LinkedIn Remote",
+  "title": "[1337] Pessoa Desenvolvedora Android Sr - Meios de Pagamento - (Híbrido - São Paulo)",
+  "company": "Venturus",
+  "location": "São Paulo, São Paulo, Brazil",
+  "remote": true,
+  "desc": "Quem estamos buscando?\n\nEsta oportunidade é para você que é apaixonado por Android e já conhece ou deseja ingressar no fascinante e desafiador mundo das aplicações para a área pagamentos\n\nComo será o dia a dia?\n\nVocê participará de uma squad responsável por manter/suportar uma solução de pagamentos em Android para nossos clientes, um grande player desta área.\n\nCompetências e experiência necessárias:\n\n\n\n- Superior completo em Ciências/Engenharia da Computação, Análise de Sistemas ou áreas afins;\n- Sólida experiência em desenvolvimento de aplicativos Android (Kotlin);\n- Conhecimento nas práticas mais modernas de desenvolvimento Android;\n- Experiência anterior na área de Meios de Pagamento\n\nQuais os diferenciais estamos buscando:\n\n\n\n- Conhecimentos em protocolo ABECS, EMV, ISO-20022, ISO-8583, etc.\n- Experiência com SDK de fabricantes de SmartPOS\n\nQuais são os benefícios de ser um Ventureiro ou Ventureira:\n\n\n\n- Vale alimentação/refeição com valores acima da média de mercado;\n- Plano médico e odontológico;\n- Auxílio home office mensal (trabalho remoto ou híbrido);\n- Auxílio Mobilidade mensal (trabalho híbrido ou presencial);\n- Licença parental (maternidade - 6 meses; paternidade - 20 dias);\n- Auxílio creche até 36 meses de idade;\n- Programa Care4All (rede de apoio à saúde emocional e física);\n- Wellhub;\n- Acesso à Conexa Saúde (plataforma online de saúde mental);\n- Acesso à rede SESC;\n- Emenda de feriados e recesso de final de ano;\n- Seguro de vida;\n- Previdência privada;\n- Bolsa de estudos, auxílio para certificação e licença da Udemy;\n- Inglês corporativo (acesso à Voxy ou Michigan);\n- Acesso à nossa Universidade Corporativa (vnt/school);\n- PPR;\n- Guapeco (plano de saúde pet). \n\nVaga também para pessoas com deficiência!\n\nGostou? Então inscreva-se e participe de nosso processo seletivo!",
+  "postedAt": "2026-12-09",
+  "salary": null,
+  "url": "https://br.linkedin.com/jobs/view/1337-pessoa-desenvolvedora-android-sr-meios-de-pagamento-h%C3%ADbrido-s%C3%A3o-paulo-at-venturus-4499610005?position=37&pageNum=0&refId=bWOefpPyZ%2Fwq0bH2Q47NqA%3D%3D&trackingId=N9%2BES51Waw6kHUYKETaDwA%3D%3D",
+  "seniority": "Not Applicable",
+  "employmentType": "Full-time",
+  "stack": [
+   "Kotlin"
+  ],
+  "years": 0,
+  "relevant": true,
+  "mx": false,
+  "week": true,
+  "flags": [
+   [
+    "low",
+    "Puesto senior sin banda salarial",
+    "Título senior pero la oferta no publica compensación — negocia antes de invertir tiempo en el proceso."
+   ]
+  ],
+  "flagScore": 1,
+  "remoteOpen": true,
+  "lang": "pt"
+ },
+ {
+  "source": "LinkedIn Remote",
+  "title": "Senior Android Developer",
+  "company": "Avenga",
+  "location": "Buenos Aires, Buenos Aires Province, Argentina",
+  "remote": false,
+  "desc": "Avenga is an international engineering firm helping businesses operate with AI at the core. With 6,000+ experts worldwide, we combine engineering expertise with AI-native thinking to turn ambitious ideas into real-world impact across industries, technologies, and markets.\n\nAt the core of the role\n\nWe are looking for a Senior Android Developer to join a project in the banking and financial services industry for one of Argentina's leading financial institutions.\n\nThe project focuses on the development and continuous improvement of a digital banking platform that enables customers to manage their accounts, make payments and transfers, access financial products, and perform everyday banking operations through a mobile application.\n\nIn this role, you will contribute to architectural decisions, develop scalable and secure Android solutions, and drive technical improvements to enhance the performance, reliability, and overall user experience of the mobile banking application.\n\nCore Skills You’ll Bring\n\n\n\n- Strong commercial experience in native Android development using Kotlin (preferably version 1.9.x or higher).\n- Deep understanding of MVVM and Clean Architecture.\n- Strong knowledge of design patterns such as Factory, Singleton, Repository, and Observer.\n- Solid understanding of separation of concerns and application layers.\n- Experience with Android Jetpack components and ViewModel.\n- Strong expertise in Kotlin Coroutines, StateFlow, SharedFlow, collect, and collectLatest.\n- Experience with dependency injection using Hilt (preferably version 2.50 or higher), including lifecycle management and dependency scopes.\n- Experience with unit testing using JUnit 4/5 and mocking frameworks such as Mockito or MockK.\n- Experience with Android UI testing using Espresso.\n- Strong knowledge of Navigation Component, deep links, Safe Args, and back stack management.\n- Experience integrating REST APIs using Retrofit and OkHttp.\n- Experience with data serialization using Kotlinx Serialization or Moshi.\n- Strong analytical and problem-solving skills.\n\nNice-to-have\n\n\n\n- Experience with Jetpack Compose (preferably version 1.6.x or higher).\n- Knowledge of Material 2, Compose theming, State, and MutableState.\n- Experience integrating StateFlow with Jetpack Compose.\n- Experience with UI testing using Compose Testing.\n- Experience with Gradle and dependency management, preferably using Kotlin DSL (KTS).\n- Knowledge of Android application modularization.\n- Experience with Firebase Crashlytics for application monitoring and crash reporting.\n- Proficiency with Git, including branching strategies and best practices.\n\nThe impact you'll create\n\n\n\n- Design, develop, and maintain scalable Android applications using Kotlin and modern Android development practices.\n- Contribute to architectural and technical decisions, ensuring maintainability, scalability, and clear separation of application layers.\n- Develop and enhance mobile banking functionalities, ensuring high standards of security, performance, and reliability.\n- Implement efficient state management and asynchronous workflows using Kotlin Coroutines, StateFlow, and SharedFlow.\n- Integrate backend services and REST APIs using Retrofit and OkHttp.\n- Implement and maintain dependency injection using Hilt, ensuring proper lifecycle and scope management.\n- Develop and maintain unit and UI tests to ensure application quality and stability.\n- Implement and optimize application navigation, including deep links and back stack management.\n- Identify and resolve complex technical issues, performance bottlenecks, and application stability problems.\n- Conduct code reviews and promote engineering best practices.\n- Drive continuous technical improvements and contribute to the evolution of the Android application architecture.\n- Collaborate with cross-functional teams to deliver secure, reliable, and user-friendly mobile banking solutions.\n\nPeople are at the core of Avenga. We provide equal opportunities regardless of race, ethnicity, gender identity, sexual orientation, disability, age, religion, or any other characteristic. We are committed to a respectful environment where everyone can be themselves, share their ideas, and feel that they belong.",
+  "postedAt": "2026-12-07",
+  "salary": null,
+  "url": "https://ar.linkedin.com/jobs/view/senior-android-developer-at-avenga-4499456460?position=28&pageNum=0&refId=bWOefpPyZ%2Fwq0bH2Q47NqA%3D%3D&trackingId=Cy5Ywd93K9AKje2gblOnlQ%3D%3D",
+  "seniority": "Not Applicable",
+  "employmentType": "Full-time",
+  "stack": [
+   "Kotlin",
+   "Jetpack Compose",
+   "Jetpack",
+   "Coroutines",
+   "Retrofit",
+   "OkHttp",
+   "Hilt",
+   "MVVM",
+   "Clean Architecture",
+   "Firebase",
+   "Gradle",
+   "Git",
+   "Testing",
+   "Espresso",
+   "REST",
+   "Deep Links",
+   "Payments",
+   "Security",
+   "Compose"
+  ],
+  "years": 0,
+  "relevant": true,
+  "mx": true,
+  "week": false,
+  "flags": [
+   [
+    "low",
+    "Puesto senior sin banda salarial",
+    "Título senior pero la oferta no publica compensación — negocia antes de invertir tiempo en el proceso."
+   ],
+   [
+    "mid",
+    "Stack inflado",
+    "Lista 19 tecnologías/áreas para un solo puesto: Kotlin, Jetpack Compose, Jetpack, Coroutines, Retrofit, OkHttp, Hilt, MVVM, Clean Architecture, Firebase, Gradle, Git, Testing, Espresso…"
+   ],
+   [
+    "mid",
+    "Lista de responsabilidades enorme",
+    "33 bullets de requisitos/responsabilidades sin compensación acorde."
+   ]
+  ],
+  "flagScore": 5,
+  "remoteOpen": false,
+  "lang": "en"
+ },
+ {
+  "source": "LinkedIn Remote",
+  "title": "Desarrollador Android/Kotlin",
+  "company": "Indra Group",
+  "location": "San Isidro, Peru",
+  "remote": false,
+  "desc": "\nEstamos en la búsqueda de este puesto para que sea nuestro representante frente a una empresa del rubro financiero.\n( 1) Desarrollador Android\n\n\n🎯 ¿Qué buscamos en ti?\n\n- Profesional o egresado de Ingeniería de Sistemas, Ingeniería Informática, Ingeniería de Software o carreras afines.\n- Experiencia mínima de 2 años en desarrollo de aplicaciones móviles.\n- Experiencia en desarrollo nativo Android con Kotlin, Android Studio y Android SDK.\n- Conocimiento de patrones de arquitectura MVVM y Clean Architecture.\n- Conocimiento de Jetpack Compose y/o interfaces XML.\n- Conocimiento de integración de servicios API REST y JSON.\n- Conocimiento de Git y control de versiones.\n- Conocimiento de pruebas unitarias y buenas prácticas de programación.\n- Conocimiento de metodologías ágiles, preferentemente Scrum.\n- Experiencia deseable en proyectos del sector bancario.\n\n\n💼 ¿Cuáles serán tus retos?\n\n- Analizar los requerimientos funcionales y técnicos relacionados con las aplicaciones móviles Android.\n- Desarrollar nuevas funcionalidades utilizando Kotlin y tecnologías nativas de Android.\n- Implementar interfaces de usuario de acuerdo con los estándares de diseño, experiencia de usuario y accesibilidad establecidos por el cliente.\n- Realizar el mantenimiento correctivo, preventivo y evolutivo de las aplicaciones móviles.\n- Implementar la integración de aplicaciones móviles con servicios backend y API REST.\n- Desarrollar componentes reutilizables siguiendo los patrones de arquitectura definidos por el cliente.\n- Elaborar y ejecutar pruebas unitarias y de integración.\n- Cumplir los estándares tecnológicos, metodológicos y de seguridad establecidos por el banco.\n\n\n💡 Beneficios exclusivos\n\n- Horario: Lunes a Viernes\n- Modelo de trabajo: Presencialidad a demanda.\n- EPS cubierto al 100% en Plan Base\n- Udemy acceso total\n- Línea de Carrera\n- Kit ergonómico para laborar desde casa\n- \n\n",
+  "postedAt": "2026-12-15",
+  "salary": null,
+  "url": "https://pe.linkedin.com/jobs/view/desarrollador-android-kotlin-at-indra-group-4501100112?position=29&pageNum=0&refId=bWOefpPyZ%2Fwq0bH2Q47NqA%3D%3D&trackingId=bkE7THxXQgapDRxuLoknbA%3D%3D",
+  "seniority": "Mid-Senior level",
+  "employmentType": "Full-time",
+  "stack": [
+   "Kotlin",
+   "Jetpack Compose",
+   "Android SDK",
+   "Jetpack",
+   "MVVM",
+   "Clean Architecture",
+   "Git",
+   "Testing",
+   "REST",
+   "Security",
+   "A11y",
+   "Compose"
+  ],
+  "years": 2,
+  "relevant": true,
+  "mx": false,
+  "week": true,
+  "flags": [
+   [
+    "low",
+    "Puesto senior sin banda salarial",
+    "Título senior pero la oferta no publica compensación — negocia antes de invertir tiempo en el proceso."
+   ],
+   [
+    "mid",
+    "Stack inflado",
+    "Lista 12 tecnologías/áreas para un solo puesto: Kotlin, Jetpack Compose, Android SDK, Jetpack, MVVM, Clean Architecture, Git, Testing, REST, Security, A11y, Compose…"
+   ],
+   [
+    "mid",
+    "3 plataformas, 1 sueldo",
+    "Pide Android + iOS + backend en la misma posición sin pagar acorde."
+   ]
+  ],
+  "flagScore": 5,
+  "remoteOpen": false,
+  "lang": "es"
+ },
+ {
+  "source": "LinkedIn Remote",
+  "title": "[1335] Pessoa Desenvolvedora Android Pl - Meios de Pagamento - (Híbrido - São Paulo)",
+  "company": "Venturus",
+  "location": "São Paulo, São Paulo, Brazil",
+  "remote": true,
+  "desc": "Quem estamos buscando?\n\nEsta oportunidade é para você que é apaixonado por Android e já conhece ou deseja ingressar no fascinante e desafiador mundo das aplicações para a área pagamentos\n\nComo será o dia a dia?\n\nVocê participará de uma squad responsável por manter/suportar uma solução de pagamentos em Android para nossos clientes, um grande player desta área.\n\nCompetências e experiência necessárias:\n\n\n\n- Superior completo em Ciências/Engenharia da Computação, Análise de Sistemas ou áreas afins;\n- Sólida experiência em desenvolvimento de aplicativos Android (Kotlin);\n- Conhecimento nas práticas mais modernas de desenvolvimento Android;\n- Disponibilidade para atuar no modelo híbrido em São Paulo\n- Experiência anterior na área de Meios de Pagamento\n\nQuais os diferenciais estamos buscando:\n\n\n\n- Conhecimentos em protocolo ABECS, EMV, ISO-20022, ISO-8583, etc.\n- Experiência com SDK de fabricantes de SmartPOS\n\nQuais são os benefícios de ser um Ventureiro ou Ventureira:\n\n\n\n- Vale alimentação/refeição com valores acima da média de mercado;\n- Plano médico e odontológico;\n- Auxílio home office mensal (trabalho remoto ou híbrido);\n- Auxílio Mobilidade mensal (trabalho híbrido ou presencial);\n- Licença parental (maternidade - 6 meses; paternidade - 20 dias);\n- Auxílio creche até 36 meses de idade;\n- Programa Care4All (rede de apoio à saúde emocional e física);\n- Wellhub;\n- Acesso à Conexa Saúde (plataforma online de saúde mental);\n- Acesso à rede SESC;\n- Emenda de feriados e recesso de final de ano;\n- Seguro de vida;\n- Previdência privada;\n- Bolsa de estudos, auxílio para certificação e licença da Udemy;\n- Inglês corporativo (acesso à Voxy ou Michigan);\n- Acesso à nossa Universidade Corporativa (vnt/school);\n- PPR;\n- Guapeco (plano de saúde pet). \n\nVaga também para pessoas com deficiência!\n\nGostou? Então inscreva-se e participe de nosso processo seletivo!",
+  "postedAt": "2026-12-09",
+  "salary": null,
+  "url": "https://br.linkedin.com/jobs/view/1335-pessoa-desenvolvedora-android-pl-meios-de-pagamento-h%C3%ADbrido-s%C3%A3o-paulo-at-venturus-4499605203?position=30&pageNum=0&refId=bWOefpPyZ%2Fwq0bH2Q47NqA%3D%3D&trackingId=2c5I1tBXZ0wgopWyGUW6Sw%3D%3D",
+  "seniority": "Not Applicable",
+  "employmentType": "Full-time",
+  "stack": [
+   "Kotlin"
+  ],
+  "years": 0,
+  "relevant": true,
+  "mx": false,
+  "week": true,
+  "flags": [],
+  "flagScore": 0,
+  "remoteOpen": true,
+  "lang": "pt"
+ },
+ {
+  "source": "LinkedIn Remote",
+  "title": "Desarrollador de Android TV",
+  "company": "Caracol Televisión",
+  "location": "Bogota, D.C., Capital District, Colombia",
+  "remote": true,
+  "desc": "\nCARACOL TELEVISION Esta en la búsqueda de un candidato con la capacidad de construir y mantener aplicaciones nativas para Android TV y Fire TV con altos estándares de calidad, rendimiento, seguridad y accesibilidad, optimizando la experiencia de navegación con control remoto (D-pad) y la reproducción de video OTT con DRM.\n\n\nResponsabilidades\n\n\n\n- Redactar y refinar specs técnicas (requerimientos, criterios de aceptación, contratos de interfaz) para guiar a agentes de IA en la generación de código de nuevas funcionalidades y correcciones de bugs en Android TV/Fire TV.\n- Dirigir y supervisar agentes de IA durante la implementación: definir contexto, iterar sobre el código generado y corregir desviaciones respecto a la spec.\n- Revisar (code review) el código propio y el generado por IA, validando calidad, seguridad, rendimiento y cumplimiento de la spec antes de integrarlo.\n- Desarrollar y mantener interfaces con Jetpack Compose for TV y/o Leanback, optimizando la navegación por foco, D-pad y los patrones de experiencia propios de TV.\n- Integrar y mantener la reproducción de video con ExoPlayer/Media3, incluyendo soporte de HLS/DASH y DRM Widevine.\n- Escribir y mantener pruebas unitarias e instrumentadas, incluyendo pruebas generadas o apoyadas por IA; apoyar pruebas automatizadas (Espresso, UI Automator o Maestro) junto a QA.\n- Diagnosticar y resolver incidentes de reproducción, crashes, ANR y problemas de rendimiento específicos de TV (jank, dropped frames), apoyándose en agentes de IA para acelerar el diagnóstico.\n\n\nEstudios de pregrado\nIngeniería de Sistemas, Electrónica, Telecomunicaciones o afines.\nEstudios de postgrado\nEspecialización o maestría afín al desarrollo de software, producto digital o plataformas de streaming.\nConocimientos específicos\nKotlin, Jetpack Compose for TV, Leanback, ExoPlayer/Media3, SDKs de Android TV y Fire TV, DRM Widevine, HLS/DASH.\nandroidtv, Kotlin, Desarrollo con ia, ExoPlayer, HLS/DASH, Jetpack Compose for TV\nIdiomas\nInglés: nivel B2 o superior.\n\n\nContrato a Término Indefinido\n\n",
+  "postedAt": "2026-12-11",
+  "salary": null,
+  "url": "https://co.linkedin.com/jobs/view/desarrollador-de-android-tv-at-caracol-televisi%C3%B3n-4501531473?position=27&pageNum=0&refId=bWOefpPyZ%2Fwq0bH2Q47NqA%3D%3D&trackingId=FPnd9NP8hDyzhztZKDXXJg%3D%3D",
+  "seniority": "Mid-Senior level",
+  "employmentType": "Full-time",
+  "stack": [
+   "Kotlin",
+   "Jetpack Compose",
+   "Jetpack",
+   "Testing",
+   "Espresso",
+   "Security",
+   "A11y",
+   "Compose"
+  ],
+  "years": 0,
+  "relevant": true,
+  "mx": false,
+  "week": true,
+  "flags": [
+   [
+    "low",
+    "Puesto senior sin banda salarial",
+    "Título senior pero la oferta no publica compensación — negocia antes de invertir tiempo en el proceso."
+   ]
+  ],
+  "flagScore": 1,
+  "remoteOpen": true,
+  "lang": "es"
+ },
+ {
+  "source": "LinkedIn Remote",
+  "title": "Desenvolvimento Mobile (Android) Pleno",
+  "company": "DBC Company",
+  "location": "Brazil",
+  "remote": true,
+  "desc": "Quais serão suas responsabilidades?\n\n\n\n- Apoiar iniciativas técnicas do app, garantindo qualidade, consistência e confiabilidade;\n- Antecipar falhas, gargalos e incidentes, atuando com pensamento crítico e orientado a diagnóstico;\n- Garantir monitoramento contínuo, estabilidade e métricas do aplicativo;\n- Contribuir nas discussões de roadmap técnico e de negócio, trazendo visão mobile para decisões estratégicas;\n- Propor melhorias contínuas no fluxo, experiência e performance do app.\n\nO que é necessário para participar desse processo seletivo?\n\n\n\n- Experiência sólida em desenvolvimento Android nativo com Kotlin.\n- Experiência com Jetpack Compose e desenvolvimento declarativo de interfaces.\n- Conhecimento de Kotlin Coroutines, Flow e StateFlow.\n- Conhecimento de Clean Architecture, MVI e arquitetura multimodular.\n- Domínio dos princípios de orientação a objetos, SOLID, Clean Code e Design Patterns.\n- Experiência com injeção de dependências(Koin).\n- Experiência com integração de APIs REST.\n- Conhecimento de Retrofit, OkHttp, Moshi e Kotlin Serialization.\n- Conhecimento do ciclo de vida de componentes Android e gerenciamento de estados.\n- Experiência com desenvolvimento de testes unitários.\n- Conhecimento de Gradle e gerenciamento de dependências.\n- Experiência com Git e processos de Code Review.\n- Conhecimento de boas práticas de segurança no desenvolvimento mobile.\n- Capacidade de análise, investigação e resolução de problemas técnicos.\n- Conhecimento de Firebase Analytics, Crashlytics e Remote Config.\n- Conhecimento de Jacoco, Detekt e Android Lint.\n- Experiência no segmento financeiro.\n\nPor que fazer parte do time DBC Company?\n\n\n\n-  Somos a 1ª melhor empresa para trabalhar no Rio Grande do Sul, a 10ª melhor empresa para trabalhar do Brasil e conquistamos o 4º lugar no Ranking GPTW de Tecnologia da Informação, segundo o GPTW 2026;\n-  Todos os profissionais que estão alocados em clientes e/ou projetos são acompanhados por Gestor da DBC e também por Business Partner;\n-  A DBC incentiva seus colaboradores a obterem certificações relacionadas à sua área de atuação e alinhadas com sua Gestão DBC.\n\nO que é importante saber?\n\n\n\n-  Nosso time promove um ambiente seguro para todos os profissionais independente de sua etnia, crença religiosa, orientação sexual, identidade de gênero, idade, etc.\n-  Essa vaga também é destinada a Pessoas com Deficiência.\n\n",
+  "postedAt": "2026-12-10",
+  "salary": null,
+  "url": "https://br.linkedin.com/jobs/view/desenvolvimento-mobile-android-pleno-at-dbc-company-4499713253?position=26&pageNum=0&refId=bWOefpPyZ%2Fwq0bH2Q47NqA%3D%3D&trackingId=jenLzjentinzOlWyAVHSFQ%3D%3D",
+  "seniority": "Mid-Senior level",
+  "employmentType": "Full-time",
+  "stack": [
+   "Kotlin",
+   "Jetpack Compose",
+   "Jetpack",
+   "Coroutines",
+   "Flow",
+   "Retrofit",
+   "OkHttp",
+   "Koin",
+   "MVI",
+   "Clean Architecture",
+   "Firebase",
+   "Gradle",
+   "Git",
+   "REST",
+   "Compose"
+  ],
+  "years": 0,
+  "relevant": true,
+  "mx": false,
+  "week": true,
+  "flags": [
+   [
+    "low",
+    "Puesto senior sin banda salarial",
+    "Título senior pero la oferta no publica compensación — negocia antes de invertir tiempo en el proceso."
+   ],
+   [
+    "mid",
+    "Stack inflado",
+    "Lista 15 tecnologías/áreas para un solo puesto: Kotlin, Jetpack Compose, Jetpack, Coroutines, Flow, Retrofit, OkHttp, Koin, MVI, Clean Architecture, Firebase, Gradle, Git, REST…"
+   ]
+  ],
+  "flagScore": 3,
+  "remoteOpen": true,
+  "lang": "pt"
+ },
+ {
+  "source": "LinkedIn Remote",
+  "title": "Senior Android Developer (AI Driven)",
+  "company": "Jobgether",
+  "location": "Brazil",
+  "remote": true,
+  "desc": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Android Developer (AI Driven) based in Brazil.\n\nAs a Senior Android Developer, you will lead the modernization and development of enterprise-grade mobile applications, combining deep Android expertise with AI-driven engineering practices. You will take ownership of projects from technical planning through production delivery, using AI coding agents to accelerate development while maintaining high standards of quality and security. The role involves designing modern mobile architectures, integrating AI capabilities, and solving complex technical challenges across mobile and backend systems. You will collaborate directly with clients and cross-functional teams to deliver solutions that create measurable business value. You will also help shape engineering standards, mentor other developers, and promote effective AI-native development practices. This remote opportunity suits an autonomous, proactive engineer who thrives in a fast-evolving technology environment.\n\nAccountabilities\n\n\n\n- Lead end-to-end mobile application delivery, from technical planning and implementation to testing, release, and production support. \n- Modernize legacy Android applications by analyzing, refactoring, and improving existing codebases and architectures using AI-driven development practices. \n- Design and develop modern native Android applications that integrate with AI capabilities, APIs, and enterprise systems. \n- Define technical approaches for mobile architecture, AI interaction patterns, and system integration strategies. \n- Make architectural decisions that balance performance, security, scalability, maintainability, and cost. \n- Establish automated testing, monitoring, and safety practices for AI-powered mobile solutions. \n- Troubleshoot complex production issues involving mobile applications, AI models, and backend systems. \n- Use AI coding agents throughout the software development lifecycle, including technical discovery, implementation, testing, documentation, code review, and troubleshooting. \n- Break down complex engineering challenges into clear, actionable tasks for AI agents and critically validate their generated output. \n- Apply human-in-the-loop practices and appropriate AI guardrails to ensure reliable, secure, and high-quality results. \n- Partner directly with client business and technical teams to address mobile modernization challenges and deliver effective solutions. \n- Mentor engineers in AI-native mobile development and contribute to technical standards and engineering best practices. \n- Work within Agile/Scrum environments and support continuous improvement across delivery processes. \n\nRequirements\n\n\n\n- Proven experience as a Senior Android Developer or Senior Mobile Engineer. \n- Strong experience in native Android development using Kotlin and the Android SDK. \n- Hands-on experience with Jetpack Compose and traditional Android UI development using XML. \n- Strong understanding of MVVM, Clean Architecture, modularization, and SOLID principles. \n- Experience with Kotlin Coroutines and Flow for asynchronous programming. \n- Experience integrating REST APIs and implementing authentication, networking, and local data storage. \n- Strong automated testing experience, including unit, integration, and UI testing with tools such as JUnit, MockK, Espresso, or Roborazzi. \n- Experience with CI/CD pipelines, Gradle, Android build processes, and production release management. \n- Demonstrated ability to maintain, refactor, and modernize legacy Android applications. \n- Hands-on experience with AI coding agents such as Claude Code, GitHub Copilot, Cursor, or similar tools. \n- Experience applying AI throughout the software development lifecycle, from technical discovery and implementation to testing, documentation, code review, and troubleshooting. \n- Understanding of prompt engineering and specification-driven development. \n- Ability to evaluate and validate AI-generated code against architecture, security, and quality standards. \n- Knowledge of human-in-the-loop practices, AI guardrails, and the trade-offs between development productivity, quality, and AI processing costs. \n- Ability to adapt continuously to emerging AI tools, models, and engineering practices. \n- Strong ownership and accountability for end-to-end delivery. \n- Excellent communication, collaboration, analytical, and problem-solving skills. \n- Ability to work directly with business and technical stakeholders and operate autonomously in complex environments. \n- Proactive mindset focused on business outcomes and continuous improvement. \n- Experience mentoring and supporting other engineers. \n- Experience working with Agile/Scrum frameworks and tools such as Jira. \n- Intermediate English proficiency or higher. \n- Demonstrated experience delivering enterprise-grade mobile applications to production, making sound technical and architectural decisions, and working effectively in cross-functional teams. \n\nNice To Have\n\n\n\n- Experience developing custom AI agents, reusable agent skills, and agentic workflows. \n- Familiarity with Model Context Protocol (MCP) and agent orchestration frameworks. \n- Experience integrating generative AI capabilities into mobile applications. \n- Experience with LLM evaluation, monitoring, and observability. \n- Knowledge of AI model selection and token optimization. \n- Experience with feature flags and progressive rollouts. \n- Experience with mobile production monitoring. \n- Previous experience as a Forward Deployed Engineer (FDE) or in a similar client-facing engineering role. \n\nBenefits\n\n\n\n- Health and dental insurance. \n- Meal and food allowances. \n- Childcare assistance. \n- Extended paternity leave. \n- Life insurance. \n- Profit Sharing and Results Participation (PLR). \n- Partnerships with gyms, fitness, and wellness professionals through Wellhub (Gympass) and TotalPass. \n- Access to a continuous learning platform. \n- Discounts through a benefits club. \n- Free online resources dedicated to physical, mental, and overall well-being. \n- Pregnancy and responsible parenting courses. \n- Partnerships with online learning platforms. \n- Access to a language learning platform. \n\nHow Jobgether Works\n\nWe use an AI-powered matching process to ensure your application is reviewed quickly, objectively, and fairly against the role's core requirements. Our system identifies the top-fitting candidates, and this shortlist is then shared directly with the hiring company. The final decision and next steps (interviews, assessments) are managed by their internal team.\n\nWe appreciate your interest and wish you the best!\n\n Why Apply Through Jobgether?\n\nData Privacy Notice: By submitting your application, you acknowledge that Jobgether will process your personal data to evaluate your candidacy and share relevant information with the hiring employer. This processing is based on legitimate interest and pre-contractual measures under applicable data protection laws (including GDPR). You may exercise your rights (access, rectification, erasure, objection) at any time.\n\nWe may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.\n\n",
+  "postedAt": "2026-12-11",
+  "salary": null,
+  "url": "https://br.linkedin.com/jobs/view/senior-android-developer-ai-driven-at-jobgether-4499784888?position=25&pageNum=0&refId=bWOefpPyZ%2Fwq0bH2Q47NqA%3D%3D&trackingId=Ov%2FHkTUyaRywGJgsE4Gt%2FQ%3D%3D",
+  "seniority": "Not Applicable",
+  "employmentType": "Full-time",
+  "stack": [
+   "Kotlin",
+   "Jetpack Compose",
+   "Android SDK",
+   "Jetpack",
+   "Coroutines",
+   "Flow",
+   "MVVM",
+   "Clean Architecture",
+   "Gradle",
+   "Git",
+   "CI/CD",
+   "Testing",
+   "Espresso",
+   "REST",
+   "Security",
+   "Compose"
+  ],
+  "years": 0,
+  "relevant": true,
+  "mx": false,
+  "week": true,
+  "flags": [
+   [
+    "low",
+    "Puesto senior sin banda salarial",
+    "Título senior pero la oferta no publica compensación — negocia antes de invertir tiempo en el proceso."
+   ],
+   [
+    "mid",
+    "Stack inflado",
+    "Lista 16 tecnologías/áreas para un solo puesto: Kotlin, Jetpack Compose, Android SDK, Jetpack, Coroutines, Flow, MVVM, Clean Architecture, Gradle, Git, CI/CD, Testing, Espresso, REST…"
+   ],
+   [
+    "mid",
+    "Lista de responsabilidades enorme",
+    "57 bullets de requisitos/responsabilidades sin compensación acorde."
+   ]
+  ],
+  "flagScore": 5,
+  "remoteOpen": true,
+  "lang": "en"
+ },
+ {
+  "source": "LinkedIn Remote",
+  "title": "Android Developer",
+  "company": "Deloitte",
+  "location": "Queretaro Metropolitan Area",
+  "remote": false,
+  "desc": "\nAndroid Developer – Consultant – Americas Delivery Mexico (ADMX) \n\n\nAre you an experienced, passionate pioneer in technology? An Android Developer Consultant who wants to work in a collaborative environment? As an experienced Android Developer Consultant you will have the ability to share new ideas and collaborate on projects as a consultant without the extensive demands of travel. Americas Delivery Mexico (ADMX) leverages scale and talent to provide high quality, cost-effective service to our clients.\n\n\nADMX is a member of the Global Delivery Network which has presence across the world with Delivery centers in the United States, Romania, India, Spain, China, and the Philippines. ADMX is in Queretaro, Mexico. We provide consulting services to help our clients achieve a higher level of service in operational efficiency and business value. We are a team of professionals passionate about serving clients with distinction and learning, and we are driven by our purpose: Making an impact that matters for our clients, our people, and society.\n\n\nWork you’ll do/Responsibilities \n\n\nAs a Consultant at Deloitte, you will work within an engagement team and be responsible for supporting the overall project goals and objectives. In this role, you will interact with stakeholders and cross-functional teams. It is expected that you will be able to perform independent tasks as well as provide technical guidance to team members, as needed. \n\n\n\n- Implement features in Kotlin and Jetpack Compose following the defined architecture.\n- Write tests, fix bugs, and participate in code reviews.\n- Leverage Claude and AI agents to develop, debug, and document, understanding and validating every output.\n- Communicate with the team and client in English.\n\n\nThe Team \n\n\nOur Deloitte Customer team empowers organizations to build deeper relationships with customers through innovative strategies, advanced analytics, Generative AI, transformative technologies, and creative design. We can enhance customer experiences and drive sustained growth and customer value creation and capture, through customer and commercial strategies, digital products and innovation, marketing, commerce, sales, and service. We are a team of strategists, data scientists, operators, creatives, designers, engineers, and architects. Our team balances business strategy, technology, creativity, and ongoing managed services to solve the biggest problems that affect customers, partners, constituents, and the workforce.\n\n\nQualifications\n\n\nRequired\n\n- 3-5+ years of consulting and/or industry experience.\n- Completion of course of study/Egresado in Computer Science/IT/Computer Engineering, or any pertinent field or industry, or equivalent years of experience.\n- Responsible for supporting and independently completing project tasks.\n- Advanced English level.\n- 3-5+ years of native Android experience; Kotlin, Coroutines/Flow, Compose, Retrofit, Room, and dependency injection.\n- Advanced English (B2+/C1): fluent communication in dailies, demos, and documentation.\n- Daily use of AI in development (Claude, Claude Code, or similar) and a drive to master agents.\n- Working knowledge of Git, REST APIs, and basic testing.\nApplicants must be legally authorized to work in Mexico at the time of hire; limited sponsorship may be available for this role based on business need and applicable law.\n\n\nPreferred\n\n- Codex, Cursor, Copilot, MCPs.\n- Experience with CI/CD and Google Play publishing.\n- Interest in Flutter/KMP.\n\n\nBenefits\nAt Deloitte, we know that great people make a great organization. We value our people and offer employees a broad range of benefits. Learn more about what working at Deloitte can mean for you.\n\n\nOur people and culture\nOur inclusive culture empowers our people to be who they are, contribute to their unique perspectives, and make a difference individually and collectively. It enables us to leverage different ideas and perspectives and bring more creativity and innovation to help solve our clients' most complex challenges. This makes Deloitte one of the most rewarding places to work.\n\n\nProfessional development\nFrom entry-level employees to senior leaders, we believe there’s always room to learn. We offer opportunities to build new skills, take on leadership opportunities and connect and grow through mentorship. From on-the-job learning experiences to formal development programs, our professionals have a variety of opportunities to continue to grow throughout their career.\n\n\nAccommodations\nWe are committed to providing equal opportunity and reasonable accommodation for people with disabilities. To request a reasonable accommodation, contact our Talent Relations team at USTalentCICInbox@deloitte.com\n\n\nAs used in this posting, \"Deloitte\" means Deloitte Consulting LLP, a subsidiary of Deloitte LLP. Please see www.deloitte.com/us/about for a detailed description of the legal structure of Deloitte LLP and its subsidiaries.\nAll qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability or protected veteran status, or any other legally protected basis, in accordance with applicable law.",
+  "postedAt": "2026-12-02",
+  "salary": null,
+  "url": "https://mx.linkedin.com/jobs/view/android-developer-at-deloitte-4496935553?position=31&pageNum=0&refId=bWOefpPyZ%2Fwq0bH2Q47NqA%3D%3D&trackingId=Cp0czbAxmRqPvngjDU40vg%3D%3D",
+  "seniority": "Mid-Senior level",
+  "employmentType": "Full-time",
+  "stack": [
+   "Kotlin",
+   "KMP",
+   "Jetpack Compose",
+   "Jetpack",
+   "Coroutines",
+   "Flow",
+   "Retrofit",
+   "Room",
+   "Play Store",
+   "Git",
+   "CI/CD",
+   "REST",
+   "Flutter",
+   "Compose"
+  ],
+  "years": 5,
+  "relevant": true,
+  "mx": true,
+  "week": false,
+  "flags": [
+   [
+    "mid",
+    "5+ años sin publicar sueldo",
+    "Exige 5+ años de experiencia y no revela banda salarial."
+   ],
+   [
+    "low",
+    "Puesto senior sin banda salarial",
+    "Título senior pero la oferta no publica compensación — negocia antes de invertir tiempo en el proceso."
+   ],
+   [
+    "mid",
+    "Stack inflado",
+    "Lista 14 tecnologías/áreas para un solo puesto: Kotlin, KMP, Jetpack Compose, Jetpack, Coroutines, Flow, Retrofit, Room, Play Store, Git, CI/CD, REST, Flutter, Compose…"
+   ]
+  ],
+  "flagScore": 5,
+  "remoteOpen": false,
+  "lang": "en"
+ },
+ {
+  "source": "LinkedIn Remote",
+  "title": "Engenheiro de Software Pl. (Android)",
+  "company": "PagBank",
+  "location": "São Paulo, São Paulo, Brazil",
+  "remote": false,
+  "desc": "Descrição da vaga\n\nQuando você pensa em carreira, o que vem à sua mente? Propósito? Colaboração? Ser protagonista para fazer a diferença? No PagBank temos tudo isso e muito mais. 💛\n\nEstamos em busca de pessoas que vistam a camisa com orgulho. Gente com vontade de facilitar a vida financeira das pessoas e impulsionar negócios!\n\nTá a fim de uma carreira que rende mais? Confira essa oportunidade e #VemProPags!\n\nResponsabilidades e atribuições\n\n\n\n- Sugerir mudanças em situações nas quais o processo possa ser melhorado.\n- Trabalhar em equipe atuando a nível operacional dentro dos processos definidos para entender as soluções técnicas definidas pelo time.\n- Trabalhar com BDD, TDD e pull request, promovendo um code review constante.\n- Colaborar em equipes multidisciplinares, promovendo sinergia e compartilhamento de conhecimento.\n- Estudar padrões e conceitos de engenharia de software do domínio que atua.\n- Fornecer suporte às equipes de engenharia mobile, solucionando problemas e oferecendo orientação especializada.\n- Automatizar processos manuais para aumentar a produtividade e reduzir erros.\n- Utilizar uma abordagem orientada a dados para coletar e apresentar métricas relacionadas aos processos de Integração Contínua (CI) e Entrega Contínua (CD).\n- Atuar no ciclo completo de desenvolvimento de software, desde o planejamento até a operação, garantindo a eficiência em todas as etapas.\n- Realizar revisões de código de forma proativa, identificando e corrigindo possíveis problemas de forma colaborativa.\n- Avaliar o impacto das alterações nas entregas em relação às expectativas dos clientes, garantindo a qualidade e a satisfação do usuário.\n\n\nRequisitos e qualificações\n\n\n\n- Ensino Superior completo em Ciências da Computação, Engenharia, Sistemas da Informação ou áreas correlatas.\n- Experiência com aplicativos em Android nativo.\n- Experiência com Android Support Library e Material Design.\n- Experiência com diferentes dimensões de dispositivos (tablet, celular e correlatos). \n- Experiência com GIT.\n- Experiência com fluxo de entrega com qualidade como a realização de testes, e integração contínua. \n- Experiência com a linguagem Kotlin e Java.\n- Conhecimento em Bibliotecas atuais como Jetpack.\n- Experiência com padrões de projetos e princípios do SOLID, KISS e DRY. (Injeção de dependências, uso de interfaces, testes unit).\n- Conhecimento em padrões de arquitetura MVVM ou outra que tenha domínio do uso mobile.\n- Conhecimento em automação usando Espresso.\n- Conhecimento em programação reativa.\n- Experiência com monitoramento como New relic, google Analytics, entre outros.\n- Experiência com bibliotecas comuns ao desenvolvimento Android (Retrofit, Dagger etc.).\n\n\nInformações adicionais\n\nPara se destacar nesta posição seria legal se você também tivesse:\n\n\n\n- Conhecimento em linguagem C, desenvolvimento com componentes físicos como bluetooth e impressoras.\n- Conhecimento em Jenkins ou outras plataformas de CI/CD.\n- Conhecimento em Bluetooth API, SonarQube.\n- Conhecimentos sobre o processo de distribuição do Google Play.\n- Experiência com atuação em time de agilidade (Scrum e/ou Kanban).\n\n\nOlá, somos o PagBank!\n\nTalvez você nos conheça por maquininhas ou comerciais que ficam na memória, mas somos muito mais!\n\nTodos os dias desenvolvemos produtos e soluções inspiradas pelo nosso propósito: facilitar a vida financeira das pessoas e negócios.\n\nTrabalhamos para transformar a forma como as pessoas lidam com dinheiro abrindo novas possibilidades para alcançarem seus sonhos. Como fazemos tudo isso? \n\n💛 Com gente \n\nSomos um time que joga junto! Aqui valorizamos todas as diversidades, seja de raça/etnia, gênero, idade, origem, pessoa com deficiência, orientação afetivo-sexual, constituição familiar e estética.\n\n💛 Com tecnologia \n\nO espírito disruptivo e inovador está no nosso DNA: somos parte do Grupo UOL, empresa 100% brasileira, foi pioneira na internet e transforma a vida das pessoas desde 1996.\n\n💛 Com uma só cultura\n\nTemos uma cultura forte e única, capaz de nos levar além, para continuarmos crescendo e perpetuando o nosso negócio.\n\nSomos um dos maiores bancos digitais do país e uma das fintechs mais rentáveis do segmento e certificados como um Excelente Lugar para Trabalhar pela Great Place to Work.\n\nPara vivenciar tudo isso, você terá um pacote completo de benefícios que fazem toda a diferença:\n\n\n\n- Vale-alimentação e/ou refeição.\n- Plano de saúde e odontológico.\n- Seguro de vida.\n- Parceria com TotalPass e ZenKlub.\n- Licença maternidade e paternidade estendidas.\n- Auxílio-creche.\n- Descontos de até 50% em pós-graduação e MBA de grandes instituições, como FIA, FAAP e PUCRS.\n\n\nE tem mais:\n\n\n\n- No dress code: o importante é você usar o que te faz bem.\n- #TáDeParabéns: Day off no aniversário.\n- Baby Gift: presente para recém-nascidos.\n\n\nTá a fim de uma carreira que rende mais? Vem pro nosso time imbatível!\n\n#VemProPags.",
+  "postedAt": "2026-12-12",
+  "salary": null,
+  "url": "https://br.linkedin.com/jobs/view/engenheiro-de-software-pl-android-at-pagbank-4484527641?position=23&pageNum=0&refId=bWOefpPyZ%2Fwq0bH2Q47NqA%3D%3D&trackingId=8W3Gn4i66aDlbdCo1Jgigg%3D%3D",
+  "seniority": "Mid-Senior level",
+  "employmentType": "Full-time",
+  "stack": [
+   "Kotlin",
+   "Java",
+   "Jetpack",
+   "Retrofit",
+   "Dagger",
+   "MVVM",
+   "Play Store",
+   "Material",
+   "Git",
+   "CI/CD",
+   "Espresso"
+  ],
+  "years": 0,
+  "relevant": true,
+  "mx": false,
+  "week": true,
+  "flags": [
+   [
+    "low",
+    "Puesto senior sin banda salarial",
+    "Título senior pero la oferta no publica compensación — negocia antes de invertir tiempo en el proceso."
+   ],
+   [
+    "mid",
+    "Lista de responsabilidades enorme",
+    "40 bullets de requisitos/responsabilidades sin compensación acorde."
+   ],
+   [
+    "mid",
+    "3 plataformas, 1 sueldo",
+    "Pide Android + iOS + backend en la misma posición sin pagar acorde."
+   ]
+  ],
+  "flagScore": 5,
+  "remoteOpen": false,
+  "lang": "pt"
+ },
+ {
+  "source": "LinkedIn Remote",
+  "title": "Senior Android Engineer",
+  "company": "Ampstek",
+  "location": "Argentina",
+  "remote": true,
+  "desc": "\nRole :Senior Android Engineer\nLocation : Remote – Argentina\nAbout the Role\nWe are looking for a Senior Android Engineer to design, develop, and maintain high-quality native Android applications.\n\n\nThe ideal candidate has strong hands-on experience with Kotlin and Jetpack Compose, solid knowledge of modern Android architectures, and the ability to deliver reliable, intuitive, and customer-focused mobile experiences.\n\n\nKey Responsibilities\nDesign, develop, debug, and maintain native Android applications.\n\n\nBuild and maintain mobile applications using Kotlin and Jetpack Compose.\n\n\nApply modern software architectures and best development practices.\n\n\nIntegrate REST APIs, JSON, and third-party SDKs and libraries.\n\n\nCollaborate with stakeholders and technical teams to design and deliver effective solutions.\n\n\nRequirements\nMinimum 8 years of professional experience in Android application development.\n\n\nStrong hands-on experience with Kotlin and Jetpack Compose.\n\n\nKnowledge of MVVM, Clean Architecture, and VIPER.\n\n\nExperience with Android Studio, Java, REST APIs, JSON, and third-party integrations.\n\n\nProficiency in Git and GitHub.\n\n\nExcellent communication and stakeholder management skills.\n\n\nAdvanced English proficiency (mandatory), as the role requires regular communication with international teams and stakeholders.\n\n\nWork Model\nRemote – Argentina.\n\n\nApplication Requirements\nCVs must be submitted in English. Applications with CVs in other languages will not be considered.\n\n\nThank you\nSandra\nsandra@ampstek.com",
+  "postedAt": "2026-12-14",
+  "salary": null,
+  "url": "https://ar.linkedin.com/jobs/view/senior-android-engineer-at-ampstek-4501248912?position=22&pageNum=0&refId=bWOefpPyZ%2Fwq0bH2Q47NqA%3D%3D&trackingId=awkdDRzUNBv%2BlbS19fXcxQ%3D%3D",
+  "seniority": "Mid-Senior level",
+  "employmentType": "Contract",
+  "stack": [
+   "Kotlin",
+   "Java",
+   "Jetpack Compose",
+   "Jetpack",
+   "MVVM",
+   "Clean Architecture",
+   "Git",
+   "REST",
+   "Compose"
+  ],
+  "years": 8,
+  "relevant": true,
+  "mx": false,
+  "week": true,
+  "flags": [
+   [
+    "mid",
+    "5+ años sin publicar sueldo",
+    "Exige 8+ años de experiencia y no revela banda salarial."
+   ],
+   [
+    "low",
+    "Puesto senior sin banda salarial",
+    "Título senior pero la oferta no publica compensación — negocia antes de invertir tiempo en el proceso."
+   ]
+  ],
+  "flagScore": 3,
+  "remoteOpen": true,
+  "lang": "en"
+ },
+ {
+  "source": "LinkedIn Remote",
+  "title": "Desarrolladores Mobile Android Nativo",
+  "company": "SMS Sudamérica",
+  "location": "Buenos Aires Province, Argentina",
+  "remote": false,
+  "desc": "\nNos encontramos en búsqueda de Desarrolladores Mobile Android Nativo con experiencia en el desarrollo de aplicaciones móviles, integración con servicios backend y optimización del rendimiento.\nLa posición tendrá como objetivo desarrollar aplicaciones nativas para Android, garantizando su eficiencia, seguridad y rendimiento.\n\n\nRequisitos\n\n- Entre 2 y 4 años de experiencia en desarrollo de aplicaciones nativas para Android.\n- Conocimientos avanzados de Kotlin o Java.\n- Familiaridad con Android SDK y Android Studio.\n- Experiencia en herramientas de gestión de dependencias como Gradle.\n- Conocimientos de principios de diseño de aplicaciones móviles y Material Design.\n- Experiencia en integración con APIs y servicios backend.\n- Conocimientos de optimización del rendimiento y consumo de recursos en aplicaciones móviles.\n\n\nPrincipales funciones y responsabilidades\n\n- Desarrollar aplicaciones móviles nativas para Android utilizando Java o Kotlin.\n- Integrar aplicaciones con APIs y servicios backend, gestionando los datos de manera eficiente y segura.\n- Optimizar el rendimiento de las aplicaciones, garantizando su velocidad, eficiencia y bajo consumo de recursos.\n\n\nModalidad: híbrida en Buenos Aires, Argentina.\n\n\nSi cumplís con los requisitos y estás buscando un nuevo desafío profesional, te invitamos a postularte!",
+  "postedAt": "2026-12-12",
+  "salary": null,
+  "url": "https://ar.linkedin.com/jobs/view/desarrolladores-mobile-android-nativo-at-sms-sudam%C3%A9rica-4500533586?position=17&pageNum=0&refId=bWOefpPyZ%2Fwq0bH2Q47NqA%3D%3D&trackingId=pcJGADnPZnk6pSOkYAnxSQ%3D%3D",
+  "seniority": "Mid-Senior level",
+  "employmentType": "Full-time",
+  "stack": [
+   "Kotlin",
+   "Java",
+   "Android SDK",
+   "Gradle",
+   "Material",
+   "Security"
+  ],
+  "years": 4,
+  "relevant": true,
+  "mx": false,
+  "week": true,
+  "flags": [
+   [
+    "low",
+    "Puesto senior sin banda salarial",
+    "Título senior pero la oferta no publica compensación — negocia antes de invertir tiempo en el proceso."
+   ],
+   [
+    "mid",
+    "3 plataformas, 1 sueldo",
+    "Pide Android + iOS + backend en la misma posición sin pagar acorde."
+   ]
+  ],
+  "flagScore": 3,
+  "remoteOpen": false,
+  "lang": "es"
+ },
+ {
+  "source": "LinkedIn Remote",
+  "title": "Engenheiro de Software Sr. (Android)",
+  "company": "PagBank",
+  "location": "Brazil",
+  "remote": true,
+  "desc": "Descrição da vaga\n\nQuando você pensa em carreira, o que vem à sua mente? Propósito? Colaboração? Ser protagonista para fazer a diferença? No PagBank temos tudo isso e muito mais. 💛\n\nEstamos em busca de pessoas que vistam a camisa com orgulho. Gente com vontade de facilitar a vida financeira das pessoas e impulsionar negócios!\n\nTá a fim de uma carreira que rende mais? Confira essa oportunidade e #VemProPags!\n\nResponsabilidades e atribuições\n\n\n\n-  Atuar no desenvolvimento e manutenção de bibliotecas e aplicativos.\n-  Atuar com times multidisciplinares (PO, UX, UI, QA e desenvolvedores).\n-  Atuar com desenvolvimento incremental.\n-  Acompanhar as entregas, avaliando o impacto que as mudanças ocasionarão na relação com os clientes.\n-  Atuar no desenvolvimento de soluções de segurança da conta associadas ao processo de validações e autorizações de transações.\n-  Realizar o desenvolvimento de código, priorizando automação de testes e garantindo manutenibilidade.\n-  Realizar a priorização de código com monitorização que garanta ações proativas de estabilidade.\n-  Revisar código de outros desenvolvedores, apontando riscos de regressão, segurança e testes faltantes.\n-  Garantir que mudanças em módulos compartilhados não quebrem funcionalidades existentes.\n-  Instrumentar funcionalidades com métricas e monitores antes da entrega, para ação proativa.\n\n\nRequisitos e qualificações\n\n\n\n-  Superior em Ciência da Computação, Engenharias, Sistemas da Informação ou áreas correlatas.\n-  Experiência com aplicativos em Android nativo.\n-  Experiência com AndroidX e Jetpack (Navigation, ViewModel, Paging, WorkManager).\n-  Experiência com Jetpack Compose e noções de Views/XML legado.\n-  Experiência com arquiteturas MVVM/MVI (e MVP legado) e Clean Architecture.\n-  Experiência com injeção de dependência (Koin, Hilt ou Dagger).\n-  Experiência com consumo de APIs (Retrofit, OkHttp, Gson/Moshi), incluindo tratamento de erros e parsing seguro.\n-  Experiência com GIT.\n-  Experiência com a realização de testes (unitários e de UI), code review, integração contínua, entre outros.\n-  Experiência com a linguagem Kotlin e noções de Java.\n-  Experiência com projetos modularizados (multi-módulo) e Gradle.\n-  Conhecimento em Google Play Services.\n-  Experiência em desenvolvimento de bibliotecas/SDK.\n\n\nInformações adicionais\n\nDesejável:\n\n\n\n-  Experiência com ferramentas de automação, testes unitários e instrumentados (JUnit, MockK, Robolectric, testes de Compose) e Kotlin.\n-  Experiência com programação reativa (Coroutines/Flow e RxJava).\n-  Experiência com desenvolvimento SOLID, KISS e DRY.\n-  Experiência com criptografia simétrica e assimétrica e armazenamento seguro de dados sensíveis (PII/LGPD).\n-  Experiência em ofuscação de código (R8/ProGuard).\n-  Experiência com segurança mobile (OWASP MASVS, validação de deeplinks, URLs e intents).\n-  Experiência com Design System e acessibilidade (TalkBack, contentDescription).\n-  Experiência com UI dirigida por servidor (SDUI) e fluxos multi-etapa.\n-  Experiência com Firebase (Remote Config, Messaging, Crashlytics) e ferramentas de analytics/tracking.\n-  Experiência com CI/CD (Jenkins, GitHub Actions) e fluxo de PRs empilhados.\n-  Experiência com leitura de designs no Figma.\n-  Experiência com assistentes e agentes de IA no desenvolvimento (Claude Code, GitHub Copilot), como apoio a implementação, testes, documentação e code review, sempre com revisão crítica do código gerado.\n-  Experiência com engenharia de contexto e prompts: instruções do projeto (AGENTS.md), skills reutilizáveis e playbooks de revisão para padronizar o uso de IA pelo time.\n-  Experiência com integração de IA a ferramentas via MCP (Figma, Datadog, GitHub) para ler designs, investigar métricas e automatizar tarefas.\n-  Conhecimento de boas práticas e riscos no uso de IA: não expor dados sensíveis ou PII, validar o resultado com testes e CI, e manter a responsabilidade sobre o que é entregue.\n-  Experiência com Datadog (RUM, logs, monitores e dashboards).\n\n\nOlá, somos o PagBank!\n\nTalvez você nos conheça por maquininhas ou comerciais que ficam na memória, mas somos muito mais!\n\nTodos os dias desenvolvemos produtos e soluções inspiradas pelo nosso propósito: facilitar a vida financeira das pessoas e negócios.\n\nTrabalhamos para transformar a forma como as pessoas lidam com dinheiro abrindo novas possibilidades para alcançarem seus sonhos. Como fazemos tudo isso? \n\n💛 Com gente \n\nSomos um time que joga junto! Aqui valorizamos todas as diversidades, seja de raça/etnia, gênero, idade, origem, pessoa com deficiência, orientação afetivo-sexual, constituição familiar e estética.\n\n💛 Com tecnologia \n\nO espírito disruptivo e inovador está no nosso DNA: somos parte do Grupo UOL, empresa 100% brasileira, foi pioneira na internet e transforma a vida das pessoas desde 1996.\n\n💛 Com uma só cultura\n\nTemos uma cultura forte e única, capaz de nos levar além, para continuarmos crescendo e perpetuando o nosso negócio.\n\nSomos um dos maiores bancos digitais do país e uma das fintechs mais rentáveis do segmento e certificados como um Excelente Lugar para Trabalhar pela Great Place to Work.\n\nPara vivenciar tudo isso, você terá um pacote completo de benefícios que fazem toda a diferença:\n\n\n\n- Vale-alimentação e/ou refeição.\n- Plano de saúde e odontológico.\n- Seguro de vida.\n- Parceria com TotalPass e ZenKlub.\n- Licença maternidade e paternidade estendidas.\n- Auxílio-creche.\n- Descontos de até 50% em pós-graduação e MBA de grandes instituições, como FIA, FAAP e PUCRS.\n\n\nE tem mais:\n\n\n\n- No dress code: o importante é você usar o que te faz bem.\n- #TáDeParabéns: Day off no aniversário.\n- Baby Gift: presente para recém-nascidos.\n\n\nTá a fim de uma carreira que rende mais? Vem pro nosso time imbatível!\n\n#VemProPags.",
+  "postedAt": "2026-12-03",
+  "salary": null,
+  "url": "https://br.linkedin.com/jobs/view/engenheiro-de-software-sr-android-at-pagbank-4497346454?position=18&pageNum=0&refId=bWOefpPyZ%2Fwq0bH2Q47NqA%3D%3D&trackingId=F90l9MB1oY4uWPBDgnP7%2FA%3D%3D",
+  "seniority": "Mid-Senior level",
+  "employmentType": "Full-time",
+  "stack": [
+   "Kotlin",
+   "Java",
+   "Jetpack Compose",
+   "Jetpack",
+   "Coroutines",
+   "Flow",
+   "RxJava",
+   "Retrofit",
+   "OkHttp",
+   "Hilt",
+   "Dagger",
+   "Koin",
+   "MVVM",
+   "MVI",
+   "Clean Architecture",
+   "Firebase",
+   "Gradle",
+   "Play Store",
+   "Git",
+   "CI/CD",
+   "Testing",
+   "Deep Links",
+   "Compose"
+  ],
+  "years": 0,
+  "relevant": true,
+  "mx": false,
+  "week": false,
+  "flags": [
+   [
+    "low",
+    "Puesto senior sin banda salarial",
+    "Título senior pero la oferta no publica compensación — negocia antes de invertir tiempo en el proceso."
+   ],
+   [
+    "mid",
+    "Stack inflado",
+    "Lista 23 tecnologías/áreas para un solo puesto: Kotlin, Java, Jetpack Compose, Jetpack, Coroutines, Flow, RxJava, Retrofit, OkHttp, Hilt, Dagger, Koin, MVVM, MVI…"
+   ],
+   [
+    "mid",
+    "Lista de responsabilidades enorme",
+    "49 bullets de requisitos/responsabilidades sin compensación acorde."
+   ],
+   [
+    "mid",
+    "3 plataformas, 1 sueldo",
+    "Pide Android + iOS + backend en la misma posición sin pagar acorde."
+   ]
+  ],
+  "flagScore": 7,
+  "remoteOpen": true,
+  "lang": "pt"
+ },
+ {
+  "source": "LinkedIn Remote",
+  "title": "Android mobile Developer",
+  "company": "PetSmart",
+  "location": "Heredia, Heredia, Costa Rica",
+  "remote": true,
+  "desc": "About The Team\n\nIt’s an exciting time in technology, and that buzz is felt throughout PetSmart! We are continuing to grow at a faster pace and we want to continue to provide best-in-class experiences for pets and pet parents.\n\nOur Technology team has 6 different departments: Information Security, Service Delivery, Business Enabling Systems, eCommerce &amp; Marketing Technology, Data and Stores, Services &amp; Supply Chain.\n\nWhether it’s online or in our stores, the work that the IT team does is instrumental in PetSmart’s success. We have a strategic and actionable plan underway and are looking for associates who are just as excited about it as we are.\n\nAbout the Location\n\nThis role is remote within Costa Rica. Primary working hours align with Mountain Standard Time (MST) in Phoenix, Arizona. On-site attendance is required as needed and during visits by company vice presidents; there is no fixed on-site schedule.\n\nParticipation in a rotating on-call schedule is required, providing 24/7 coverage for one week, currently estimated at approximately once per month. Additional after-hours work may be required based on business needs. Opportunities to work voluntarily on holidays will be offered.\n\nHybrid Position.\n\nAbout The Job\n\nAt PetSmart, we’re passionate about pets and the people who love them. Our mobile team helps pet parents connect with the products, services, and support they need. We’re looking for a Mobile Software Engineer who brings thoughtful engineering, curiosity, and a collaborative approach to building useful, reliable mobile experiences.\n\nYou’ll independently deliver meaningful features in our mobile apps and own components from technical design through release and ongoing support. Working with Product Owners, designers, QA, backend engineers, and business partners, you’ll help turn customer and business needs into well-built experiences.\n\nWhat you’ll do\n\n\n\n- Build native mobile experiences. Develop and maintain features with attention to usability, accessibility, performance, and reliability.\n- Own features and components. Take work through technical design, implementation, testing, release, and follow-up. Work independently while seeking input when complexity, risk, or dependencies call for it.\n- Help shape achievable plans. Analyze requirements, contribute informed estimates, break stories into practical tasks, and explain technical constraints and trade-offs.\n- Make thoughtful design decisions. Produce feature-level technical designs that fit established architecture and conventions. Partner with senior engineers and a Lead Engineer on decisions with broader impact.\n- Connect mobile experiences with supporting systems. Integrate APIs and third-party services, working with partner teams to clarify contracts, dependencies, and failure scenarios.\n- Build quality into delivery. Write maintainable code and appropriate automated tests, contribute to code and design reviews, and collaborate with QA on customer journeys and edge cases.\n- Improve reliability. Diagnose issues independently, add useful logging and validation, use monitoring to understand production behavior, and address underlying causes to reduce repeat defects.\n- Contribute to team practices. Participate in planning, refinement, reviews, and retrospectives. Suggest practical improvements and evaluate or prototype tools and approaches when useful.\n- Communicate and support others. Keep progress, risks, and dependencies visible. Share knowledge, pair on challenging work, provide constructive feedback, and mentor junior engineers.\n\nYou’ll make decisions within the features and components you own, with support from senior engineers and the Lead Engineer for broader architecture and project direction.\n\nWhat you’ll bring\n\n\n\n- Professional experience building and shipping native mobile applications for iOS or Android, with the ability to deliver meaningful features independently. Around three or more years of relevant experience is a useful guide; demonstrated skills and equivalent experience matter.\n- Strong proficiency in native mobile development using Swift for iOS or Kotlin for Android.\n- Experience building mobile interfaces with SwiftUI or Jetpack Compose, including managing UI state and integrating with existing platform components such as UIKit or Android Views.\n- Experience handling asynchronous work and data updates using Swift concurrency (async/await) or Kotlin coroutines and Flow, including cancellation, error handling, and safe UI updates.\n- An understanding of mobile application lifecycle, navigation, and state management, with experience structuring features into maintainable, testable components.\n- Experience integrating APIs and handling loading states, errors, and local data persistence.\n- Experience writing automated tests and using platform debugging and profiling tools to investigate defects and performance issues.\n- Familiarity with Git, pull requests, continuous integration, automated builds, and mobile release workflows.\n- Experience working in an Agile team and contributing to refinement, estimation, and delivery.\n- The ability to understand business requirements, explain technical choices clearly, and collaborate with engineering and non-engineering partners.\n- A practical approach to balancing delivery needs with maintainability and longer-term technical direction.\n- Relevant software engineering knowledge gained through professional experience, education, or a combination of both.\n\nHelpful experience\n\nThese are additional strengths, rather than requirements for every candidate:\n\n\n\n- Experience developing for both iOS and Android, particularly with Swift/SwiftUI and Kotlin/Jetpack Compose.\n- Building accessible mobile interfaces and supporting assistive technologies.\n- Working with app store submissions, release automation, and staged rollouts.\n- Using crash reporting, analytics, and performance monitoring to improve released features.\n- Building retail, e-commerce, loyalty, or appointment-booking experiences.\n- Working on applications with a large customer base or integrations across multiple enterprise systems.\n- Improving development practices, evaluating new technologies, or mentoring junior engineers.\n\nBring your perspective\n\nGreat mobile experiences come from people with different backgrounds, experiences, and ways of thinking. Even if you don’t meet every preferred qualification, if you can independently deliver quality mobile software, enjoy collaborating, and want to make everyday experiences better for pet parents, we’d love to hear from you.\n\nAbout The Culture\n\nOur associates are the heart of Team PetSmart. Together, we’re building the best team in retail through our values-based culture, connection, and teamwork. Our goal is to create a culture where associates learn and grow together, thrive as effective teams and challenge each other to be the best they can be.\n\nOur Costa Rica office offers outstanding amenities in a fun and rewarding workplace including:\n\n\n\n- You will be able to bring your pets to work!\n- Free access to UltraPark gym facility\n- Learn more about  here: https://www.lifeatpetsmart.com/life-at-petsmart/\n- Check out Associate stories and share in some celebrations at PetSmart: https://www.blog.lifeatpetsmart.com/\n- Will have medical, dental &amp; vision benefits for all associates\n- Offer paid time off including holidays and discretionary days\n\nPetSmart provides an equal opportunity for all associates and job applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, veteran status or other legally protected characteristics.",
+  "postedAt": "2026-12-08",
+  "salary": null,
+  "url": "https://cr.linkedin.com/jobs/view/android-mobile-developer-at-petsmart-4497476978?position=14&pageNum=0&refId=bWOefpPyZ%2Fwq0bH2Q47NqA%3D%3D&trackingId=FzLYZgBcP3hjIo1hwxVjdw%3D%3D",
+  "seniority": "Not Applicable",
+  "employmentType": "Contract",
+  "stack": [
+   "Kotlin",
+   "Jetpack Compose",
+   "Jetpack",
+   "Coroutines",
+   "Flow",
+   "Git",
+   "iOS/Swift",
+   "Security",
+   "A11y",
+   "Compose"
+  ],
+  "years": 0,
+  "relevant": true,
+  "mx": false,
+  "week": true,
+  "flags": [
+   [
+    "mid",
+    "Lista de responsabilidades enorme",
+    "34 bullets de requisitos/responsabilidades sin compensación acorde."
+   ],
+   [
+    "mid",
+    "3 plataformas, 1 sueldo",
+    "Pide Android + iOS + backend en la misma posición sin pagar acorde."
+   ],
+   [
+    "low",
+    "Señal extraña",
+    "«24/7» — disponibilidad fuera de horario"
+   ]
+  ],
+  "flagScore": 5,
+  "remoteOpen": true,
+  "lang": "en"
+ },
+ {
+  "source": "LinkedIn Remote",
+  "title": "Senior Android Engineer",
+  "company": "Jobgether",
+  "location": "Brazil",
+  "remote": false,
+  "desc": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Android Engineer based in Brazil.\n\nAs a Senior Android Engineer, you will take ownership of Android development for the launch of innovative connected-device products across Android, iOS, and Web platforms. You will play a key role in building and delivering mobile experiences, from initial onboarding and device pairing to settings, controls, and firmware updates. Working in a fast-paced, evolving environment, you will collaborate closely with Firmware, Backend, and UX teams to ensure successful product releases. You will contribute to technical architecture decisions, improve device connectivity and synchronization, and help establish scalable engineering frameworks. You will also leverage AI-assisted development tools to enhance coding, testing, code reviews, and troubleshooting. This is an opportunity to make a significant technical impact while helping bring new hardware experiences to market.\n\nAccountabilities\n\nIn this role, you will be responsible for developing reliable Android solutions, supporting product launches, and ensuring seamless collaboration across engineering teams. Your main responsibilities will include:\n\n\n\n- Design, develop, test, and release Android features for new device launches, including onboarding, pairing, device configuration, controls, and firmware updates. \n- Own the Android development lifecycle from early Alpha and Beta stages through General Availability (GA). \n- Collaborate with Firmware, Backend, and UX teams to deliver integrated end-to-end product experiences. \n- Investigate and resolve technical regressions during pre-launch testing and after production releases by analyzing logs, reproducing reported issues, and identifying root causes. \n- Coordinate with QA teams by providing clear debugging information, root cause analysis (RCA) documentation, and actionable technical handoffs. \n- Contribute to technical architecture and design decisions for new device categories, including device-state synchronization and extensible development frameworks. \n- Apply AI-assisted tools throughout the engineering lifecycle, including implementation, code reviews, automated testing, and issue triage. \n- Participate in code reviews, continuous integration, and ongoing improvements to development practices. \n\nRequirements\n\nThe ideal candidate combines strong Android engineering expertise with practical experience developing reliable applications that interact with connected hardware. You should demonstrate the following qualifications and capabilities:\n\n\n\n- At least 5 years of professional Android development experience using Kotlin, with Java knowledge considered an advantage. \n- Proven experience shipping and maintaining Android applications in production environments at scale. \n- Strong understanding of Android fundamentals, including clean architecture, ViewModel, Kotlin Coroutines and Flow, Fragment/XML-based interfaces, and dependency injection using Dagger 2. \n- Experience developing hardware-connected mobile features, such as device pairing, provisioning, Bluetooth Low Energy (BLE), wireless communication protocols, and firmware updates. Relevant IoT experience is also valuable. \n- Strong debugging and problem-solving abilities, with the capacity to investigate complex issues and identify root causes. \n- Clear written communication skills for technical documentation, RCA reports, QA handoffs, and engineering decisions. \n- Experience with CI/CD pipelines, automated unit and UI testing, and collaborative code review processes. \n- Practical experience using AI-powered coding tools, along with an interest in applying AI to testing, code review, and technical troubleshooting. \n- Ability to adapt to evolving technical requirements, changing specifications, and deadline-driven development environments. \n\nAdditional Experience That Would Be Considered An Advantage\n\n\n\n- Familiarity with smart-home technologies, IoT ecosystems, BLE, and mesh networking standards. \n- Previous experience developing applications for consumer hardware products. \n- Experience coordinating multi-platform product launches involving Android, iOS, and Web teams. \n- Knowledge of Kotlin 2, Retrofit, ViewBinding, Dagger 2, Coroutines/Flow, and Fragment/XML-based development. \n- Experience working with large, multi-module Android applications built around clean architecture principles. \n- Familiarity with Matter device connectivity and other modern wireless communication standards. \n\nBenefits\n\n\n\n- Opportunity to join a growing international business during an exciting period of expansion. \n- Dynamic and entrepreneurial working environment. \n- Opportunity to contribute to innovative products and new device launches. \n- Collaborative environment involving multidisciplinary engineering teams. \n- Exposure to modern Android technologies, connected devices, and AI-assisted development practices. \n- Opportunity to influence technical architecture and contribute to product development from early stages through market release. \n\nHow Jobgether Works\n\nWe use an AI-powered matching process to ensure your application is reviewed quickly, objectively, and fairly against the role's core requirements. Our system identifies the top-fitting candidates, and this shortlist is then shared directly with the hiring company. The final decision and next steps (interviews, assessments) are managed by their internal team.\n\nWe appreciate your interest and wish you the best!\n\n Why Apply Through Jobgether?\n\nData Privacy Notice: By submitting your application, you acknowledge that Jobgether will process your personal data to evaluate your candidacy and share relevant information with the hiring employer. This processing is based on legitimate interest and pre-contractual measures under applicable data protection laws (including GDPR). You may exercise your rights (access, rectification, erasure, objection) at any time.\n\nWe may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.\n\n",
+  "postedAt": "2026-12-10",
+  "salary": null,
+  "url": "https://br.linkedin.com/jobs/view/senior-android-engineer-at-jobgether-4499654208?position=24&pageNum=0&refId=bWOefpPyZ%2Fwq0bH2Q47NqA%3D%3D&trackingId=s12pLdl4jHCbkFwmODpiWA%3D%3D",
+  "seniority": "Not Applicable",
+  "employmentType": "Full-time",
+  "stack": [
+   "Kotlin",
+   "Java",
+   "Coroutines",
+   "Flow",
+   "Retrofit",
+   "Dagger",
+   "Clean Architecture",
+   "CI/CD"
+  ],
+  "years": 5,
+  "relevant": true,
+  "mx": false,
+  "week": true,
+  "flags": [
+   [
+    "mid",
+    "5+ años sin publicar sueldo",
+    "Exige 5+ años de experiencia y no revela banda salarial."
+   ],
+   [
+    "low",
+    "Puesto senior sin banda salarial",
+    "Título senior pero la oferta no publica compensación — negocia antes de invertir tiempo en el proceso."
+   ],
+   [
+    "mid",
+    "3 plataformas, 1 sueldo",
+    "Pide Android + iOS + backend en la misma posición sin pagar acorde."
+   ]
+  ],
+  "flagScore": 5,
+  "remoteOpen": false,
+  "lang": "en"
+ },
+ {
+  "source": "LinkedIn Remote",
+  "title": "Ssr Android Developer",
+  "company": "Baufest",
+  "location": "Buenos Aires Province, Argentina",
+  "remote": false,
+  "desc": "\nEn Baufest, nuestra misión es mejorar la vida con tecnología, generando un impacto positivo en la sociedad. Por ello, buscamos un/a Android Developer SSr para sumarse a nuestro equipo de profesionales.\n\n\nResponsabilidades\n\n- Implementar pantallas y funcionalidades a partir de especificaciones y diseños en Figma, usando el design system interno.\n- Integrar las pantallas con los servicios del BFF, adaptando la solución a la arquitectura existente.\n- Corregir bugs y hacer mejoras sobre código existente.\n- Investigar errores y contribuir a la estabilidad y el rendimiento de la app.\n- Escribir tests unitarios y de UI de lo que desarrolla.\n- Abrir PRs y participar en code reviews.\n- Estimar las tareas propias y comunicar avances y bloqueos.\n- Usar herramientas de IA generativa como asistente, siguiendo los lineamientos del equipo.\n\n\nRequisitos\n\n- Mínimo 2 años de experiencia profesional en desarrollo Android nativo.\n- Kotlin aplicando patrones MVVM y Repository, con nociones de Clean Architecture y separación de responsabilidades entre capas.\n- Ciclo de vida de Android y ViewModel.\n- Jetpack Compose y Material Design 3, con manejo de estado mediante StateFlow.\n- Coroutines y Flow (StateFlow y SharedFlow).\n- Navigation Component o equivalente, incluyendo deep links y back stack.\n- Integración con APIs REST mediante Retrofit y OkHttp, y serialización con Kotlinx Serialization, Moshi o equivalente.\n- Manejo de estados de carga y error, fallos de red y tratamiento seguro de datos.\n- Inyección de dependencias con Hilt o Dagger, incluyendo scopes y ciclo de vida.\n- Gradle, preferentemente con Kotlin DSL, y nociones de modularización.\n- Tests unitarios y de UI con JUnit, MockK o Mockito, Espresso y Compose Testing.\n- Git, trabajo con PRs y prácticas de integración continua.\n- Firebase Crashlytics u otras herramientas de monitoreo.\n- Uso de asistentes de IA (GitHub Copilot, Claude, etc.) con revisión crítica del código generado y respetando las políticas de seguridad y confidencialidad.\n\n\nRequisitos deseables:\n\n- Experiencia manteniendo interfaces con Views/XML y Material Design 2.\n\n\nTe ofrecemos \n\n- BAU COMPENSATIONS: Evaluación anual de desempeño y revisión de categorización.\n- BAU LUNCH: Recibirás un cupón de Pedidos Ya cada viernes del mes\n- BAU INTERNET: Reintegro mensual parcial de tu factura\n- BAU ANTI-TRAFFIC: En caso de que tu contratación sea en modalidad Híbrida, tendrás opción de elegir tu rango de horario laboral mientras lo avale el proyecto.\n- BAU UTILITIES: ¡Luego de trabajar 4 años con la misma notebook en Baufest, será tuya!\n- BAU FAMILY: Maternidad y Paternidad. Softlanding para las madres baufesianas y Paternidad (10 días hábiles de licencia). Flexibilidad horaria planificada\n- BAU HEALTH: Medicina prepaga de primer nivel para grupo familiar; Reintegro trimestrales por actividad deportiva\n- BAU DAYs: Día de cumpleaños Libre\n- BAU ACADEMY: Clases de Inglés in-company; Certificaciones y capacitaciones a cargo de Baufest; Pro Profes (días extra de estudios, premios para estudiantes Universitarios/Terciarios/Posgrados)\n- BAU HOME: Luego de 2 años en Baufest, si tienes que cambiar tu residencia y mudarte recibirás una orden de compra para acompañarte en este gran paso\n- BAU REFERIDOS: Participa por interesantes premios al referir a tus colegas\n- BAU LANGUAGE: Beneficios adicionales por acreditar un nivel de inglés B2/C1/C2\n\n\n¡Postúlate y sé parte de un equipo inclusivo donde todo pueden crecer!\n\n\nBaufest promueve la igualdad de oportunidades y no discrimina por razones de Nacionalidad, género, edad, religión, orientación sexual, discapacidad, ni por ninguna otra característica protegida por la ley.\n\n\n¡Te esperamos!\n\n\nBaufest protege sus datos personales conforme a las leyes locales de protección de datos aplicables en cada país y siguiendo buenas prácticas de seguridad de la información alineadas con la norma ISO 27001. Su información será tratada con estricta confidencialidad y utilizada únicamente para fines de evaluación y selección.",
+  "postedAt": "2026-12-15",
+  "salary": null,
+  "url": "https://ar.linkedin.com/jobs/view/ssr-android-developer-at-baufest-4502680334?position=10&pageNum=0&refId=bWOefpPyZ%2Fwq0bH2Q47NqA%3D%3D&trackingId=YfuEtTVVmjmxchKeIqLTCA%3D%3D",
+  "seniority": "Associate",
+  "employmentType": "Full-time",
+  "stack": [
+   "Kotlin",
+   "Jetpack Compose",
+   "Jetpack",
+   "Coroutines",
+   "Flow",
+   "Retrofit",
+   "OkHttp",
+   "Hilt",
+   "Dagger",
+   "MVVM",
+   "Clean Architecture",
+   "Firebase",
+   "Gradle",
+   "Material",
+   "Git",
+   "Testing",
+   "Espresso",
+   "REST",
+   "Deep Links",
+   "Security",
+   "Compose"
+  ],
+  "years": 2,
+  "relevant": true,
+  "mx": false,
+  "week": true,
+  "flags": [
+   [
+    "low",
+    "Puesto senior sin banda salarial",
+    "Título senior pero la oferta no publica compensación — negocia antes de invertir tiempo en el proceso."
+   ],
+   [
+    "mid",
+    "Stack inflado",
+    "Lista 21 tecnologías/áreas para un solo puesto: Kotlin, Jetpack Compose, Jetpack, Coroutines, Flow, Retrofit, OkHttp, Hilt, Dagger, MVVM, Clean Architecture, Firebase, Gradle, Material…"
+   ],
+   [
+    "mid",
+    "Lista de responsabilidades enorme",
+    "35 bullets de requisitos/responsabilidades sin compensación acorde."
+   ]
+  ],
+  "flagScore": 5,
+  "remoteOpen": false,
+  "lang": "es"
+ },
+ {
+  "source": "LinkedIn Remote",
+  "title": "Senior Android Developer - SAP Concur",
+  "company": "SAP",
+  "location": "São Leopoldo, Rio Grande do Sul, Brazil",
+  "remote": false,
+  "desc": "We help the world run better\n\nAt SAP, we keep it simple: you bring your best to us, and we'll bring out the best in you. We're builders touching over 20 industries and 80% of global commerce, and we need your unique talents to help shape what's next. The work is challenging – but it matters. You'll find a place where you can be yourself, prioritize your wellbeing, and truly belong. What's in it for you? Constant learning, skill growth, great benefits, and a team that wants you to grow and succeed.\n\nWhat You'll Do\n\nJoin the team behind SAP Concur's mobile platform — one of the most widely used enterprise travel and expense applications globally. Our Android team builds the foundation that millions of business travellers rely on every day, from seamless expense capture to AI-powered spend insights.\n\nAs a Senior Android Developer, you'll have significant ownership over the architecture and long- term quality of our Android codebase. You'll lead the design of scalable, high-performance features, mentor engineers across the team, and play a hands-on role in shaping how we build mobile software at SAP.\n\nYour work will directly impact how enterprise users experience SAP on Android today and into the AI-first future we're building together.\n\nYour Tasks Will Be\n\n\n\n- Architect and deliver end-to-end Android features using Clean Architecture, MVVM/MVI patterns, and Kotlin — from technical design through to production release.\n- Drive the evolution of our multi-module codebase, improving build performance, scalability, and developer experience across feature, core, and library modules.\n- Build and refine modern UI using Jetpack Compose while maintaining strong interoperability with existing XML-based views.\n- Own performance and reliability — profiling app startup, memory usage, and rendering using Android Studio Profiler and LeakCanary to continuously raise the bar.\n- Champion engineering quality by authoring and reviewing unit, integration, and UI tests using JUnit5, MockK, and Espresso/Compose UI.\n- Collaborate closely with UX designers, product managers, and backend engineers to deliver experiences aligned with SAP Fiori design principles and accessibility standards.\n- Contribute to SAP's AI transformation by integrating intelligent capabilities into the mobile platform and leveraging AI tools throughout the development lifecycle.\n- Mentor teammates, lead design and code reviews, and help raise the engineering standard across the Android team.\n\nWhat You Bring\n\n\n\n- Solid professional Android development experience, with a strong track record of shipping production-quality Kotlin applications.\n- Deep understanding of Android architecture patterns (Clean Architecture, MVVM, MVI) and modern async programming with Kotlin Coroutines and Flow.\n- Hands-on experience with Jetpack Compose and the ability to navigate both modern declarative UI and legacy XML-based codebases.\n- Experience with multi-module project structure, Gradle (Kotlin DSL), and CI/CD pipelines — you care about build health as much as feature health.\n- Solid grasp of Android security, performance diagnostics, and platform internals (Lifecycle, WorkManager, background processing).\n- A collaborative mindset and clear communication skills — you share knowledge, raise questions early, and support your teammates' growth.\n- Curiosity and a growth mindset: you stay current with the Android ecosystem and bring new ideas to the team.\n\nWhere you belong\n\nOur mobile team is made up of engineers who take pride in their craft and genuinely care about the people using what they build. You'll work in a collaborative, cross-functional environment where good ideas are welcomed regardless of seniority, and where continuous learning is part of how we work — not an afterthought.\n\nYou'll have access to SAP's global engineering community, structured learning programs, and real opportunities for career progression. Whether you're deepening your Android expertise or growing into technical leadership, we'll invest in the direction you want to go.\n\nWe're committed to building an inclusive team where diverse perspectives make us stronger. Flexible and hybrid working models, wellbeing support, and employee network groups are part of how we make sure everyone can do their best work.\n\n#SAPMobileCareers #AndroidDeveloper #SAPConcur\n\nBring out your best\n\nSAP innovations help more than four hundred thousand customers worldwide work together more efficiently and use business insight more effectively. Originally known for leadership in enterprise resource planning (ERP) software, SAP has evolved to become a market leader in end-to-end business application software and related services for database, analytics, intelligent technologies, and experience management. As a cloud company with two hundred million users and more than one hundred thousand employees worldwide, we are purpose-driven and future-focused, with a highly collaborative team ethic and commitment to personal development. Whether connecting global industries, people, or platforms, we help ensure every challenge gets the solution it deserves. At SAP, you can bring out your best.\n\nWe win with inclusion\n\nSAP’s culture of inclusion, focus on health and well-being, and flexible working models help ensure that everyone – regardless of background – feels included and can run at their best. At SAP, we believe we are made stronger by the unique capabilities and qualities that each person brings to our company, and we invest in our employees to inspire confidence and help everyone realize their full potential. We ultimately believe in unleashing all talent and creating a better world.\n\nSAP is committed to the values of Equal Employment Opportunity and provides accessibility accommodations to applicants with physical and/or mental disabilities. If you are interested in applying for employment with SAP and are in need of accommodation or special assistance to navigate our website or to complete your application, please send an e-mail with your request to Recruiting Operations Team: Careers@sap.com.\n\nFor SAP employees: Only permanent roles are eligible for the SAP Employee Referral Program, according to the eligibility rules set in the SAP Referral Policy. Specific conditions may apply for roles in Vocational Training.\n\nQualified applicants will receive consideration for employment without regard to their age, race, religion, national origin, ethnicity, gender (including pregnancy, childbirth, et al), sexual orientation, gender identity or expression, protected veteran status, or disability, in compliance with applicable federal, state, and local legal requirements.\n\nSuccessful candidates might be required to undergo a background verification with an external vendor.\n\nAI Usage in the Recruitment Process\n\nFor information on the responsible use of AI in our recruitment process, please refer to our Guidelines for Ethical Usage of AI in the Recruiting Process.\n\nPlease note that any violation of these guidelines may result in disqualification from the hiring process.\n\nRequisition ID: 456233 | Work Area: Software-Design and Development | Expected Travel: 0 - 10% | Career Status: Professional | Employment Type: Regular Full Time | Additional Locations:\n\n",
+  "postedAt": "2026-12-06",
+  "salary": null,
+  "url": "https://br.linkedin.com/jobs/view/senior-android-developer-sap-concur-at-sap-4447145841?position=13&pageNum=0&refId=bWOefpPyZ%2Fwq0bH2Q47NqA%3D%3D&trackingId=0K81jg5eY4C0vheGCdVTpg%3D%3D",
+  "seniority": "Not Applicable",
+  "employmentType": "Full-time",
+  "stack": [
+   "Kotlin",
+   "Jetpack Compose",
+   "Jetpack",
+   "Coroutines",
+   "Flow",
+   "MVVM",
+   "MVI",
+   "Clean Architecture",
+   "Gradle",
+   "CI/CD",
+   "Testing",
+   "Espresso",
+   "Security",
+   "A11y",
+   "Compose"
+  ],
+  "years": 0,
+  "relevant": true,
+  "mx": true,
+  "week": false,
+  "flags": [
+   [
+    "low",
+    "Puesto senior sin banda salarial",
+    "Título senior pero la oferta no publica compensación — negocia antes de invertir tiempo en el proceso."
+   ],
+   [
+    "mid",
+    "Stack inflado",
+    "Lista 15 tecnologías/áreas para un solo puesto: Kotlin, Jetpack Compose, Jetpack, Coroutines, Flow, MVVM, MVI, Clean Architecture, Gradle, CI/CD, Testing, Espresso, Security, A11y…"
+   ],
+   [
+    "mid",
+    "3 plataformas, 1 sueldo",
+    "Pide Android + iOS + backend en la misma posición sin pagar acorde."
+   ]
+  ],
+  "flagScore": 5,
+  "remoteOpen": false,
+  "lang": "en"
+ },
+ {
+  "source": "LinkedIn Remote",
+  "title": "Senior Android Software Engineer - Brazil",
+  "company": "Housecall Pro",
+  "location": "Brazil",
+  "remote": true,
+  "desc": "Why Housecall Pro?\n\nHelp us build solutions that build better lives. At Housecall Pro, we show up to work every day to make a difference for real people: the home service professionals that support America’s 100 million homes. We’re all about the Pro, and dedicate our days to helping them streamline operations, scale their businesses, and—ultimately—save time so they can be with their families and live well.\n\nWhile our headquarters are based in Denver, Colorado, our team spans the globe, with teammates across Brazil, Poland, the Philippines, Mexico, and beyond. We care deeply about our customers and foster a culture where our company, people and Pros grow and succeed together—no matter where they’re based. Leadership is as focused on growing team members’ careers as they expect their teams to be on creating solutions for Pros.\n\nWe Also Offer\n\nTO BE CONSIDERED FOR THIS ROLE, PLEASE SUBMIT AN UPDATED RESUME TRANSLATED TO ENGLISH\n\nWho we are?\n\nFounded in 2013, Housecall Pro helps home service professionals (Pros) streamline every aspect of their business. With easy-to-use tools for scheduling, dispatching, payments, and more, Housecall Pro enables Pros to save time, grow profitably, and provide best-in-class service. Housecall Pro’s brand portfolio includes BuildBook, construction management software for builders and remodelers, and CONQUER, a business coaching solution for home services businesses. Our brands are united by a singular mission to champion our Pros to success. We support more than 45,000 businesses and have over 1,700 ambitious, mission-driven, genuinely fun-loving employees across the United States and all over the world (including Brazil 🇧🇷).\n\nHousecall Pro celebrates diversity and we are committed to creating an inclusive environment. We are an equal opportunity employer and do not discriminate on the basis of gender, race, religion, national origin, ethnicity, disability, gender identity/expression, sexual orientation, veteran or military status, or any other category protected under the law. If you want to do work that impacts real people, supported by a team that will invest in you every step of the way, we’d love to hear from you.\n\nAbout The Role\n\nAs a senior Android developer, you are passionate about development and working on advanced projects for our flagship Android application. You are responsible for the development and refinement of new features targeting a range of Android mobile devices. The primary focus will be to work directly with the product management team to conceive, develop, and refine the application and deliver outstanding experiences and value to our customers. You will work in an iterative, data-driven environment to refine the application. A strong commitment to collaborative problem-solving, sophisticated design, and the creation of quality products is essential. Your customer-centric focus is critical for our customers’ success and ours.\n\nOur team is patient, empathetic, hard-working, and above all else focused on improving the lives of our Pros. Our success is their success.\n\nOur compensation range for this role: $5880 - 7350 USD per month 💵\n\n🚀 We Also Offer\n\n\n\n- Paid time off\n- Flexible work hours\n- 100% remote work\n- A culture built on innovation that values big ideas\n- Work in your time zone\n- Newest MacBook + Setup Fee ($500)\n\n🚀 Joining Housecall Pro Means\n\n\n\n- Building a product that really improves users’ lives (70k users, 4.6 rates at App Store) - let’s see what clients say about the product;\n- Being a part of a global team that build a diverse culture in our company\n- Working with more than 200 engineers highly qualified and engaged in improving the life of our Pros \n- Having a real impact on technical decisions\n- Being in direct contact with the community of users, who are eager to share their feedback\n- Rapidly growing teams that create a defined career path\n\n🚀 We think that this offer is for you if you have:\n\n\n\n- At least 5 years of experience in developing Commercial Android applications\n- BS, MS or Ph.D in a computer science\n- Advanced knowledge of Java and Kotlin\n- Experience with Android tools, frameworks, and libraries\n- Experience with clean architecture (MVI, MVVM, or MVP)\n- Familiarity with Kotlin Coroutines, Kotlin Flow, Jetpack Compose, Android architecture components, and Retrofit\n- Experience with unit, integration, and instrumentation testing\n- Familiarity with RESTful APIs to connect Android applications to back-end Applied experience with Google’s design principles and interface guidelines\n- Experience with performance and memory tuning with tools\n- Familiarity with Firebase APIs and push notifications\n- Experience with asynchronous and multi-threaded application concepts\n- Familiarity with CI/CD tools\n- Proficient understanding of Git\n- Practical understanding of SOLID principles\n- Data Driven Mindset\n- Attention to detail and an eye for design\n- Fluency in English\n- Ability to work 100% remote at a fast pace with a drive to quickly deliver value to our customers\n- and you are committed to your work, open to feedback, and eager to share your knowledge, just like us :)\n\n🚀 In Your Daily Routine, You Will\n\n\n\n- Design, develop, and deploy features for Housecall Pro’s core Android applications\n- Ensure the performance, quality, and responsiveness of applications\n- Work with product management to refine initial concepts and features that deliver customer delight\n- Build and execute a high velocity of smart, highly performant A/B tests to increase business metrics\n- Stay up to date with new Growth and Personalization tools\n- Identify and correct bottlenecks and fix bugs\n- Develop and maintain code quality standards and enforce them across the team\n- Continually introduce architectural improvements and refactorings to the code baseline\n- Write automated tests at the appropriate architectural level\n- Demonstrate a strong passion for using AI technologies to enhance productivity, quality, and innovation\n- Curiosity and drive to stay ahead of emerging AI/ML technologies and their practical applications\n\nThis role is open to candidates inside Brazil. The specific salary for the successful candidate will be determined based on permissible, non-discriminatory factors such as skills and experience. \n\nFounded in 2013, Housecall Pro helps home service professionals (Pros) streamline every aspect of their business. With easy-to-use tools for scheduling, dispatching, payments, and more, Housecall Pro enables Pros to save time, grow profitably, and provide best-in-class service.\n\nHousecall Pro’s brand portfolio includes Business Coaching by Housecall Pro, a business coaching solution for home services businesses. Our brands are united by a singular mission to champion our Pros to success.\n\nWe support more than 50,000 businesses and have over 2,000 ambitious, mission-driven, genuinely fun-loving teammates across the globe. If you want to do work that impacts real people, supported by a team that will invest in you every step of the way, we’d love to hear from you.\n\nHousecall Pro celebrates diversity and we are committed to creating an inclusive environment. We are an equal opportunity employer and do not discriminate on the basis of gender, race, religion, national origin, ethnicity, disability, gender identity/expression, sexual orientation, veteran or military status, or any other category protected under the law.\n\nPrivacy Notice for California Job Candidates - Housecall Pro\n\nUse of Artificial Intelligence in Hiring and Engagement Processes: we may use artificial intelligence (AI)-powered tools to support the review and evaluation of employment and independent contractor applications, including screening and qualification assessments. All final hiring and engagement decisions are made by human representatives, not AI tools.\n\nAny specific metrics, targets, or performance goals referenced in this posting are illustrative only and are subject to change based on evolving business needs.\n\n",
+  "postedAt": "2026-12-11",
+  "salary": null,
+  "url": "https://br.linkedin.com/jobs/view/senior-android-software-engineer-brazil-at-housecall-pro-4484754892?position=9&pageNum=0&refId=bWOefpPyZ%2Fwq0bH2Q47NqA%3D%3D&trackingId=%2FODlXkB%2Fek5XbMUYmgRpuw%3D%3D",
+  "seniority": "Not Applicable",
+  "employmentType": "Full-time",
+  "stack": [
+   "Kotlin",
+   "Java",
+   "Jetpack Compose",
+   "Jetpack",
+   "Coroutines",
+   "Flow",
+   "Retrofit",
+   "MVVM",
+   "MVI",
+   "Clean Architecture",
+   "Firebase",
+   "Git",
+   "CI/CD",
+   "Payments",
+   "Compose"
+  ],
+  "years": 5,
+  "relevant": true,
+  "mx": true,
+  "week": true,
+  "flags": [
+   [
+    "mid",
+    "5+ años sin publicar sueldo",
+    "Exige 5+ años de experiencia y no revela banda salarial."
+   ],
+   [
+    "low",
+    "Puesto senior sin banda salarial",
+    "Título senior pero la oferta no publica compensación — negocia antes de invertir tiempo en el proceso."
+   ],
+   [
+    "mid",
+    "Stack inflado",
+    "Lista 15 tecnologías/áreas para un solo puesto: Kotlin, Java, Jetpack Compose, Jetpack, Coroutines, Flow, Retrofit, MVVM, MVI, Clean Architecture, Firebase, Git, CI/CD, Payments…"
+   ],
+   [
+    "mid",
+    "Lista de responsabilidades enorme",
+    "42 bullets de requisitos/responsabilidades sin compensación acorde."
+   ],
+   [
+    "mid",
+    "3 plataformas, 1 sueldo",
+    "Pide Android + iOS + backend en la misma posición sin pagar acorde."
+   ]
+  ],
+  "flagScore": 9,
+  "remoteOpen": false,
+  "lang": "en"
+ },
+ {
+  "source": "LinkedIn Remote",
+  "title": "Senior Android Engineer",
+  "company": "Side",
+  "location": "São Paulo, São Paulo, Brazil",
+  "remote": false,
+  "desc": "Description\n\nWe ere looking to bring a new product to the market across Android, iOS and Web. As a Senior Android Engineer, you'll own the Android client work for upcoming device launches. That covers early onboarding flows through general availability (GA), in a fast-moving environment where requirements evolve alongside hardware and firmware.\n\nIn this role, you will build and ship Android features for new device launches: onboarding and pairing, device settings and controls, and firmware-update. You will partner closely with Firmware, Backend and UX teams to deliver end to end against Alpha, Beta and GA milestones. You will find root causes of regressions during pre-launch hardening and in production by reading logs, reproducing from bug reports, and handing fixes off to QA.\n\nYou will help shape technical design for new device categories, including device-state sync and extensible frameworks, using AI-assisted tools across the engineering lifecycle, including coding, code review, testing and triage.\n\nRequirements\n\n\n\n- 5+ years of professional Android development in Kotlin (Java a plus), with apps shipped to production at scale.\n- Strong Android fundamentals: clean architecture, ViewModel, Kotlin Coroutines/Flow, Fragment/XML UI, and dependency injection with Dagger 2.\n- Experience with hardware-coupled mobile features, such as device pairing or provisioning, BLE or other wireless protocols, and firmware updates. Strong adjacent IoT experience also count\n- Solid debugging skills and clear written communication for RCA notes, QA handoffs and technical decisions.\n- Experience with CI/CD, automated testing (unit and UI) and team code review.\n- Experience using AI coding tools in your workflow, and curiosity about applying them to testing, review and triage.\n- Comfort with changing specs and deadline-driven work.\n\nIn addition to the above, it would be advantageous to have experience with:\n\n\n\n- Smart-home or IoT protocols (BLE, mesh standards), consumer hardware experience, and multi-platform launch coordination with iOS and Web.\n- Knowledge of Kotlin 2, Coroutines/Flow, Dagger 2, Fragment/XML with ViewBinding, Retrofit, and BLE/Matter device connectivity, in large multi-module clean-architecture app.\n\nBenefits\n\nWhat we offer:\n\n\n\n- The opportunity to join our growing business at an exciting time.\n- Dynamic and entrepreneurial culture.\n\nWho We Are\n\nSide is a global video game development and services provider, offering technical and creative solutions to many of the largest developers and studios around the world. Founded in 2009 and drawing on 30+ years' experience from our parent company in Japan, Side has since grown to become a global force with 15+ studios in over a dozen countries across North America, Europe, South America, and Asia. \n\nOur industry-leading services include game development, art production, audio production, quality assurance, localization, localization QA, player support, community management, and datasets. \n\nHelp us bring stories to the world! Join a global team of passionate gamers and contribute to delivering unforgettable game experiences. \n\nFor more information, visit www.side.inc.",
+  "postedAt": "2026-12-08",
+  "salary": null,
+  "url": "https://br.linkedin.com/jobs/view/senior-android-engineer-at-side-4499029103?position=8&pageNum=0&refId=bWOefpPyZ%2Fwq0bH2Q47NqA%3D%3D&trackingId=OdbbeFpLh%2B45yqPpxbH6Cw%3D%3D",
+  "seniority": "Not Applicable",
+  "employmentType": "Full-time",
+  "stack": [
+   "Kotlin",
+   "Java",
+   "Coroutines",
+   "Flow",
+   "Retrofit",
+   "Dagger",
+   "Clean Architecture",
+   "CI/CD"
+  ],
+  "years": 5,
+  "relevant": true,
+  "mx": false,
+  "week": true,
+  "flags": [
+   [
+    "mid",
+    "5+ años sin publicar sueldo",
+    "Exige 5+ años de experiencia y no revela banda salarial."
+   ],
+   [
+    "low",
+    "Puesto senior sin banda salarial",
+    "Título senior pero la oferta no publica compensación — negocia antes de invertir tiempo en el proceso."
+   ],
+   [
+    "mid",
+    "3 plataformas, 1 sueldo",
+    "Pide Android + iOS + backend en la misma posición sin pagar acorde."
+   ]
+  ],
+  "flagScore": 5,
+  "remoteOpen": false,
+  "lang": "en"
+ },
+ {
+  "source": "LinkedIn Remote",
+  "title": "Android Engineer (Kotlin & Jetpack Compose) - Remote Work | REF#312445",
+  "company": "BairesDev",
+  "location": "Peru",
+  "remote": true,
+  "desc": "At BairesDev®, we've been building technology projects for over 17 years, for clients that range from Google to the most innovative startups in Silicon Valley.\n\nOur team of 4,000+ people, the Top 1% of tech talent, works 100% remotely from all over the world.\n\nApply once and you'll be considered for this role and for every new one that fits your profile.\n\nAndroid Engineer (Kotlin &amp; Jetpack Compose) at BairesDev\n\nAs an Android Engineer, you will design and develop high-performance native mobile applications, creating intuitive and modern user experiences. You will collaborate closely with cross-functional teams to deliver stable, feature-rich solutions that scale efficiently across diverse device ecosystems.\n\nWhat You'll Do\n\n\n\n-  Design and construct scalable native applications with robust architecture and modern UI components.\n-  Maintain code quality, stability, and performance throughout the entire mobile application lifecycle.\n-  Collaborate with product managers and designers to translate visual mockups into interactive user experiences.\n-  Optimize application performance, diagnose memory issues, and ensure efficient resource utilization.\n-  Implement engineering best practices and stay updated with the latest advancements in mobile development.\n\nWhat We Are Looking For\n\n\n\n-  5+ years of experience in Android engineering or mobile application development.\n-  Proven expertise in developing native Android applications using Kotlin.\n-  Strong proficiency in building modern user interfaces with Jetpack Compose.\n-  Solid understanding of core Android technologies and development best practices.\n-  Advanced proficiency in English.\n\nWhat Helps You Stand Out\n\n\n\n-  Spring Boot APIs and microservices in production\n-  Android apps in Kotlin published on the Play Store.\n-  Docker and cloud in your day-to-day work.\n\nHow We Make Your Work (and Your Life) Easier\n\n\n\n-  100% remote work (from anywhere).\n-  Excellent compensation in USD or your local currency if preferred\n-  Hardware and software setup for you to work from home.\n-  Flexible hours: create your own schedule.\n-  Paid parental leaves, vacations, and national holidays.\n-  Innovative and multicultural work environment: collaborate and learn from the global Top 1% of talent.\n-  Supportive environment with mentorship, promotions, skill development, and diverse growth opportunities.\n\nHow It Works\n\n\n\n-  Complete your application and activate your profile. It only takes 5 minutes.\n-  We move forward with the strongest profiles for each role. If yours is one of them, we'll get in touch to schedule the next steps.\n-  And here's the good news: you only need to apply once. Dozens of new roles come in every day, and your profile is automatically in the running for every one that fits you.\n\nApply now!",
+  "postedAt": "2026-12-08",
+  "salary": null,
+  "url": "https://pe.linkedin.com/jobs/view/android-engineer-kotlin-jetpack-compose-remote-work-ref%23312445-at-bairesdev-4500083617?position=3&pageNum=0&refId=bWOefpPyZ%2Fwq0bH2Q47NqA%3D%3D&trackingId=atTUwyp2dJ3V6aR3nHj63A%3D%3D",
+  "seniority": "Associate",
+  "employmentType": "Full-time",
+  "stack": [
+   "Kotlin",
+   "Jetpack Compose",
+   "Jetpack",
+   "Play Store",
+   "Spring",
+   "Compose"
+  ],
+  "years": 5,
+  "relevant": true,
+  "mx": true,
+  "week": true,
+  "flags": [
+   [
+    "mid",
+    "5+ años sin publicar sueldo",
+    "Exige 5+ años de experiencia y no revela banda salarial."
+   ]
+  ],
+  "flagScore": 2,
+  "remoteOpen": false,
+  "lang": "en"
+ },
+ {
+  "source": "LinkedIn Remote",
+  "title": "Android + Kotlin Developer - Remote Work | REF#311427",
+  "company": "BairesDev",
+  "location": "Torreon Metropolitan Area",
+  "remote": true,
+  "desc": "At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley.\n\nOur diverse 4,000+ team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide.\n\nWhen you apply for this position, you're taking the first step in a process that goes beyond the ordinary. We aim to align your passions and skills with our vacancies, setting you on a path to exceptional career development and success.\n\nAndroid + Kotlin Developer at BairesDev\n\nWe're seeking an Android Developer with experience in Kotlin and Bluetooth Low Energy (BLE) to develop and maintain Android applications for connected devices. You will work across the Android stack, ensuring reliable data transfer and device communication.\n\nWhat You'll Do\n\n\n\n-  Develop and maintain Android applications for wearable medical or connected devices.\n-  Implement Bluetooth Low Energy (BLE) data transfer protocols.\n-  Ensure secure device-to-cloud communication.\n-  Work across the Android stack to optimize performance.\n\nWhat We Are Looking For\n\n\n\n-  Experience in Android development.\n-  Experience with Kotlin programming.\n-  Experience with Bluetooth Low Energy (BLE) or AOSP Framework.\n-  Advanced level of English.\n\nHow we do make your work (and your life) easier:\n\n\n\n-  100% remote work (from anywhere).\n-  Excellent compensation in USD or your local currency if preferred\n-  Hardware and software setup for you to work from home.\n-  Flexible hours: create your own schedule.\n-  Paid parental leaves, vacations, and national holidays.\n-  Innovative and multicultural work environment: collaborate and learn from the global Top 1% of talent.\n-  Supportive environment with mentorship, promotions, skill development, and diverse growth opportunities.\n\nJoin a global team where your unique talents can truly thrive!",
+  "postedAt": "2026-12-09",
+  "salary": null,
+  "url": "https://mx.linkedin.com/jobs/view/android-%2B-kotlin-developer-remote-work-ref%23311427-at-bairesdev-4497033547?position=4&pageNum=0&refId=bWOefpPyZ%2Fwq0bH2Q47NqA%3D%3D&trackingId=ZtzN1BWB1O9F9yF%2FFoDs%2FQ%3D%3D",
+  "seniority": "Entry level",
+  "employmentType": "Full-time",
+  "stack": [
+   "Kotlin"
+  ],
+  "years": 0,
+  "relevant": true,
+  "mx": true,
+  "week": true,
+  "flags": [],
+  "flagScore": 0,
+  "remoteOpen": false,
+  "lang": "en"
+ },
+ {
+  "source": "LinkedIn Remote",
+  "title": "Sr Software Engineer Android",
+  "company": "PedidosYa",
+  "location": "Buenos Aires, Buenos Aires Province, Argentina",
+  "remote": false,
+  "desc": "PedidosYa forma parte de Delivery Hero, empresa líder mundial en servicios de delivery con presencia en ~65 países. PedidosYa es la empresa de tecnología líder en delivery y quick-commerce en Latinoamérica. Es una plataforma simple, rápida y accesible que conecta a millones de personas usuarias, empresas y repartidores con una amplia variedad de productos y servicios. PedidosYa opera en 15 países en latinoamérica, y en 2020 lanzó PedidosYa Markets, el primer mercado 100% digital que entrega alimentos y artículos para el hogar en 15 minutos. Delivery Hero cotiza en la Bolsa de Frankfurt desde 2017 y forma parte del índice bursátil MDAX.\n\nDescripción del empleo\n\nTenemos una oportunidad para vos, estamos buscando Sr Software Engineer Android para sumarse a nuestro equipo de Apps Core\n\n\n\n- Impulsar buenas prácticas sobre la salud del código, pensando siempre en la escalabilidad y flexibilidad de un producto digital. \n- Colaborar activamente en los procesos de definiciones de una tarea o proyecto. \n- Participar y aportar valor en crear una increíble experiencia para nuestros usuarios. \n- Trabajar en equipo, ejecutando con maestría los objetivos definidos. \n- Integración con variados servicios tanto internos como externos. \n- Proponer nuevas funcionalidades y mejoras sobre las existentes. \n\nRequisitos\n\n\n\n- Experiencia sólida en desarrollo nativo con Kotlin y entendimiento en profundidad del Android SDK y su ciclo de vida, trabajando en aplicaciones modularizadas y escalables. \n- Dominio de Clean Architecture y patrones de diseño (MVVM / MVI). \n- Experiencia con Jetpack Compose y el sistema de Vistas tradicional (XML). \n- Manejo avanzado de concurrencia utilizando Coroutines y Flow. \n- Experiencia sólida con Hilt (o Dagger 2/Koin). \n- Consumo de APIs RESTful (Retrofit, OkHttp) y manejo de serialización (Gson/Moshi/Kotlin Serialization). \n- Experiencia práctica en Unit Testing (JUnit, Mockk) y UI Testing (Espresso, Compose Tests). \n\nInformación adicional\n\nEn PedidosYa, el impacto no se mide solo en resultados sino en cómo los alcanzamos. Buscamos al mejor talento: personas que vibren con nuestros valores, la forma en la que pensamos, decidimos y colaboramos todos los días.\n\nLo que lográs es clave, pero el “cómo” lo hacés es lo que nos define. Jugando en equipo, hacemos que el negocio y nuestro ecosistema sigan creciendo, mientras le simplificamos el día a día a millones de personas.\n\n👉 Conocé nuestros valores aquí.\n\nLa diversidad de talento potencia nuestra Cultura y nuestra organización. Jugamos en equipo en todo lo que hacemos, y lo que más nos gusta de eso es que promovemos la creación de equipos diversos e inclusivos que puedan aportar diferentes perspectivas a PedidosYa. Nuestras oportunidades laborales están abiertas a todas las personas, independientemente de su identidad de género, orientación sexual, origen étnico, religión, edad, discapacidad y/o otras características individuales.\n\nEn caso de necesitar algún ajuste razonable o accesibilidad particular para tener la entrevista, por favor no dejes de aclararlo en tu postulación. Además, siéntete libre de indicarnos tus pronombres (él/ella/elle) desde el primer contacto.\n\n#CulturaPeYa #LaDiversidadNosPotencia",
+  "postedAt": "2026-12-08",
+  "salary": null,
+  "url": "https://ar.linkedin.com/jobs/view/sr-software-engineer-android-at-pedidosya-4490126640?position=1&pageNum=0&refId=bWOefpPyZ%2Fwq0bH2Q47NqA%3D%3D&trackingId=qcPo5TtKrQJ7VrvH7x7ysw%3D%3D",
+  "seniority": "Mid-Senior level",
+  "employmentType": "Full-time",
+  "stack": [
+   "Kotlin",
+   "Jetpack Compose",
+   "Android SDK",
+   "Jetpack",
+   "Coroutines",
+   "Flow",
+   "Retrofit",
+   "OkHttp",
+   "Hilt",
+   "Dagger",
+   "Koin",
+   "MVVM",
+   "MVI",
+   "Clean Architecture",
+   "Testing",
+   "Espresso",
+   "REST",
+   "A11y",
+   "Compose"
+  ],
+  "years": 0,
+  "relevant": true,
+  "mx": false,
+  "week": true,
+  "flags": [
+   [
+    "low",
+    "Puesto senior sin banda salarial",
+    "Título senior pero la oferta no publica compensación — negocia antes de invertir tiempo en el proceso."
+   ],
+   [
+    "mid",
+    "Stack inflado",
+    "Lista 19 tecnologías/áreas para un solo puesto: Kotlin, Jetpack Compose, Android SDK, Jetpack, Coroutines, Flow, Retrofit, OkHttp, Hilt, Dagger, Koin, MVVM, MVI, Clean Architecture…"
+   ]
+  ],
+  "flagScore": 3,
+  "remoteOpen": false,
+  "lang": "es"
+ },
+ {
+  "source": "LinkedIn Remote",
+  "title": "Senior Android Video Player Engineer - Remote",
+  "company": "Kake",
+  "location": "Berlin, Germany",
+  "remote": true,
+  "desc": "\nSenior Android Video Player Engineer - Remote\n\n\nKake is a remote-first company and a people-first global community of senior engineers. Kake engineers are behind some of the world’s most innovative products (Brands you’ve heard!), from Fortune 500 to fast-growing companies. We believe it’s not where your table is, but what you bring to the table that matters. Our community spans 45,000+ engineers across 55+ countries; join a culture where great people stay, grow, and thrive (and love eating kake!).\n\n\nWe’re looking for Senior Android Video Player Engineers with deep, production-level experience in live video streaming, skilled in delivering high-quality playback experiences across Android and Android TV. It's a great fit for people who enjoy owning playback reliability end-to-end and thrive in a mature, high-scale streaming ecosystem.\n\n\nWhat you’ll build and own\n\n- Design, develop, and optimize Android video player frameworks and SDKs for live streaming.\n- Customize and extend ExoPlayer components, ABR logic, and player builders to improve playback performance.\n- Troubleshoot and resolve complex playback issues in live streaming environments, including buffering, latency, and rebuffering.\n- Work with dynamic manifests (MPD/M3U8) and adaptive bitrate logic to ensure smooth playback across network conditions.\n- Integrate and maintain ad technologies (IMA, DAI, SSAI) within the player framework.\n- Use QoE analytics integrations to diagnose issues and improve real-world playback performance.\n- Collaborate with cross-functional teams to ensure playback quality and reliability across devices.\n- Contribute to best practices and continuous improvement initiatives across streaming projects.\n\n\nCore Requirements \n\n- 7+ years of Android development experience with deep expertise in Kotlin and Java.\n- Proven experience building and maintaining video players and live playback components for Android/Android TV.\n- Strong hands-on experience with ExoPlayer, including customization and performance optimization for live streaming.\n- Demonstrated ability to debug and optimize playback performance, including rebuffering, latency, and playback stability.\n- Familiarity with streaming protocols (DASH, HLS), adaptive bitrate workflows, and ad integrations (IMA, SSAI, DAI).\n- Experience using video analytics or QoE metrics (e.g., Conviva, Mux, Hydrolix) to diagnose and improve real-world playback performance.\n- Proficiency with Jetpack Compose, Kotlin Coroutines, and Flows.\n- Excellent written and verbal communication skills in English.\n- Ability to work independently in a remote, fast-paced environment.\n\n\nNice-to-Have\n\n- Previous work in a broadcasting or OTT environment.\n- Background working in large-scale sports live streaming environments.\n- Comfortable working flexible hours to overlap with distributed teams across different time zones.\n\n\nAdditional\n\n- US Timezone Overlap: 5h–6h daily PST\n\n\nWhy Join Kake?\nThe icing on the Kake:\n\n- 💰 Competitive Pay in USD: Work globally, get paid globally.\n- 🌎 Fully Remote: Simply put, we trust you.\n- 💜 Better Me Fund: We invest in your personal growth and passions.\n- 🎂 Compassion is Badass: Join a community that invests in social good.\n\n\nReady for your piece of the Kake? Apply now!\n\n\nQuick note: Due to the high volume of applications, only shortlisted candidates will be contacted.",
+  "postedAt": "2026-12-14",
+  "salary": null,
+  "url": "https://de.linkedin.com/jobs/view/senior-android-video-player-engineer-remote-at-kake-4499985761?position=4&pageNum=0&refId=a%2FgMhWOrk7%2FW6qwJqmwyNw%3D%3D&trackingId=b8nA4hjFrshyxVTsoprjrA%3D%3D",
+  "seniority": "Mid-Senior level",
+  "employmentType": "Contract",
+  "stack": [
+   "Kotlin",
+   "Java",
+   "Jetpack Compose",
+   "Jetpack",
+   "Coroutines",
+   "Compose"
+  ],
+  "years": 7,
+  "relevant": true,
+  "mx": false,
+  "week": true,
+  "flags": [
+   [
+    "mid",
+    "5+ años sin publicar sueldo",
+    "Exige 7+ años de experiencia y no revela banda salarial."
+   ],
+   [
+    "low",
+    "Puesto senior sin banda salarial",
+    "Título senior pero la oferta no publica compensación — negocia antes de invertir tiempo en el proceso."
+   ]
+  ],
+  "flagScore": 3,
+  "remoteOpen": true,
+  "lang": "en"
+ },
+ {
+  "source": "Career sites",
+  "title": "Android Police - News Editor",
+  "company": "Valnet Tech Sites",
+  "location": "United States",
+  "remote": true,
+  "desc": "This position will operate on a remote, contractual basis. Candidates must reside in the U.S. or Canada, or in countries within a few hours of the EST time zone.\nAndroid Police is looking for a passionate News Editor to lead daily news coverage across our tech portfolio. This role involves writing, assigning, and editing breaking news stories, managing a small team of news writers, and contributing to the ongoing editorial strategy. \n\nAbout Us:\nValnet operates some of the internet’s leading technology and lifestyle brands, reaching millions of readers worldwide. Our tech-focused sites provide timely news, expert reviews, and insightful coverage on the latest in consumer technology, with an emphasis on mobile platforms and software ecosystems.\n\nResponsibilities:\nActively chase breaking news and trending stories within the consumer tech space.\nWrite and publish news articles regularly, maintaining speed, accuracy, and clarity.\nLead and manage a small team of news writers: assigning stories, providing editorial feedback, and ensuring quality and consistency.\nOversee the news content pipeline, coordinating deadlines and workflow to ensure timely publication.\nCollaborate closely with editorial leadership to align coverage with sitewide goals.\nMaintain high editorial standards, including SEO best practices and style guidelines.\nSkills We're Looking For:\nProven track record of writing and editing fast-paced technology news.\nExperience managing or leading editorial teams or contributors.\nStrong news judgment and ability to identify and prioritize impactful stories.\nDeep knowledge of consumer technology, especially mobile devices and software ecosystems.\nAbility to work independently and reliably during U.S. Eastern Time hours.\nFamiliarity with CMS tools and digital publishing workflows.\nApplication Requirements:\nCV/Resume\nCover Letter\nPlease answer this question:\nWhat makes you the right fit for this role?\n(Tell us a bit about your background, your editorial experience, and your passion for Mobile Tech.)\nWe will get back to you as soon as possible if we think you'd make a solid addition to the team.",
+  "postedAt": "2026-12-11",
+  "salary": null,
+  "url": "https://valnettech.applytojob.com/apply/Xs4TlTT7vx/Android-Police-News-Editor",
+  "skills": [
+   "News Editing",
+   "Writing",
+   "Team Management",
+   "Editorial Strategy",
+   "Breaking News",
+   "Consumer Technology",
+   "Mobile Devices",
+   "Software Ecosystems",
+   "SEO",
+   "CMS Tools",
+   "Digital Publishing",
+   "Editorial Feedback",
+   "Content Pipeline Management"
+  ],
+  "seniority": "0-2",
+  "stack": [
+   "CI/CD"
+  ],
+  "years": 0,
+  "relevant": true,
+  "mx": true,
+  "week": true,
+  "flags": [],
+  "flagScore": 0,
+  "remoteOpen": false,
+  "lang": "en"
+ },
+ {
+  "source": "Jobicy",
+  "title": "The Mobile First Company - Senior/Staff Mobile Engineer",
+  "company": "Silver.dev",
+  "location": "Argentina",
+  "remote": true,
+  "desc": "About The Mobile-First Company Most tools for small businesses weren’t built for real operators. They were built for employees in offices, not people running a business from their phone. We’re changing that. We build mobile-first business software that feels like a consumer app, runs on AI, and spreads like a creator brand. Our first product, Allo , gives you a second number on your phone, answers missed calls with AI, transcribes everything, and syncs it to your CRM. Over 20,000 businesses use it every day. Next up: expenses, invoicing, and more. We’ve raised +15 million dolars from Base10, Lightspeed, EMBLEM, and 30+ top operators. Our team is based in Paris, Buenos Aires , Miami . What will you do: Work side by side with our CTO to shape Allo’s platform, from the apps our customers use to the services that power every call. Build product experiences from scratch. You’ll help define the problem, prototype the experience, ship it, and improve it based on how customers use it. Make technical decisions across the stack and work closely with our desktop and mobile engineers to deliver a consistent experience across devices. What you’ll be working on Evolve our mobile capabilities and push the limits of what can be done Define, build, and improve the tools and architecture behind our mobile app Ship high-quality apps fast, while always improving UX and performance Monitor usage and performance to identify what’s missing or broken Create internal tools, reusable components, and ways to ship faster What we’re looking for 1. Mobile engineering You’ve built and shipped mobile apps using React Native You’re comfortable with both iOS and Android You’ve already worked on a product with a large user base You know how mobile talks to the backend and how to debug it 2. Product and design mindset You care about good UX and clear UI You think in terms of users, not features You’ve built polished components with strong attention to detail You know iOS and Android don’t behave the same and plan accordingly 3. Performance and data You know how to build scalable and maintainable code You care about what to measure and how it impacts business and users You track behavior, usage, and performance, and improve based on it 4. How you think You care about why we build things, not just how. You ask smart questions, challenge ideas when needed, and help shape what’s next. You think in terms of user value and business impact. 5. How you work You communicate clearly, give feedback with no ego, and help others grow. You move fast, take ownership, and thrive in ambiguity. You're comfortable working in English — and in a small team with big goals. What matters to us You’ve worked in mobile-first companies You’ve built or contributed to apps with more than 1 million downloads You have 4+ years of experience in mobile You’re proactive, autonomous, and know how to fill the gaps You can communicate in English, since that's our official language. Most of the team also speaks Spanish and French. What we offer Competitive salary (in USD or local equivalent) Equity package 10-day team retreats abroad every year Laptop and work setup of your choice Private health insurance (for US or LATAM hires) A tight, ambitious team building something real — fast.",
+  "postedAt": "2026-12-15",
+  "salary": null,
+  "url": "https://jobicy.com/jobs/169213-the-mobile-first-company-senior-staff-mobile-engineer",
+  "stack": [
+   "React Native"
+  ],
+  "years": 4,
+  "relevant": true,
+  "mx": true,
+  "week": true,
+  "flags": [
+   [
+    "low",
+    "Puesto senior sin banda salarial",
+    "Título senior pero la oferta no publica compensación — negocia antes de invertir tiempo en el proceso."
+   ],
+   [
+    "mid",
+    "3 plataformas, 1 sueldo",
+    "Pide Android + iOS + backend en la misma posición sin pagar acorde."
+   ]
+  ],
+  "flagScore": 3,
+  "remoteOpen": false,
+  "lang": "en"
+ },
+ {
+  "source": "Jobicy",
+  "title": "Senior Staff Engineer - Mobile/Kotlin",
+  "company": "Fanatics",
+  "location": "USA",
+  "remote": true,
+  "desc": "About Us Fanatics is building a leading global digital sports platform. We ignite the passions of global sports fans and maximize the presence and reach for our hundreds of sports partners globally by offering products and services across Fanatics Commerce, Fanatics Collectibles, and Fanatics Betting Gaming, allowing sports fans to Buy, Collect, and Bet. Through the Fanatics platform, sports fans can buy licensed fan gear, jerseys, lifestyle and streetwear products, headwear, and hardgoods; collect physical and digital trading cards, sports memorabilia, and other digital assets; and bet as the company builds its Sportsbook and iGaming platform. Fanatics has an established database of over 100 million global sports fans; a global partner network with approximately 900 sports properties, including major national and international professional sports leagues, players associations, teams, colleges, college conferences and retail partners, 2,500 athletes and celebrities, and 200 exclusive athletes; and over 2,000 retail locations, including its Lids retail stores. Our more than 22,000 employees are committed to relentlessly enhancing the fan experience and delighting sports fans globally. Overview As a Sr. Staff Engineer at Fanatics, you are a recognized technical leader. You operate both strategically and hands-on while leading ambitious projects, and your solutions set the standard for the team. Your bold decisions balance immediate business needs with long-term technical excellence. Through your leadership, you cultivate a culture of excellence and innovation that leaves a lasting impact. We own the Fanatics App, the mobile app at Fanatics that encompasses elements from all of our different brands and businesses. The Fanatics App brings together Free to Play games, live events, ecommerce, and new product experiences to deliver a best-in-class Sports platform. Fundamentally, we are one team in everything we do, from the user experience to coding and architecture. We aim to deliver on our Customer Promise by delighting our millions of monthly active users. Responsibilities Develop a comprehensive understanding of the industry, product, and roadmap, leveraging this knowledge to shape team strategy and influence the direction of the organization Lead the end-to-end technical execution of complex features and systems, from ideation and architecture to deployment and refinement Define and enforce engineering principles, guidelines, and best practices Customer Focused, Android Platform expert driving decisions to best serve Android and the Mobile ecosystem for the Fanatics apps through Kotlin Multi-platform Partner closely with product, design, and other stakeholders to make high-impact technical decisions that align with both business goals and long-term scalability Work with iOS and Android leaders throughout the company to share best practices, code and entire features across multiple apps Lead incident resolution as part of the on-call rotation, ensuring swift diagnosis and remediation of critical software issues Proactively identify and remove roadblocks, occasionally collaborating cross-team collaboration to maintain momentum on complex projects Conduct and elevate code reviews, sharing expertise to enhance code quality Steer team planning and design discussions, introducing innovative approaches to solve technical challenges and optimize design patterns Champion improvements to software quality, testability, operational metrics, and team documentation, setting a higher standard for the organization Mentor and coach engineers at all levels, fostering a culture of continuous learning and professional growth across the team Be open to occasional travel to Fanatics offices and other locations for conferences, events, meetings, and team-building activities Required Qualifications 10+ years of experience building delightful, highly scalable, performant and beloved Android apps, excellence in Kotlin Multiplatform, Compose Multiplatform",
+  "postedAt": "2026-12-15",
+  "salary": null,
+  "url": "https://jobicy.com/jobs/155305-senior-staff-engineer-mobile-kotlin",
+  "stack": [
+   "Kotlin",
+   "KMP",
+   "Compose Multiplatform",
+   "iOS/Swift"
+  ],
+  "years": 10,
+  "relevant": true,
+  "mx": false,
+  "week": true,
+  "flags": [
+   [
+    "mid",
+    "5+ años sin publicar sueldo",
+    "Exige 10+ años de experiencia y no revela banda salarial."
+   ],
+   [
+    "low",
+    "Puesto senior sin banda salarial",
+    "Título senior pero la oferta no publica compensación — negocia antes de invertir tiempo en el proceso."
+   ]
+  ],
+  "flagScore": 3,
+  "remoteOpen": true,
+  "lang": "en"
  },
  {
   "source": "Remote Rocketship",
@@ -1644,6 +3106,35 @@
     "Pide nivel senior (\"Senior Android Engineer, Kotlin Multipla\") y ofrece €3,200/mes (≈$62,400 MXN). Referencia senior MX móvil: $35k+ MXN/mes; senior EU remoto: €3.5k+/mes."
    ]
   ],
-  "flagScore": 5
+  "flagScore": 5,
+  "remoteOpen": false,
+  "lang": "en"
+ },
+ {
+  "source": "Remote Rocketship",
+  "title": "Senior Android Engineer",
+  "company": "++hellohello (Uruguay agency)",
+  "location": "Argentina, Uruguay – Remote",
+  "remote": true,
+  "desc": "Senior Android Engineer. Posted: hace 5 días. Contract/Temporary. Mid-level y Senior a la vez. Sin salario publicado. Ghost score 25% según Remote Rocketship. Agencia de Uruguay buscando Android senior para contrato temporero en Argentina/Uruguay.",
+  "postedAt": "2026-12-10",
+  "salary": null,
+  "url": "https://www.remoterocketship.com/publicjobs/company/hellohello-is/jobs/senior-android-engineer-argentina-remote/",
+  "mxEligible": false,
+  "stack": [],
+  "years": 0,
+  "relevant": true,
+  "mx": false,
+  "week": true,
+  "flags": [
+   [
+    "low",
+    "Puesto senior sin banda salarial",
+    "Título senior pero la oferta no publica compensación — negocia antes de invertir tiempo en el proceso."
+   ]
+  ],
+  "flagScore": 1,
+  "remoteOpen": true,
+  "lang": "en"
  }
 ]

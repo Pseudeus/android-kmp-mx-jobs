@@ -12,7 +12,10 @@ const COVERAGE = [
   ["LinkedIn", "curious_coder/linkedin-jobs-scraper", "18", "Búsqueda MX, últimos 7 días, 2 runs + refuerzo KMP. El KMP puro apenas existe en MX esta semana (la IA de LinkedIn devuelve ruido no-móvil que filtramos)."],
   ["Computrabajo", "santamaria-automations/computrabajo-scraper", "10", "3 queries en mx.computrabajo.com, publicados ≤7 días, con detalle, salario y descripción completa."],
   ["Indeed", "valig/indeed-jobs-scraper", "5", "mx.indeed.com, fecha ≤7 días. Descripción + baseSalary por oferta."],
-  ["Career sites (agregador ATS)", "fantastic-jobs/career-site-job-listing-api", "3", "Sustituto de la cobertura tipo Simplify: 275k boards ATS (Greenhouse, Ashby, Workday…) filtrados a México ≤7 días. 1 oferta coincide con LinkedIn."],
+  ["Career sites (agregador ATS)", "fantastic-jobs/career-site-job-listing-api", "4", "Sustituto de la cobertura tipo Simplify: 275k boards ATS (Greenhouse, Ashby, Workday…) filtrados a México ≤7 días + barrido remoto LATAM ≤7 días. 1 coincide con LinkedIn."],
+  ["LinkedIn Remote (LATAM)", "curious_coder/linkedin-jobs-scraper (URL f_W=2 remote, LATAM+EU)", "28", "Barrido en inglés/portugués de vacantes remotas Android publicadas esta semana en LATAM (Brasil, Argentina, Colombia, Perú, Ecuador, Costa Rica) + 2 MX. Aplicables desde México para trabajo remoto regional."],
+  ["Jobicy", "API pública remotas (geo AMERICAS + tags android/kotlin)", "2", "100 vacantes remotas revisadas: solo 2 con rol móvil real (Argentina / USA); el resto era web/AI/no-dev."],
+  ["RemoteOK · Remotive · WeWorkRemotely", "APIs públicas / RSS", "0", "100 + 11 + 418 publicaciones remotas revisadas esta semana: cero ofertas Android/KMP reales (el feed móvil de estas bolsas estuvo prácticamente vacío; dominó IA/web)."],
   ["Remote Rocketship", "usefulapi/remote-rocketship-scraper + apify/web-fetch", "0", "El actor devolvió 0 y el listado público confirma: sin nuevas ofertas Android abiertas a MX esta semana. Sí hubo ofertas internacionales con red flags (→ sección)."],
   ["Wellfound", "memo23/wellfound-jobs-scraper", "0", "0 vacantes Android/KMP para México esta semana; los resultados eran US/India presenciales y se descartaron."],
   ["Arc.dev", "parseforge/arc-dev-jobs-scraper", "0", "10 ofertas abiertas a MX capturadas, todas web/AI/backend: cero Android en la semana."],
@@ -118,7 +121,7 @@ const html = `<!DOCTYPE html>
 <div class="wrap">
 <header>
   <div class="logo">ANDROID <span class="slash">//</span> KMP<br>MEXICO · OFERTAS</div>
-  <p class="sub">Ofertas de programador Android / Kotlin Multiplatform publicadas del 8 al 15 de diciembre de 2026 en Mexico, raspadas con Apify desde LinkedIn, Computrabajo, Indeed, Wellfound, Arc, Remote Rocketship, FlexJobs, Handshake y career sites. Puesto, sueldo, stack y enlace — mas una seccion de ofertas con red flags.</p>
+  <p class="sub">Ofertas de programador Android / Kotlin Multiplatform publicadas del 8 al 15 de diciembre de 2026, raspadas con Apify desde LinkedIn (MX + remoto LATAM), Computrabajo, Indeed, Wellfound, Arc, Remote Rocketship, FlexJobs, Handshake, career sites y bolsas remotas (RemoteOK, Remotive, Jobicy, WWR). Incluye publicaciones en español, inglés y portugués: puesto, sueldo, stack y enlace — secciones de REMOTAS LATAM/GLOBAL y ofertas con red flags.</p>
   <div class="meta">
     <span>VENTANA: <b>ULTIMOS 7 DIAS</b></span>
     <span>GENERADO: <b>${generated}</b></span>
@@ -129,6 +132,7 @@ const html = `<!DOCTYPE html>
 
 <nav>
   <a href="#ofertas">OFERTAS <span id="n-ofertas"></span></a>
+  <a href="#remotas">REMOTAS <span id="n-rem"></span></a>
   <a href="#redflags">RED FLAGS <span id="n-flags"></span></a>
   <a href="#cobertura">COBERTURA</a>
 </nav>
@@ -151,6 +155,9 @@ const html = `<!DOCTYPE html>
 
 <div class="sec" id="ofertas"><h2>OFERTAS</h2><span class="c" id="c-ofertas"></span></div>
 <div class="grid" id="grid"></div>
+
+<div class="sec" id="remotas"><h2>REMOTAS · LATAM / GLOBAL (EN + ES + PT)</h2><span class="c" id="c-rem"></span></div>
+<div class="grid" id="remgrid"></div>
 
 <div class="sec" id="redflags"><h2>OFERTAS CON RED FLAGS</h2><span class="c">reglas: senior pagado &lt; $35k MXN/mes · sueldos inverosimiles · 3 plataformas por 1 sueldo · stacks inflados · listas kilometicas de responsabilidades · frases de alerta · sin banda salarial</span></div>
 <div class="grid" id="rfgrid"></div>
@@ -175,4 +182,4 @@ const html = `<!DOCTYPE html>
 `;
 
 fs.writeFileSync(path.join(ROOT, "index.html"), html);
-console.log("site/index.html:", fs.statSync(path.join(ROOT, "index.html")).size, "bytes");
+console.log("index.html:", fs.statSync(path.join(ROOT, "index.html")).size, "bytes");

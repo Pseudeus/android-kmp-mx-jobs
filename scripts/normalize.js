@@ -7,6 +7,7 @@ const OUT = path.join(__dirname, "..", "data", "jobs.json");
 const USD_MXN = 18.5; // approx FX for comparability only
 const EUR_MXN = 19.5;
 const WEEK_START = new Date("2026-12-08T00:00:00Z");
+const WEEK_REMOTE_START = new Date("2026-12-01T00:00:00Z"); // 2-ventana para remotas internacionales
 const run = (f) => JSON.parse(fs.readFileSync(path.join(RAW, f), "utf8"));
 
 const STACKS = [
@@ -109,6 +110,32 @@ const fromWellfound = (rows) => rows.map((j) => {
     remote: j.remote, desc: (j.jobDescription || j.description || "").toString(), postedAt: j.postedAt?.slice(0, 10),
     salary: sal, url: j.jobUrl, yearsExperienceMin: j.yearsExperienceMin };
 });
+/* ---------- remote / English-language sources (LATAM-remote sweep) ---------- */
+const stripHtml = (h) => (h || "").replace(/<[^>]+>/g, " ").replace(/&(amp|#x27|#39|nbsp|quot|gt|lt|#34);/g, " ").replace(/\s+/g, " ").trim();
+const fromLinkedInRemote = (rows) => fromLinkedIn(rows).map((j) => (j.source = "LinkedIn Remote", j));
+const fromCareerRemote = (rows) => fromCareer(Array.isArray(rows) ? rows : (rows.jobs || [])).map((j) => (j.source = "Career sites", j));
+const fromRemoteOK = (rows) => (Array.isArray(rows) ? rows.slice(1) : []).map((j) => {
+  let sal = null;
+  if (j.salary_min || j.salary_max) { const min = j.salary_min, max = j.salary_max || j.salary_min; sal = { min, max, currency: "USD", period: min >= 1000 ? "year" : "hour", text: "" }; }
+  return { source: "RemoteOK", title: j.position, company: j.company, location: j.location || "Remote – Worldwide", remote: true,
+    desc: (j.description || "") + " " + (j.tags || []).join(" "), postedAt: (j.date || "").slice(0, 10), salary: sal, url: j.url || j.apply_url };
+});
+const fromRemotive = (obj) => ((obj && obj.jobs) || []).map((j) => {
+  let sal = null;
+  const sm = (j.salary || "").match(/\$?\s?([\d,]+(?:\.\d+)?)[kK]?\s*(?:-|–|to)?\s*\$?\s?([\d,]+(?:\.\d+)?[kK]?)/);
+  if (sm) { const v = (x) => parseFloat(x.replace(/,/g, "")) * (/[kK]/.test(x) ? 1000 : 1); const min = v(sm[1]), max = v(sm[2]); if (max >= min && max > 500) sal = { min, max, currency: "USD", period: max >= 20000 ? "year" : "month", text: j.salary }; }
+  return { source: "Remotive", title: j.title, company: j.company_name, location: j.candidate_required_location || "Worldwide", remote: true,
+    desc: stripHtml(j.description).slice(0, 4000) + " " + (j.tags || []).join(" "), postedAt: (j.publication_date || "").slice(0, 10), salary: sal, url: j.url };
+});
+const fromJobicy = (obj) => ((obj && obj.jobs) || (Array.isArray(obj) ? obj : [])).map((j) => (
+  { source: "Jobicy", title: j.jobTitle, company: j.companyName, location: j.jobGeo || "Worldwide", remote: true,
+    desc: stripHtml(j.jobDescription || j.jobExcerpt).slice(0, 4000), postedAt: (j.pubDate || "").slice(0, 10), salary: null, url: j.url }
+));
+const fromWWR = (rows) => (Array.isArray(rows) ? rows : []).map((j) => (
+  { source: "WeWorkRemotely", title: j.title.replace(/^\s*[A-Za-z0-9&.'-]+:\s*/, ""), company: j.company || j.title.split(":")[0],
+    location: "Remote – Worldwide", remote: true, desc: (j.desc || "").slice(0, 4000),
+    postedAt: j.date ? new Date(j.date).toISOString().slice(0, 10) : null, salary: null, url: j.link }
+));
 /* Remote Rocketship: manual week cards captured via apify/web-fetch (actor returned 0) */
 const fromRR = () => [
   { source: "Remote Rocketship", title: "Senior Android Engineer, Kotlin Multiplatform/KMP", company: "HumanIT Digital Consulting",
@@ -124,7 +151,7 @@ const fromRR = () => [
 ];
 
 /* ---------- filters ---------- */
-const NON_DEV = /^\s*(soporte|t[eé]cnico|t.i|ux\b|ui\b|analista programador|business developer|franchise|ramp|supervisor|coordinador|marketing|sales|recruit|r[ée]plica|accounting|finance|fleet|customer)/i;
+const NON_DEV = /^\s*(soporte|t[eé]cnico|t.i|ux\b|ui\b|analista programador|business developer|franchise|ramp|supervisor|coordinador|marketing|sales|recruit|r[ée]plica|accounting|finance|fleet|customer|reverse engineer|news|editor|writer|product (manager|engineer)|legal|support)/i;
 const relevant = (j) => {
   if (NON_DEV.test(j.title || "")) return false;
   const t = (j.title || "") + " " + (j.desc || "").slice(0, 6000) + " " + JSON.stringify(j.tags || j.techStack || j.skills || "");
@@ -141,6 +168,20 @@ const inMexico = (j) => {
   return /m[eé]xico|\bmx\b|guadalajara|monterrey|Quer[eé]taro|LATAM|LatAm|Latin America|Am[eé]rica latina|worldwide|anywhere/i.test(blob);
 };
 const inWeek = (j) => !j.postedAt || new Date(j.postedAt) >= WEEK_START;
+/* Elegible para gente en México: remoto LATAM/Americas/worldwide (no EE.UU.-only ni EU-only) */
+const LATAM_OK = /latam|latin|m[eé]xico|bogot|colombia|argentina|brazil|brasil|per[uú]|chile|uruguay|costa rica|panam|guadalajara|monterrey|americas|worldwide|anywhere|global|remoto|remote work/i;
+const NOT_MX_ONLY = /united states|usa-only|\bus\b|canada|europe|emea|germany|united kingdom|\buk\b|france|poland|india|singapore|australia/i;
+const remoteOpenToMx = (j) => {
+  if (!j.remote || j.mx) return false;
+  const loc = (j.location || "") + " " + (j.desc || "").slice(0, 3000);
+  return LATAM_OK.test(loc) && !(/(united states only|candidates? (from|in) (the )?(united states|u\.s\.)|us citizens? only|must be located in the (us|united states))/i.test(loc));
+};
+const langOf = (j) => {
+  const t = (j.title || "") + " " + (j.desc || "").slice(0, 1500);
+  if (/[ãõç]|pessoa|vaga|desenvolviment|brasil|remoto -|trabalho/i.test(t)) return "pt";
+  if (/[ñ¿¡]|desarrollador|vacante|requisitos|empresa|remoto|profesional/i.test(t)) return "es";
+  return "en";
+};
 
 /* ---------- red-flag engine ---------- */
 const WEIRD = [
@@ -206,7 +247,11 @@ function redFlags(j) {
 let jobs = [];
 for (const [f, fn] of [["computrabajo.json", fromComputrabajo], ["linkedin_android.json", fromLinkedIn],
   ["linkedin_kmp.json", fromLinkedIn], ["linkedin_kmp2.json", fromLinkedIn], ["indeed_android.json", fromIndeed],
-  ["indeed2.json", fromIndeed], ["arc.json", fromArc], ["career.json", fromCareer], ["wellfound2.json", fromWellfound]]) {
+  ["indeed2.json", fromIndeed], ["arc.json", fromArc], ["career.json", fromCareer], ["wellfound2.json", fromWellfound],
+  ["remote_linkedin_latam.json", fromLinkedInRemote], ["remote_linkedin_android.json", fromLinkedInRemote],
+  ["remote_linkedin_kmp.json", fromLinkedInRemote], ["remote_career.json", fromCareerRemote], ["remote_career2.json", fromCareerRemote],
+  ["remoteok.json", fromRemoteOK], ["remotive.json", fromRemotive], ["remotive2.json", fromRemotive],
+  ["jobicy.json", fromJobicy], ["jobicy_kotlin.json", fromJobicy], ["jobicy2.json", fromJobicy], ["wwr_android.json", fromWWR]]) {
   if (fs.existsSync(path.join(RAW, f))) jobs = jobs.concat(fn(run(f)));
 }
 jobs = jobs.concat(fromRR());
@@ -224,20 +269,29 @@ jobs.forEach((j) => {
 });
 // dedupe by normalized title+company
 const normCompany = (c) => (c || "").toLowerCase().replace(/\b(inc|ltd|s\.?a\.?( de c\.?v\.?)?|sas|llc|mx|m[eé]xico|corp(?:oration)?|group|solutions?|services?|technologies|tecnologia|engineering)\b/g, "").replace(/[^a-z0-9]/g, "");
+const STRICT_ROLE = /android|kotlin|multiplatform|\bkmp\b|mobile|m[oó]vil|app\b/i;
+const cleanTitle = (s) => (s || "").toLowerCase().replace(/\[[^\]]*\]|\(?\bref#?\d+\)?|\bjob\s*-\s*\d+\b/g, " ").replace(/\W+/g, " ").trim();
 const seen = new Map();
 const dedup = [];
 for (const j of jobs) {
-  const k = (j.title || "").toLowerCase().replace(/\W+/g, " ").trim() + "|" + normCompany(j.company);
+  const k = cleanTitle(j.title) + "|" + normCompany(j.company);
   if (seen.has(k)) {
     const prev = seen.get(k);
     if (!prev.source.split("+").includes(j.source)) prev.source += "+" + j.source;
     if (!prev.salary && j.salary) prev.salary = j.salary;
+    if (j.mx && !prev.mx) { prev.title = j.title; prev.company = j.company; prev.location = j.location; prev.url = j.url; prev.desc = j.desc; }
     continue;
   }
   seen.set(k, j); dedup.push(j);
 }
-const final = dedup.filter((j) => j.relevant && (j.mx || (j.week && j.flagScore >= 2)));
+dedup.forEach((j) => { j.mx = inMexico(j); j.week = inWeek(j); });
+dedup.forEach((j) => { j.remoteOpen = remoteOpenToMx(j) && STRICT_ROLE.test(j.title || ""); j.lang = langOf(j); });
+const MOBILE_TITLE = /android|kotlin|kmp|multiplatform|m[oó]vil|mobile/i;
+const WEAK_AGG = (j) => !/Jobicy|Remotive|RemoteOK|WeWorkRemotely/.test(j.source) || MOBILE_TITLE.test(j.title || "");
+const final = dedup.filter((j) => j.relevant && WEAK_AGG(j) && (j.mx || (j.week && j.flagScore >= 2)
+  || (j.remoteOpen && j.postedAt && new Date(j.postedAt) >= WEEK_REMOTE_START)));
 fs.writeFileSync(OUT, JSON.stringify(final, null, 1));
+console.log("remoteOpen:", dedup.filter(j => j.remoteOpen && j.relevant).length, "| lang en:", final.filter(j => j.lang === "en").length, "| lang pt:", final.filter(j => j.lang === "pt").length);
 jobs.filter(j=>j.source==="Remote Rocketship").forEach(j=>console.log("RRDBG", j.relevant, j.mx, j.week, j.flagScore, JSON.stringify(j.flags)));
 console.log("total parsed:", jobs.length, "| relevant:", jobs.filter(j=>j.relevant).length, "| mx:", jobs.filter(j=>j.mx).length, "| week:", jobs.filter(j=>j.week).length, "| final:", final.length);
 console.log("flagged:", final.filter(j => j.flags.length).length);

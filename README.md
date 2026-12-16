@@ -17,11 +17,14 @@ Página estática de ofertas de programador **Android / Kotlin Multiplatform** p
 | Portal | Actor | Resultado |
 |---|---|---|
 | LinkedIn MX | `curious_coder/linkedin-jobs-scraper` | 18 ofertas |
+| **LinkedIn Remote LATAM/EU (EN+PT)** | `curious_coder/linkedin-jobs-scraper` (URL `f_W=2`) | **28 ofertas remotas** |
 | Computrabajo MX | `santamaria-automations/computrabajo-scraper` | 10 ofertas |
 | Indeed MX | `valig/indeed-jobs-scraper` | 5 ofertas |
-| Career sites (sustituto de Simplify) | `fantastic-jobs/career-site-job-listing-api` | 3 ofertas |
-| Remote Rocketship | `usefulapi/remote-rocketship-scraper` + `apify/web-fetch` | 0 MX · red flags INTL |
-| Wellfound | `memo23/wellfound-jobs-scraper` | 0 MX |
+| Career sites (sustituto de Simplify) | `fantastic-jobs/career-site-job-listing-api` | 4 ofertas |
+| Jobicy (bolsa remota) | API pública | 2 ofertas |
+| Remote Rocketship | `usefulapi/remote-rocketship-scraper` + `apify/web-fetch` | 2 INTL (una KMP con red flag) |
+| RemoteOK / Remotive / WeWorkRemotely | APIs públicas / RSS | 0 Android reales esta semana |
+| Wellfound | `memo23/wellfound-jobs-scraper` | 0 MX (4 US/IN presenciales) |
 | Arc.dev | `parseforge/arc-dev-jobs-scraper` | 0 Android |
 | FlexJobs | `parseforge/flexjobs-scraper` | 0 MX |
 | Handshake | `maximedupre/handshake-jobs-scraper` | 0 públicas MX |

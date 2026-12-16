@@ -1,0 +1,1312 @@
+[{
+  "id": 2520246148,
+  "date_posted": "2026-12-15T20:33:02",
+  "date_created": "2026-12-15T21:17:58.455566",
+  "title": "Associate Android Apps Engineer – ArcTAK",
+  "organization": "Firestorm",
+  "organization_url": null,
+  "date_valid_through": null,
+  "locations": [
+    {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Remote",
+        "addressRegion": "",
+        "addressCountry": "USA"
+      }
+    }
+  ],
+  "locations_alt": null,
+  "location_type": "TELECOMMUTE",
+  "location_requirements": null,
+  "salary": null,
+  "employment_type": [
+    "FULL_TIME"
+  ],
+  "url": "https://jobs.gem.com/firestorm/am9icG9zdDpTIFbTvSqgdukyYK59ZwyM",
+  "source_type": "ats",
+  "source": "gem",
+  "source_domain": "jobs.gem.com",
+  "source_slug": null,
+  "locations_normalized": [
+    "United States"
+  ],
+  "locations_normalized_structured": [
+    {
+      "lat": 39.71614,
+      "lon": -96.999246,
+      "borough": null,
+      "borough_a": null,
+      "borough_gid": null,
+      "locality": null,
+      "locality_a": null,
+      "locality_gid": null,
+      "localadmin": null,
+      "localadmin_a": null,
+      "localadmin_gid": null,
+      "county": null,
+      "county_a": null,
+      "county_gid": null,
+      "macrocounty": null,
+      "macrocounty_a": null,
+      "macrocounty_gid": null,
+      "region": null,
+      "region_a": null,
+      "region_gid": null,
+      "macroregion": null,
+      "macroregion_a": null,
+      "macroregion_gid": null,
+      "dependency": null,
+      "dependency_a": null,
+      "dependency_gid": null,
+      "country": "United States",
+      "country_a": "USA",
+      "country_code": "US",
+      "country_gid": 85633793,
+      "continent": "North America",
+      "continent_gid": 102191575
+    }
+  ],
+  "domain_derived": "firestorm.com",
+  "org_linkedin_slug": "firestorm-labs",
+  "ai_salary_currency": "USD",
+  "ai_salary_value": null,
+  "ai_salary_min_value": 100000,
+  "ai_salary_max_value": 127000,
+  "ai_salary_unit_text": "YEAR",
+  "ai_benefits": [
+    "Medical insurance",
+    "Dental insurance",
+    "Vision insurance",
+    "401k retirement savings plan",
+    "Equity grants",
+    "Unlimited PTO",
+    "Parental leave",
+    "Lifestyle spending account",
+    "FSA",
+    "DCFSA",
+    "HSA",
+    "Hospital indemnity insurance",
+    "Critical illness insurance",
+    "Accident insurance",
+    "Basic life insurance",
+    "Short-term disability insurance",
+    "Long-term disability insurance",
+    "Mental health resources"
+  ],
+  "ai_experience_level": "2-5",
+  "ai_work_arrangement": "Remote OK",
+  "ai_work_arrangement_office_days": null,
+  "ai_remote_location": [
+    "United States"
+  ],
+  "ai_remote_location_normalized": [
+    "United States"
+  ],
+  "ai_key_skills": [
+    "Android",
+    "Java",
+    "ATAK",
+    "Software development",
+    "UI design",
+    "UAS integration",
+    "Technical documentation",
+    "Secure data handling",
+    "Network configuration",
+    "Cross-functional collaboration",
+    "Tactical operations",
+    "Situational awareness",
+    "Mission execution",
+    "API integration",
+    "Quality assurance"
+  ],
+  "ai_hiring_manager_name": null,
+  "ai_hiring_manager_email_address": null,
+  "ai_core_responsibilities": "The engineer will design and develop solutions across the TAK ecosystem to support real-time communication and mission execution for tactical operations. They will also collaborate with cross-functional teams to integrate UAS systems and maintain secure data handling practices.",
+  "ai_requirements_summary": "Candidates must have experience in Android and Java engineering with a focus on building solutions for demanding environments. The role requires the ability to work under supervision, maintain technical documentation, and engage with the TAK community.",
+  "ai_working_hours": 40,
+  "ai_employment_type": [
+    "FULL_TIME"
+  ],
+  "ai_job_language": "English",
+  "ai_visa_sponsorship": false,
+  "ai_keywords": [
+    "Android",
+    "Java",
+    "ATAK",
+    "Tactical Assault Kit",
+    "UAS",
+    "Autonomous systems",
+    "Defense",
+    "Software engineering",
+    "UI development",
+    "ITAR",
+    "EAR",
+    "Export control",
+    "Plugins",
+    "System integration",
+    "Mission-adaptable",
+    "Aerial systems",
+    "Documentation",
+    "Testing",
+    "Network security",
+    "Access control",
+    "Agile",
+    "Cross-functional",
+    "Tactical operations",
+    "Situational awareness",
+    "Deployment"
+  ],
+  "ai_taxonomies_a": [
+    "Technology",
+    "Software",
+    "Engineering",
+    "Security & Safety",
+    "Manufacturing"
+  ],
+  "ai_education": null,
+  "description_text": "WHO WE ARE\n\n \nAt Firestorm, we are building the future of expeditionary defense manufacturing\nand autonomous systems. Modern conflict has exposed a fundamental problem: the\nsystems needed most by operators are often too expensive, too slow to produce,\nand too difficult to sustain at scale. Firestorm exists to change that. \n \nWe develop mission-adaptable aerial systems and deployable manufacturing\ninfrastructure designed to put capability directly into the hands of the\nwarfighter. From modular unmanned aircraft to xCell — our deployable\nmicrofactory — our goal is to make defense systems rapidly deployable,\nadaptable, and producible at the point of need. \n \nWe are looking for builders, operators, and problem-solvers who want to work on\nmeaningful technology with real-world impact. \n \n\n\nABOUT THE ROLE\n\n \nFirestorm builds modular autonomous aircraft designed to adapt across missions,\npayloads, and deployment environments.\n \nWe are seeking an Android Applications Engineer, Tactical Assault Kit (TAK) to\njoin our team at our San Diego office. In this role, you will design and develop\nsolutions across the TAK ecosystem to support real-time communication,\nsituational awareness, and mission execution for defense and tactical\noperations. You will act as an individual contributor on a small team. Working\nalongside senior engineers and cross-functional teammates, you'll apply your\ndeveloping skills to build, test, and deploy capabilities that directly serve\nfrontline operators. \n \nYou would be a good candidate for this position if you fit the following\ndescription: You have experience in Android and Java engineering. You're curious\nabout real-world tactical challenges and are motivated to build solutions which\nwork in demanding environments. You thrive on collaboration, working with\ndevelopers, quality assurance, operators, and product managers to deliver\nimpactful results. You welcome rapidly evolving technologies and are comfortable\niterating quickly to stay ahead of shifting requirements. You are happy to be\nheld to high standards in coding, testing, and documentation. You're always\nlooking to improve.\n \n\n\nWHAT YOU’LL DO\n\n \n * Help to implement ATAK plugins, features, and integrations in Java.\n * Assist throughout the full development lifecycle of ATAK-based application\n   solutions.\n * Work under the close supervision of a lead developer, and a manager who will\n   plan release goals, timelines, and cycles.\n * Help to author build instructions, testing instructions, and other technical\n   documents.\n * Contribute to and navigate official TAK repositories, maintaining alignment\n   with community standards and coordinating with external stakeholders.\n * Engage with TAK community initiatives to stay current on feature updates and\n   best practices.\n * Create UI assets and follow interface designs which are optimized for ease of\n   use in austere and high-intensity environments.\n * Support the evaluation and integration of UAS systems into TAK workflows.\n * Participate in client-facing engagements with government, military, and\n   commercial stakeholders, including gathering feedback and delivering product\n   demonstrations.\n * Implement and maintain best practices for secure data handling, network\n   configurations, and user access controls.\n * Work closely with cross-functional teams (software, hardware, operations) to\n   align TAK capabilities with broader organizational objectives.\n\n \n\n\nREQUIRED QUALIFICATIONS\n\n \n * Help to implement ATAK plugins, features, and integrations in Java.\n * Assist throughout the full development lifecycle of ATAK-based application\n   solutions.\n * Work under the close supervision of a lead developer, and a manager who will\n   plan release goals, timelines, and cycles.\n * Help to author build instructions, testing instructions, and other technical\n   documents.\n * Contribute to and navigate official TAK repositories, maintaining alignment\n   with community standards and coordinating with external stakeholders.\n * Engage with TAK community initiatives to stay current on feature updates and\n   best practices.\n * Create UI assets and follow interface designs which are optimized for ease of\n   use in austere and high-intensity environments.\n * Support the evaluation and integration of UAS systems into TAK workflows.\n * Participate in client-facing engagements with government, military, and\n   commercial stakeholders, including gathering feedback and delivering product\n   demonstrations.\n * Implement and maintain best practices for secure data handling, network\n   configurations, and user access controls.\n * Work closely with cross-functional teams (software, hardware, operations) to\n   align TAK capabilities with broader organizational objectives. \n\n\n\n\n\nPREFERRED QUALIFICATIONS\n\n \n * Help to implement ATAK plugins, features, and integrations in Java.\n * Assist throughout the full development lifecycle of ATAK-based application\n   solutions.\n * Work under the close supervision of a lead developer, and a manager who will\n   plan release goals, timelines, and cycles.\n * Help to author build instructions, testing instructions, and other technical\n   documents.\n * Contribute to and navigate official TAK repositories, maintaining alignment\n   with community standards and coordinating with external stakeholders.\n * Engage with TAK community initiatives to stay current on feature updates and\n   best practices.\n * Create UI assets and follow interface designs which are optimized for ease of\n   use in austere and high-intensity environments.\n * Support the evaluation and integration of UAS systems into TAK workflows.\n * Participate in client-facing engagements with government, military, and\n   commercial stakeholders, including gathering feedback and delivering product\n   demonstrations.\n * Implement and maintain best practices for secure data handling, network\n   configurations, and user access controls.\n * Work closely with cross-functional teams (software, hardware, operations) to\n   align TAK capabilities with broader organizational objectives.\n\n \n\n\nWORK ENVIRONMENT\n\n \n * This role will be designated as remote with the expectation of travel.\n * We welcome candidates who are local or open to relocating; relocation\n   assistance is available and may be included in the offer package where\n   appropriate.\n\n \n\n\nCOMPENSATION\n\n \nUS Salary Range: $100,000 – $127,000 USD \n \nThe posted salary range reflects an estimate based on a variety of compensation\nfactors, including but not limited to relevant experience, education,\ncertifications, specialized skills, geographic location, and business needs.\nActual compensation may vary, and this range is subject to change as our\ncompensation structure or market conditions evolve. \n \n\n\nBENEFITS & PERKS\n\n \nOur culture fosters collaboration, respect, and trust, empowering passionate\npeople to do their best work. We offer a competitive salary, comprehensive\nbenefits, and opportunities for career growth. In addition to an opportunity to\ntake part in an innovative, collaborative and fast-growing business with a\nhighly motivated and skilled team, we also take pride in taking care of our\nemployees. Here are just a few ways that we show our appreciation: \n * We offer comprehensive medical, dental, and visions plans \n * 401(k) Retirement Savings Plan to invest in your long-term retirement goals \n * Equity grants for new hires \n * Unlimited PTO \n * Extremely generous company holiday calendar, including a holiday hiatus in\n   July & December. \n * Generous Parental Leave \n * Lifestyle Spending Account \n * FSA \n * DCFSA \n * HSA \n * Hospital Indemnity insurance \n * Critical Illness insurance \n * Accident insurance \n * Basic Life/AD&D, short-term and long-term disability insurance, 100% covered\n   by Firestorm. Plus, the option to purchase additional life insurance for you\n   and your family. \n * Mental Health Resources: We provide free mental health resources 24/7\n   including therapy and more. Additional work-life services, such as free legal\n   and financial support, are available to you as well. \n\n \n\n\nEXPORT CONTROL COMPLIANCE\n\n \nTo conform to U.S. government export control regulations, including the\nInternational Traffic in Arms Regulations (ITAR) and Export Administration\nRegulations (EAR), you must be a U.S. citizen, lawful permanent resident of the\nU.S., protected individual as defined by 8 U.S.C. 1324b(a)(3), or otherwise\neligible to obtain the required authorizations from the U.S. Department of State\nor U.S. Department of Commerce. \n \n\n\nEQUAL OPPORTUNITY STATEMENT\n\n \nFirestorm is an equal opportunity employer, committed to creating a diverse and\ninclusive workplace, and upholding equitable hiring practices. All qualified\napplicants will receive consideration for employment without regard to race,\ncolor, religion, sex, sexual orientation, gender identity, national origin,\ndisability, protected veteran status, or any other characteristic under federal,\nstate, or local law, including those with a criminal history, in a manner\nconsistent with the requirements of applicable state and local laws, including\nthe CA Fair Chance Initiative for Hiring Ordinance. We actively encourage\nmembers of recognized minorities, women, Veterans, and those with disabilities\nto apply, and we work to create a welcoming and supportive environment for all\napplicants throughout the interview process. \nFirestorm is committed to fostering an inclusive and accessible work\nenvironment. If you require accommodations or assistance during the application\nprocess, please don’t hesitate to reach out to us at careers@launchfirestorm.com\nso we can provide the support you need. \n\n",
+  "organization_logo": null,
+  "cities_derived": null,
+  "counties_derived": null,
+  "regions_derived": null,
+  "countries_derived": [
+    "United States"
+  ],
+  "locations_derived": [
+    "United States"
+  ],
+  "timezones_derived": [
+    "America/Chicago"
+  ],
+  "lats_derived": [
+    39.7837304
+  ],
+  "lngs_derived": [
+    -100.445882
+  ],
+  "ai_remote_location_derived": [
+    "United States"
+  ]
+},
+{
+  "id": 2519344520,
+  "date_posted": "2026-12-15T09:48:00",
+  "date_created": "2026-12-15T10:57:23.633138",
+  "title": "Manual Test Engineer – Android Automotive (IVI Navigation)",
+  "organization": "Spyrosoft",
+  "organization_url": "https://careers.spyro-soft.com",
+  "date_valid_through": null,
+  "locations": [
+    {
+      "@type": "Place",
+      "address": {
+        "streetAddress": "plac Nowy Targ 28",
+        "addressLocality": "Wrocław",
+        "postalCode": "50-141",
+        "addressCountry": "PL",
+        "addressRegion": null,
+        "@type": "PostalAddress"
+      }
+    }
+  ],
+  "locations_alt": null,
+  "location_type": "TELECOMMUTE",
+  "location_requirements": [
+    {
+      "@type": "Country",
+      "name": "Poland"
+    }
+  ],
+  "salary": {
+    "@type": "MonetaryAmount",
+    "currency": "PLN",
+    "value": {
+      "@type": "QuantitativeValue",
+      "unitText": "HOUR",
+      "minValue": "80",
+      "maxValue": "100"
+    }
+  },
+  "employment_type": [
+    "FULL_TIME"
+  ],
+  "url": "https://careers.spyro-soft.com/jobs/8887687-manual-test-engineer-android-automotive-ivi-navigation",
+  "source_type": "ats",
+  "source": "teamtailor",
+  "source_domain": "careers.spyro-soft.com",
+  "source_slug": null,
+  "locations_normalized": [
+    "Wrocław, Lower Silesian Voivodeship, Poland"
+  ],
+  "locations_normalized_structured": [
+    {
+      "lat": 51.109907,
+      "lon": 17.038411,
+      "borough": null,
+      "borough_a": null,
+      "borough_gid": null,
+      "locality": "Wrocław",
+      "locality_a": null,
+      "locality_gid": 101752181,
+      "localadmin": "Wrocław",
+      "localadmin_a": null,
+      "localadmin_gid": 1125280577,
+      "county": "Wrocław",
+      "county_a": null,
+      "county_gid": 102079661,
+      "macrocounty": null,
+      "macrocounty_a": null,
+      "macrocounty_gid": null,
+      "region": "Lower Silesian Voivodeship",
+      "region_a": "DS",
+      "region_gid": 85687301,
+      "macroregion": null,
+      "macroregion_a": null,
+      "macroregion_gid": null,
+      "dependency": null,
+      "dependency_a": null,
+      "dependency_gid": null,
+      "country": "Poland",
+      "country_a": "POL",
+      "country_code": "PL",
+      "country_gid": 85633723,
+      "continent": "Europe",
+      "continent_gid": 102191581
+    }
+  ],
+  "domain_derived": "spyro-soft.com",
+  "org_linkedin_slug": "spyrosoft",
+  "ai_salary_currency": "PLN",
+  "ai_salary_value": null,
+  "ai_salary_min_value": 80,
+  "ai_salary_max_value": 100,
+  "ai_salary_unit_text": "HOUR",
+  "ai_benefits": null,
+  "ai_experience_level": "2-5",
+  "ai_work_arrangement": "Remote OK",
+  "ai_work_arrangement_office_days": null,
+  "ai_remote_location": [
+    "Wrocław, Poland"
+  ],
+  "ai_remote_location_normalized": [
+    "Wrocław, Lower Silesian Voivodeship, Poland"
+  ],
+  "ai_key_skills": [
+    "Android Automotive OS",
+    "Manual Testing",
+    "ADB",
+    "Logcat",
+    "Navigation Systems",
+    "Hardware Test Benches",
+    "Android Emulator",
+    "Functional Testing",
+    "Agile",
+    "ASPICE",
+    "CI/CD",
+    "Defect Tracking",
+    "Test Case Design",
+    "Linux",
+    "Connectivity Testing"
+  ],
+  "ai_hiring_manager_name": null,
+  "ai_hiring_manager_email_address": null,
+  "ai_core_responsibilities": "You will perform manual functional testing of navigation features on remote hardware test benches and Android Automotive emulators. Additionally, you will document test cases, report defects, and collaborate with developers to ensure high software quality.",
+  "ai_requirements_summary": "The role requires solid experience in manual functional testing of Android applications and familiarity with Android tools like ADB and logcat. Candidates should have experience with automotive IVI systems and a good command of English for cross-team communication.",
+  "ai_working_hours": 40,
+  "ai_employment_type": [
+    "FULL_TIME"
+  ],
+  "ai_job_language": "English",
+  "ai_visa_sponsorship": false,
+  "ai_keywords": [
+    "Android Automotive OS",
+    "AAOS",
+    "Manual Testing",
+    "IVI",
+    "Navigation",
+    "ADB",
+    "Logcat",
+    "Hardware Test Benches",
+    "Android Emulator",
+    "Linux",
+    "CI/CD",
+    "Agile",
+    "ASPICE",
+    "Functional Testing",
+    "Defect Tracking",
+    "Offline Navigation",
+    "Connectivity",
+    "Software Quality",
+    "Automotive Software",
+    "Pull Requests"
+  ],
+  "ai_taxonomies_a": [
+    "Technology",
+    "Software",
+    "Engineering"
+  ],
+  "ai_education": null,
+  "description_text": "Tech Stack:\nAndroid Automotive OS (AAOS)\nAndroid applications\nAndroid Automotive Emulator\nADB, logcat\nRemote hardware test benches\nLinux (preferred environment)\nCI/CD pipelines (basic knowledge is a plus)\nRequired Qualifications:\nSolid experience in manual functional testing of Android applications.\nExperience testing on physical devices, hardware benches and Android emulators.\nPractical knowledge of Android tools, including ADB and logcat.\nExperience testing navigation or map-based applications, ideally including offline navigation and connectivity transitions.\nAbility to design clear test cases and prepare detailed bug reports.\nStrong analytical skills and attention to detail.\nExperience working in Agile development environments.\nGood command of English for daily communication with the customer.\nExperience with Android Automotive OS (AAOS) or other automotive IVI systems.\nFamiliarity with automotive software development processes and standards, such as ASPICE.\nNice to Have:\nExperienced in using AI tools in day-to-day workflow\nExperience working with remote test benches or remote hardware setups.\nExperience with connected vehicle and navigation systems.\nBasic knowledge of test automation or CI/CD pipelines.\nProject Description:\nWe are developing an offroad navigation application for an automotive In-Vehicle Infotainment (IVI) system running Android Automotive OS (AAOS). The application is designed to provide reliable offline navigation, smooth map performance and seamless transitions between online and offline modes, even in demanding offroad conditions.\nAs a Manual Test Engineer, you will focus on functional testing of new navigation features using a remote hardware test bench and, occasionally, the Android Automotive emulator. You will work closely with developers and the customer's engineering team to ensure high software quality and provide fast feedback throughout the development process.\nThe position requires overlap with the US-based customer. Core working hours will extend until approximately 18:00–19:00 CET.\nScope of Services:\nInstall and flash new software builds from pull requests (PRs) on remote hardware test benches and Android Automotive emulators.\nPerform manual functional testing of newly developed navigation features against requirements and acceptance criteria.\nValidate offroad navigation workflows, including offline navigation, map rendering, performance and connectivity transitions.\nDesign, document and maintain functional test cases and scenarios.\nExecute regression tests to identify potential issues introduced by new changes.\nReport, reproduce and track defects, providing detailed reproduction steps, logs and supporting evidence.\nCollaborate with developers and the customer's engineering team to clarify requirements and verify fixes.\nProvide timely feedback on PR builds to support efficient development, validation and release cycles.",
+  "organization_logo": "https://images.teamtailor-cdn.com/images/s3/teamtailor-production/logotype-v3/image_uploads/b87e4c18-47cb-4ced-973d-80abea99fd18/original.png",
+  "cities_derived": [
+    "Wrocław"
+  ],
+  "counties_derived": null,
+  "regions_derived": [
+    "Lower Silesian Voivodeship"
+  ],
+  "countries_derived": [
+    "Poland"
+  ],
+  "locations_derived": [
+    "Wrocław, Lower Silesian Voivodeship, Poland"
+  ],
+  "timezones_derived": [
+    "Europe/Warsaw"
+  ],
+  "lats_derived": [
+    51.1104968
+  ],
+  "lngs_derived": [
+    17.0383596
+  ],
+  "ai_remote_location_derived": [
+    "Wrocław, Lower Silesian Voivodeship, Poland"
+  ]
+},
+{
+  "id": 2516222359,
+  "date_posted": "2026-12-11T00:00:00",
+  "date_created": "2026-12-12T14:48:36.59748",
+  "title": "Android Police - News Editor",
+  "organization": "Valnet Tech Sites",
+  "organization_url": "https://www.valnetinc.com/en/consumer-tech",
+  "date_valid_through": "2027-03-11T00:00:00",
+  "locations": [
+    {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "New York",
+        "addressRegion": "NY",
+        "postalCode": ""
+      }
+    }
+  ],
+  "locations_alt": null,
+  "location_type": "TELECOMMUTE",
+  "location_requirements": [
+    {
+      "@type": "Country",
+      "name": "US"
+    }
+  ],
+  "salary": null,
+  "employment_type": [
+    "CONTRACTOR"
+  ],
+  "url": "https://valnettech.applytojob.com/apply/Xs4TlTT7vx/Android-Police-News-Editor",
+  "source_type": "ats",
+  "source": "jazzhr",
+  "source_domain": "valnettech.applytojob.com",
+  "source_slug": null,
+  "locations_normalized": [
+    "New York, New York, United States"
+  ],
+  "locations_normalized_structured": [
+    {
+      "lat": 40.68295,
+      "lon": -73.9708,
+      "borough": null,
+      "borough_a": null,
+      "borough_gid": null,
+      "locality": "New York",
+      "locality_a": "NYC",
+      "locality_gid": 85977539,
+      "localadmin": null,
+      "localadmin_a": null,
+      "localadmin_gid": null,
+      "county": "Kings County",
+      "county_a": "BK",
+      "county_gid": 102082361,
+      "macrocounty": null,
+      "macrocounty_a": null,
+      "macrocounty_gid": null,
+      "region": "New York",
+      "region_a": "NY",
+      "region_gid": 85688543,
+      "macroregion": null,
+      "macroregion_a": null,
+      "macroregion_gid": null,
+      "dependency": null,
+      "dependency_a": null,
+      "dependency_gid": null,
+      "country": "United States",
+      "country_a": "USA",
+      "country_code": "US",
+      "country_gid": 85633793,
+      "continent": "North America",
+      "continent_gid": 102191575
+    }
+  ],
+  "domain_derived": "valnetinc.com",
+  "org_linkedin_slug": "valnet",
+  "ai_salary_currency": null,
+  "ai_salary_value": null,
+  "ai_salary_min_value": null,
+  "ai_salary_max_value": null,
+  "ai_salary_unit_text": null,
+  "ai_benefits": null,
+  "ai_experience_level": "0-2",
+  "ai_work_arrangement": "Remote Solely",
+  "ai_work_arrangement_office_days": null,
+  "ai_remote_location": [
+    "United States",
+    "Canada"
+  ],
+  "ai_remote_location_normalized": [
+    "Canada",
+    "United States"
+  ],
+  "ai_key_skills": [
+    "News Editing",
+    "Writing",
+    "Team Management",
+    "Editorial Strategy",
+    "Breaking News",
+    "Consumer Technology",
+    "Mobile Devices",
+    "Software Ecosystems",
+    "SEO",
+    "CMS Tools",
+    "Digital Publishing",
+    "Editorial Feedback",
+    "Content Pipeline Management"
+  ],
+  "ai_hiring_manager_name": null,
+  "ai_hiring_manager_email_address": null,
+  "ai_core_responsibilities": "The News Editor will lead daily news coverage by writing, assigning, and editing breaking stories while managing a small team of writers. They will also oversee the content pipeline and collaborate with editorial leadership to ensure quality and alignment with sitewide goals.",
+  "ai_requirements_summary": "Candidates must have a proven track record in fast-paced technology news writing and experience managing editorial teams. Strong news judgment, deep knowledge of consumer technology, and the ability to work independently during U.S. Eastern Time hours are required.",
+  "ai_working_hours": 40,
+  "ai_employment_type": [
+    "CONTRACTOR"
+  ],
+  "ai_job_language": "English",
+  "ai_visa_sponsorship": false,
+  "ai_keywords": [
+    "Android Police",
+    "News Editor",
+    "Remote",
+    "Contractor",
+    "Technology",
+    "Consumer Tech",
+    "Mobile Platforms",
+    "Software Ecosystems",
+    "Editorial",
+    "Breaking News",
+    "SEO",
+    "CMS",
+    "Digital Publishing",
+    "Content Strategy",
+    "Team Leadership",
+    "Valnet"
+  ],
+  "ai_taxonomies_a": [
+    "Creative & Media",
+    "Technology",
+    "Management & Leadership",
+    "Software"
+  ],
+  "ai_education": null,
+  "description_text": "This position will operate on a remote, contractual basis. Candidates must reside in the U.S. or Canada, or in countries within a few hours of the EST time zone.\nAndroid Police is looking for a passionate News Editor to lead daily news coverage across our tech portfolio. This role involves writing, assigning, and editing breaking news stories, managing a small team of news writers, and contributing to the ongoing editorial strategy. \n\nAbout Us:\nValnet operates some of the internet’s leading technology and lifestyle brands, reaching millions of readers worldwide. Our tech-focused sites provide timely news, expert reviews, and insightful coverage on the latest in consumer technology, with an emphasis on mobile platforms and software ecosystems.\n\nResponsibilities:\nActively chase breaking news and trending stories within the consumer tech space.\nWrite and publish news articles regularly, maintaining speed, accuracy, and clarity.\nLead and manage a small team of news writers: assigning stories, providing editorial feedback, and ensuring quality and consistency.\nOversee the news content pipeline, coordinating deadlines and workflow to ensure timely publication.\nCollaborate closely with editorial leadership to align coverage with sitewide goals.\nMaintain high editorial standards, including SEO best practices and style guidelines.\nSkills We're Looking For:\nProven track record of writing and editing fast-paced technology news.\nExperience managing or leading editorial teams or contributors.\nStrong news judgment and ability to identify and prioritize impactful stories.\nDeep knowledge of consumer technology, especially mobile devices and software ecosystems.\nAbility to work independently and reliably during U.S. Eastern Time hours.\nFamiliarity with CMS tools and digital publishing workflows.\nApplication Requirements:\nCV/Resume\nCover Letter\nPlease answer this question:\nWhat makes you the right fit for this role?\n(Tell us a bit about your background, your editorial experience, and your passion for Mobile Tech.)\nWe will get back to you as soon as possible if we think you'd make a solid addition to the team.",
+  "organization_logo": "https://s3.amazonaws.com/resumator/customer_20211112200827_ULM8AQDY1COWDVKF/logos/20260909193351_valnet-tech-brands-1121x60.png",
+  "cities_derived": [
+    "New York"
+  ],
+  "counties_derived": null,
+  "regions_derived": [
+    "New York"
+  ],
+  "countries_derived": [
+    "United States"
+  ],
+  "locations_derived": [
+    "New York, New York, United States"
+  ],
+  "timezones_derived": [
+    "America/New_York"
+  ],
+  "lats_derived": [
+    40.7127281
+  ],
+  "lngs_derived": [
+    -74.0060152
+  ],
+  "ai_remote_location_derived": [
+    "Canada",
+    "United States"
+  ]
+},
+{
+  "id": 2516222358,
+  "date_posted": "2026-12-11T00:00:00",
+  "date_created": "2026-12-12T14:48:36.586734",
+  "title": "Android Police - News Writer",
+  "organization": "Valnet Tech Sites",
+  "organization_url": "https://www.valnetinc.com/en/consumer-tech",
+  "date_valid_through": "2027-03-11T00:00:00",
+  "locations": [
+    {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Austin",
+        "addressRegion": "TX",
+        "postalCode": ""
+      }
+    }
+  ],
+  "locations_alt": null,
+  "location_type": "TELECOMMUTE",
+  "location_requirements": [
+    {
+      "@type": "Country",
+      "name": "US"
+    }
+  ],
+  "salary": null,
+  "employment_type": [
+    "CONTRACTOR"
+  ],
+  "url": "https://valnettech.applytojob.com/apply/XEOdmTQ9LW/Android-Police-News-Writer",
+  "source_type": "ats",
+  "source": "jazzhr",
+  "source_domain": "valnettech.applytojob.com",
+  "source_slug": null,
+  "locations_normalized": [
+    "Austin, Texas, United States"
+  ],
+  "locations_normalized_structured": [
+    {
+      "lat": 30.222346,
+      "lon": -97.836521,
+      "borough": null,
+      "borough_a": null,
+      "borough_gid": null,
+      "locality": "Austin",
+      "locality_a": null,
+      "locality_gid": 101724577,
+      "localadmin": null,
+      "localadmin_a": null,
+      "localadmin_gid": null,
+      "county": "Travis County",
+      "county_a": "TV",
+      "county_gid": 102081935,
+      "macrocounty": null,
+      "macrocounty_a": null,
+      "macrocounty_gid": null,
+      "region": "Texas",
+      "region_a": "TX",
+      "region_gid": 85688753,
+      "macroregion": null,
+      "macroregion_a": null,
+      "macroregion_gid": null,
+      "dependency": null,
+      "dependency_a": null,
+      "dependency_gid": null,
+      "country": "United States",
+      "country_a": "USA",
+      "country_code": "US",
+      "country_gid": 85633793,
+      "continent": "North America",
+      "continent_gid": 102191575
+    }
+  ],
+  "domain_derived": "valnetinc.com",
+  "org_linkedin_slug": "valnet",
+  "ai_salary_currency": null,
+  "ai_salary_value": null,
+  "ai_salary_min_value": null,
+  "ai_salary_max_value": null,
+  "ai_salary_unit_text": null,
+  "ai_benefits": null,
+  "ai_experience_level": "0-2",
+  "ai_work_arrangement": "Remote Solely",
+  "ai_work_arrangement_office_days": null,
+  "ai_remote_location": [
+    "United States",
+    "Canada"
+  ],
+  "ai_remote_location_normalized": [
+    "Canada",
+    "United States"
+  ],
+  "ai_key_skills": [
+    "Writing",
+    "Editing",
+    "Tech Journalism",
+    "Android",
+    "Content Management Systems",
+    "Analytical Thinking",
+    "Blogging",
+    "Research"
+  ],
+  "ai_hiring_manager_name": null,
+  "ai_hiring_manager_email_address": null,
+  "ai_core_responsibilities": "The news writer is responsible for covering relevant and up-to-date tech stories, including Android updates and releases. They must coordinate with the editorial team and input work into the in-house CMS according to established guidelines.",
+  "ai_requirements_summary": "Applicants must have relevant experience in writing and editing in English and possess expert knowledge of Android products. A self-starter attitude and the ability to work within a US time zone are required.",
+  "ai_working_hours": 40,
+  "ai_employment_type": [
+    "CONTRACTOR"
+  ],
+  "ai_job_language": "English",
+  "ai_visa_sponsorship": false,
+  "ai_keywords": [
+    "Android",
+    "Tech News",
+    "Blogging",
+    "Writing",
+    "Editing",
+    "CMS",
+    "Tutorials",
+    "Reviews",
+    "Apps",
+    "Games",
+    "Custom ROMs",
+    "Freelance",
+    "Remote",
+    "Journalism",
+    "Editorial"
+  ],
+  "ai_taxonomies_a": [
+    "Creative & Media",
+    "Technology",
+    "Software"
+  ],
+  "ai_education": null,
+  "description_text": "This position will operate on a remote, freelance basis. Applicants must be located in the US or Canada. \n\nAre you an experienced blogger with a knack for cutting through the fat and extracting the beating heart of a story in a flash? Oh, and do you have a passion for everything Android?\n\nAndroidPolice.com is looking for News Reporters to cover relevant and up-to-date informative tech stories, including Android updates and releases, in a fast paced, collaborative environment.\n\nThe Android Police team is constantly scouring the Internet for the latest Android news, sharing tips, tricks, tutorials, videos, and podcasts, reviewing devices, apps, and games, and keeping track of custom ROMs and hacks.\n\nJob Responsibilities\nAbility to contribute reliably and consistently under tight deadlines\nStay up to date on the latest Android news, products and updates\nCoordinate with the editorial team for assignments and feedback\nInput work into our in-house CMS according to our guidelines\nApplication Requirements\nCV \nCover Letter (tell us why you want to write for us!)\n2-3 tech news articles you've written that demonstrate your writing abilities\nApplicants must have a self-starter attitude and possess the following requirements\nRelevant experience in writing and editing in the English language\nAbility to think analytically; applauding or criticising aspects of the news source \nExpert knowledge and broad familiarity of Android products or apps\nMust be able to work within a US time zone\nThe hiring team at Android Police will get back to you as soon as possible if we think you'd make a solid addition to the team. Only applications containing relevant writing samples will be considered.",
+  "organization_logo": "https://s3.amazonaws.com/resumator/customer_20211112200827_ULM8AQDY1COWDVKF/logos/20260909193351_valnet-tech-brands-1121x60.png",
+  "cities_derived": [
+    "Austin"
+  ],
+  "counties_derived": [
+    "Travis County"
+  ],
+  "regions_derived": [
+    "Texas"
+  ],
+  "countries_derived": [
+    "United States"
+  ],
+  "locations_derived": [
+    "Austin, Texas, United States"
+  ],
+  "timezones_derived": [
+    "America/Chicago"
+  ],
+  "lats_derived": [
+    30.2711286
+  ],
+  "lngs_derived": [
+    -97.7436995
+  ],
+  "ai_remote_location_derived": [
+    "Canada",
+    "United States"
+  ]
+},
+{
+  "id": 2516222353,
+  "date_posted": "2026-12-11T00:00:00",
+  "date_created": "2026-12-12T14:48:36.526931",
+  "title": "Android Police - Features Writer",
+  "organization": "Valnet Tech Sites",
+  "organization_url": "https://www.valnetinc.com/en/consumer-tech",
+  "date_valid_through": "2027-03-11T00:00:00",
+  "locations": [
+    {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Boston",
+        "addressRegion": "MA",
+        "postalCode": ""
+      }
+    }
+  ],
+  "locations_alt": null,
+  "location_type": "TELECOMMUTE",
+  "location_requirements": [
+    {
+      "@type": "Country",
+      "name": "US"
+    }
+  ],
+  "salary": null,
+  "employment_type": [
+    "CONTRACTOR"
+  ],
+  "url": "https://valnettech.applytojob.com/apply/1zcU73b9tY/Android-Police-Features-Writer",
+  "source_type": "ats",
+  "source": "jazzhr",
+  "source_domain": "valnettech.applytojob.com",
+  "source_slug": null,
+  "locations_normalized": [
+    "Boston, Massachusetts, United States"
+  ],
+  "locations_normalized_structured": [
+    {
+      "lat": 42.355492,
+      "lon": -71.048611,
+      "borough": null,
+      "borough_a": null,
+      "borough_gid": null,
+      "locality": "Boston",
+      "locality_a": null,
+      "locality_gid": 85950361,
+      "localadmin": "Boston",
+      "localadmin_a": null,
+      "localadmin_gid": 404476573,
+      "county": "Suffolk County",
+      "county_a": "SU",
+      "county_gid": 102084423,
+      "macrocounty": null,
+      "macrocounty_a": null,
+      "macrocounty_gid": null,
+      "region": "Massachusetts",
+      "region_a": "MA",
+      "region_gid": 85688645,
+      "macroregion": null,
+      "macroregion_a": null,
+      "macroregion_gid": null,
+      "dependency": null,
+      "dependency_a": null,
+      "dependency_gid": null,
+      "country": "United States",
+      "country_a": "USA",
+      "country_code": "US",
+      "country_gid": 85633793,
+      "continent": "North America",
+      "continent_gid": 102191575
+    }
+  ],
+  "domain_derived": "valnetinc.com",
+  "org_linkedin_slug": "valnet",
+  "ai_salary_currency": null,
+  "ai_salary_value": null,
+  "ai_salary_min_value": null,
+  "ai_salary_max_value": null,
+  "ai_salary_unit_text": null,
+  "ai_benefits": [
+    "Professional copy editing",
+    "Custom art creation",
+    "Promotion across social channels and newsletters",
+    "Training workshops",
+    "Growth paths to fixed base roles"
+  ],
+  "ai_experience_level": "2-5",
+  "ai_work_arrangement": "Remote Solely",
+  "ai_work_arrangement_office_days": null,
+  "ai_remote_location": [
+    "United States",
+    "Canada"
+  ],
+  "ai_remote_location_normalized": [
+    "Canada",
+    "United States"
+  ],
+  "ai_key_skills": [
+    "Technical writing",
+    "Journalism",
+    "Content creation",
+    "Android OS knowledge",
+    "Hardware review",
+    "Editorial writing",
+    "Pitching",
+    "Research",
+    "Fact-checking",
+    "Communication",
+    "Time management",
+    "Social media management"
+  ],
+  "ai_hiring_manager_name": null,
+  "ai_hiring_manager_email_address": null,
+  "ai_core_responsibilities": "You will pitch and produce original, reader-obsessed narratives including deep dives, hands-on experiments, and timely takes on Android technology. The role requires maintaining a consistent publishing schedule and responding quickly to breaking news and viral trends.",
+  "ai_requirements_summary": "Candidates must have at least 3 years of experience writing features for established tech outlets and possess current Android hardware. You should be based in the US or Canada and demonstrate a deep knowledge of Android devices, smart home ecosystems, or e-readers.",
+  "ai_working_hours": 40,
+  "ai_employment_type": [
+    "CONTRACTOR"
+  ],
+  "ai_job_language": "English",
+  "ai_visa_sponsorship": false,
+  "ai_keywords": [
+    "Android",
+    "Freelance",
+    "Tech journalism",
+    "Features writer",
+    "Smart home",
+    "E-readers",
+    "Android OS",
+    "Editorial",
+    "Content strategy",
+    "Hardware",
+    "Bylines",
+    "Tech media",
+    "Remote work",
+    "Writing",
+    "Reporting",
+    "Analysis",
+    "How-to guides",
+    "Consumer technology"
+  ],
+  "ai_taxonomies_a": [
+    "Creative & Media",
+    "Technology",
+    "Software"
+  ],
+  "ai_education": null,
+  "description_text": "This position will operate on a remote, freelance basis.\nAndroid Police is expanding its freelance roster and hiring multiple experienced features writers to deliver sharp, authoritative stories across the Android universe. You’ll pitch and produce original, reader-obsessed narratives—deep dives, hands-on experiments, timely takes—that power our site, social channels, and newsletters.\n\nWhat We Cover\n• Android phones, tablets, and apps\n• Smart home devices and ecosystems\n• Amazon Fire tablets, Fire TV, and Kindle lineup\n• E Ink hardware (e-readers, note-takers, displays)\n• Android OS updates, features, and hidden tricks\n• Productivity apps and workflows\n\nThe Role\n• Hands-on writing: Freelance contract with a minimum set of published stories per month.\n• Pitch-driven: You own your ideas. Submit strong pitches weekly.\n• Quick-response availability: Pitch and file same-day or next-day pieces on breaking news, OS drops, or viral trends.\n• No commerce, affiliate, or sponsored content—100% editorial.\n• Mix of formats: A healthy chunk of first-person pieces, plus reported features, how-tos, and analysis.\nRequirements\n• Proven experience: 3+ years writing features for established tech/consumer outlets (prior bylines required).\n• Deep knowledge of at least one beat above; bonus for multiple.\n• Hardware on hand: Current Android devices (Android 14+) and any smart home/E Ink gear you’ll cover.\n• US or Canada-based preferred. We’ll consider exceptional writers elsewhere if you can reliably work within an Eastern time zone. \n• Passion for your beat and a drive to deliver fresh, original takes.\n\nBig Plusses\n• Solid media contacts for exclusives and sourcing\n• Bylines at outlets like Android Authority, 9to5Google, 9to5Mac, XDA, Pocket-lint, How-To Geek, or similar\n• Strong social-media presence and engaged following\n• Familiarity with Android Police’s voice and audience\nHow We Work\n• Payment: Timely bi-monthly or monthly payments via PayPal, or Payoneer. Competitive per-story rates, paid on publication.\n• Process: Every piece goes through professional copy edit; we create custom art; your work is promoted across our social channels and newsletters.\n• Quality bar: Excellent, well-sourced writing (we fact-check everything).\n• Long-term home: Most writers stay for years. We run training workshops, offer growth paths to fixed base roles, product-review gigs, and more.\n\nApplication Requirements\nThree relevant previously written articles (at least one hands-on)\nBrief note on your primary beat + hardware setup\nFresh pitch idea tailored to Android Police\nLinks to your social profiles / portfolio\nWe will get back to you as soon as possible if we think you'd make a solid addition to the team.",
+  "organization_logo": "https://s3.amazonaws.com/resumator/customer_20211112200827_ULM8AQDY1COWDVKF/logos/20260909193351_valnet-tech-brands-1121x60.png",
+  "cities_derived": [
+    "Boston"
+  ],
+  "counties_derived": [
+    "Suffolk County"
+  ],
+  "regions_derived": [
+    "Massachusetts"
+  ],
+  "countries_derived": [
+    "United States"
+  ],
+  "locations_derived": [
+    "Boston, Massachusetts, United States"
+  ],
+  "timezones_derived": [
+    "America/New_York"
+  ],
+  "lats_derived": [
+    42.3554334
+  ],
+  "lngs_derived": [
+    -71.060511
+  ],
+  "ai_remote_location_derived": [
+    "Canada",
+    "United States"
+  ]
+},
+{
+  "id": 2515031301,
+  "date_posted": "2026-12-11T00:00:00",
+  "date_created": "2026-12-11T21:41:22.041689",
+  "title": "Reverse Engineer - Android",
+  "organization": "Trellix",
+  "organization_url": null,
+  "date_valid_through": null,
+  "locations": [
+    {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "United States of America",
+        "addressLocality": "Remote United States"
+      }
+    }
+  ],
+  "locations_alt": [
+    "United States",
+    "San Jose, California, United States"
+  ],
+  "location_type": null,
+  "location_requirements": null,
+  "salary": null,
+  "employment_type": [
+    "Full time"
+  ],
+  "url": "https://trellix.wd1.myworkdayjobs.com/EnterpriseCareers/job/Remote-United-States/Reverse-Engineer---Android_JR0038169",
+  "source_type": "ats",
+  "source": "workday",
+  "source_domain": "trellix.wd1.myworkdayjobs.com",
+  "source_slug": null,
+  "locations_normalized": [
+    "United States",
+    "San Jose, California, United States"
+  ],
+  "locations_normalized_structured": [
+    {
+      "lat": 39.71614,
+      "lon": -96.999246,
+      "borough": null,
+      "borough_a": null,
+      "borough_gid": null,
+      "locality": null,
+      "locality_a": null,
+      "locality_gid": null,
+      "localadmin": null,
+      "localadmin_a": null,
+      "localadmin_gid": null,
+      "county": null,
+      "county_a": null,
+      "county_gid": null,
+      "macrocounty": null,
+      "macrocounty_a": null,
+      "macrocounty_gid": null,
+      "region": null,
+      "region_a": null,
+      "region_gid": null,
+      "macroregion": null,
+      "macroregion_a": null,
+      "macroregion_gid": null,
+      "dependency": null,
+      "dependency_a": null,
+      "dependency_gid": null,
+      "country": "United States",
+      "country_a": "USA",
+      "country_code": "US",
+      "country_gid": 85633793,
+      "continent": "North America",
+      "continent_gid": 102191575
+    },
+    {
+      "lat": 37.354559,
+      "lon": -121.883844,
+      "borough": null,
+      "borough_a": null,
+      "borough_gid": null,
+      "locality": "San Jose",
+      "locality_a": null,
+      "locality_gid": 85922347,
+      "localadmin": null,
+      "localadmin_a": null,
+      "localadmin_gid": null,
+      "county": "Santa Clara County",
+      "county_a": "SL",
+      "county_gid": 102081673,
+      "macrocounty": null,
+      "macrocounty_a": null,
+      "macrocounty_gid": null,
+      "region": "California",
+      "region_a": "CA",
+      "region_gid": 85688637,
+      "macroregion": null,
+      "macroregion_a": null,
+      "macroregion_gid": null,
+      "dependency": null,
+      "dependency_a": null,
+      "dependency_gid": null,
+      "country": "United States",
+      "country_a": "USA",
+      "country_code": "US",
+      "country_gid": 85633793,
+      "continent": "North America",
+      "continent_gid": 102191575
+    }
+  ],
+  "domain_derived": "trellix.com",
+  "org_linkedin_slug": "trellixsecurity",
+  "ai_salary_currency": null,
+  "ai_salary_value": null,
+  "ai_salary_min_value": null,
+  "ai_salary_max_value": null,
+  "ai_salary_unit_text": null,
+  "ai_benefits": [
+    "Retirement plans",
+    "Medical coverage",
+    "Dental coverage",
+    "Vision coverage",
+    "Paid time off",
+    "Paid parental leave",
+    "Support for community involvement"
+  ],
+  "ai_experience_level": "2-5",
+  "ai_work_arrangement": "Remote OK",
+  "ai_work_arrangement_office_days": null,
+  "ai_remote_location": [
+    "United States"
+  ],
+  "ai_remote_location_normalized": [
+    "United States"
+  ],
+  "ai_key_skills": [
+    "Android development",
+    "Reverse engineering",
+    "Pentesting",
+    "Application security",
+    "Jadx",
+    "Ghidra",
+    "Frida",
+    "IDA Pro",
+    "Burp Suite",
+    "Java",
+    "Kotlin",
+    "JavaScript",
+    "Flutter",
+    "Binary analysis",
+    "Malware analysis",
+    "Network traffic analysis"
+  ],
+  "ai_hiring_manager_name": null,
+  "ai_hiring_manager_email_address": null,
+  "ai_core_responsibilities": "Conduct in-depth analysis of Android applications and SDKs to identify security risks, data leakage, and malicious code execution. Collaborate with security researchers and developers to report threat intelligence and contribute to the development of secure applications.",
+  "ai_requirements_summary": "Requires 3-5+ years of experience in Android development, reverse engineering, or application security assessments. Candidates must possess hands-on experience with static and dynamic analysis techniques and proficiency in mobile software languages like Java and Kotlin.",
+  "ai_working_hours": 40,
+  "ai_employment_type": [
+    "FULL_TIME"
+  ],
+  "ai_job_language": "English",
+  "ai_visa_sponsorship": false,
+  "ai_keywords": [
+    "Android",
+    "Reverse Engineering",
+    "Cybersecurity",
+    "SDK",
+    "Malware",
+    "Decompilation",
+    "Disassembly",
+    "Debugging",
+    "Static Analysis",
+    "Dynamic Analysis",
+    "ELF",
+    "Yara",
+    "SQL",
+    "AOSP",
+    "Cryptography",
+    "Authentication",
+    "Rooting",
+    "Threat Intelligence",
+    "APT",
+    "ExploitDB",
+    "MITRE",
+    "VirusTotal",
+    "Binary Analysis",
+    "Mobile Security",
+    "Application Security"
+  ],
+  "ai_taxonomies_a": [
+    "Security & Safety",
+    "Technology",
+    "Software",
+    "Engineering"
+  ],
+  "ai_education": null,
+  "description_text": "Job Title:\nReverse Engineer - Android\nAbout Trellix \nTrellix is a global cybersecurity leader helping organizations build cyber resilience for the AI era. Combining AI-native security, operational threat intelligence, and automated detection and response, Trellix provides defense-grade protection at machine speed across on-premises, air-gapped, operational technology, hybrid, and cloud environments. Trellix helps customers anticipate threats, scale effective security operations, maintain business continuity, and adapt their security posture for the modern threat landscape. Working with a broad partner ecosystem and global intelligence collaborators, Trellix helps strengthen the collective defense against cybercriminals and state-sponsored attacks. At Trellix, we empower professionals at all career stages to expand their technical expertise, lead strategic initiatives, and make a tangible global impact. Whether you are an industry pioneer or an emerging specialist, Trellix provides the tools and opportunities to enhance and expand your skill set. Join our mission to scale AI-driven cyber defense alongside an AI-accelerated threat landscape, and help build a safer, more resilient future. More at https://trellix.com.\nRole Overview:\nAndroid Reverse Engineer\nIn support of our global Android Reverse Engineering program, we seek highly skilled Android App and SDK Reverse Engineers to join our team. This role will involve analyzing and deconstructing Android applications and SDKs to identify potential security risks and gain insights into their underlying functionality.\n\nCOMPANY OVERVIEW\nTrellix is a global company redefining the future of cybersecurity. The company’s comprehensive, open, and native cybersecurity platform helps organizations confronted by today’s most advanced threats gain confidence in the protection and resilience of their operations. Trellix, along with an extensive partner ecosystem, accelerates technology innovation through artificial intelligence, automation, and analytics to empower over 50,000 business and government customers with responsibly architected security. More at https://trellix.com.\n\nAbout The Role\nDeep Dive Analysis: Conduct in-depth analysis of Android applications and SDKs to understand their codebase, architecture, functionality and to identify potential risks.\nReverse Engineering Techniques: Employ advanced reverse engineering techniques to extract information from various codebases, including decompilation, disassembly, and debugging.\nRisk Identification: Identify user and device risk, data leakage, and malicious code execution within Android apps and SDKs.\nThreat Intelligence: Gather, analyze and report threat intelligence related to Android malware, exploits, and emerging security trends.\nCollaboration: Collaborate with security researchers, developers, and other stakeholders to share findings, provide recommendations, and contribute to the development of secure applications and ecosystem.\n\nNote on Working Environment: This is a purely technical reverse engineering role; however, inspecting uncurated mobile artifacts can occasionally involve incidental exposure to sensitive or distressing content. We actively minimize this risk through automated controls, structured team rotations, and full access to wellness support.\n\nAbout You\nWe require a minimum of 3 - 5+ years of expertise in one or more of the following: Android Development, Reverse Engineering, Pentesting, Application Security Assessments, Capture the Flag (CTF).\nOur Android Reverse Engineering Program also requires hands on experience with the following:\nAnalyzing, unpacking, and reverse engineering code of malicious applications or SDKs.\nAbility to read, comprehend and analyze source code\nStatic and Dynamic Analysis Techniques\nReverse Engineering tools such as Jadx, Ghidra, Frida, IDA Pro, Burp, to perform binary and APK analysis\nJava, Kotlin, JavaScript, Flutter, and other mobile software languages\nELF (Native Binaries) reverse engineering\nDevelopment of signatures (SQL, Yara, etc.)\nAn understanding of the following topics will be greatly appreciated and utilized:\nAndroid Fundamentals such as Android activity lifecycles, common Android API usage, AOSP, and how an Android application is created.\nTechniques utilized by malicious applications to harm the user’s device or their data\nMobile App store policies (Ads, PHAs, Developer, etc.)\nNetwork traffic analysis; security fundamentals\nResearch on threats such as APT using Open-Source Intelligence (Virus Total, Web, ExploitDB, MITRE, etc.)\nEncoding and Cryptography \nAuthentication mechanisms and security\nDevice rooting\nComplex frameworks and application packers\nCompany Benefits and Perks:\nWe believe that the best solutions are developed by teams who embrace each other's unique experiences, skills, and abilities. We work hard to create a dynamic workforce where we encourage everyone to bring their authentic selves to work every day. We offer a variety of social programs, flexible work hours and family-friendly benefits to all of our employees.\nRetirement Plans\nMedical, Dental and Vision Coverage\nPaid Time Off\nPaid Parental Leave\nSupport for Community Involvement\nWe're serious about our commitment to a workplace where everyone can thrive and contribute to our industry-leading products and customer support, which is why we prohibit discrimination and harassment based on race, color, religion, gender, national origin, age, disability, veteran status, marital status, pregnancy, gender expression or identity, sexual orientation or any other legally protected status.\nOur Commitment to You:\n\nAt Trellix, we are committed to creating a safe and trustworthy experience for our customers, employees, and candidates. Please be aware that fraudulent recruiting activity can occur through fake job postings or impersonated communications.\n\nTrellix conducts interviews through professional channels only and does not use text messages, instant messaging, or group chats for interviews. We will never request sensitive personal information—such as your date of birth, Social Security number, or national ID number—during the interview process.\n\nTrellix also does not require candidates to pay fees, purchase products or services, or process payments of any kind as part of the recruiting or hiring process. And Trellix will never keep any original work authorization documents that we may be required to review during the hiring process.\n\nIf you have questions or believe you may have encountered fraudulent activity related to Trellix recruiting, please contact us at ethics@trellix.com.\n\nPlease note that any applications for employment must be submitted via the relevant job posting at Home - Trellix US LLC . Any applications for employment submitted via ethics@trellix.com will not be monitored or reviewed.",
+  "organization_logo": null,
+  "cities_derived": [
+    "San Jose"
+  ],
+  "counties_derived": [
+    "Santa Clara County"
+  ],
+  "regions_derived": [
+    "California"
+  ],
+  "countries_derived": [
+    "United States"
+  ],
+  "locations_derived": [
+    "San Jose, California, United States"
+  ],
+  "timezones_derived": [
+    "America/Los_Angeles"
+  ],
+  "lats_derived": [
+    37.3361663
+  ],
+  "lngs_derived": [
+    -121.890591
+  ],
+  "ai_remote_location_derived": [
+    "United States"
+  ]
+},
+{
+  "id": 2512850072,
+  "date_posted": "2026-12-09T00:00:00",
+  "date_created": "2026-12-10T18:55:02.158135",
+  "title": "[Job - 32986] Senior Android Developer (AI Driven), Brazil",
+  "organization": "CI&T",
+  "organization_url": null,
+  "date_valid_through": null,
+  "locations": [
+    {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Brazil",
+        "addressRegion": null,
+        "addressCountry": null,
+        "postalCode": null
+      }
+    }
+  ],
+  "locations_alt": null,
+  "location_type": null,
+  "location_requirements": null,
+  "salary": null,
+  "employment_type": [
+    "Homeoffice"
+  ],
+  "url": "https://jobs.lever.co/ciandt/04b291cc-2ead-46a7-8f53-74ad9615afcb",
+  "source_type": "ats",
+  "source": "lever.co",
+  "source_domain": "jobs.lever.co",
+  "source_slug": null,
+  "locations_normalized": [
+    "Brazil"
+  ],
+  "locations_normalized_structured": [
+    {
+      "lat": -11.929178,
+      "lon": -49.542799,
+      "borough": null,
+      "borough_a": null,
+      "borough_gid": null,
+      "locality": null,
+      "locality_a": null,
+      "locality_gid": null,
+      "localadmin": null,
+      "localadmin_a": null,
+      "localadmin_gid": null,
+      "county": null,
+      "county_a": null,
+      "county_gid": null,
+      "macrocounty": null,
+      "macrocounty_a": null,
+      "macrocounty_gid": null,
+      "region": null,
+      "region_a": null,
+      "region_gid": null,
+      "macroregion": null,
+      "macroregion_a": null,
+      "macroregion_gid": null,
+      "dependency": null,
+      "dependency_a": null,
+      "dependency_gid": null,
+      "country": "Brazil",
+      "country_a": "BRA",
+      "country_code": "BR",
+      "country_gid": 85633009,
+      "continent": "South America",
+      "continent_gid": 102191577
+    }
+  ],
+  "domain_derived": "ciandt.com",
+  "org_linkedin_slug": "ciandt",
+  "ai_salary_currency": null,
+  "ai_salary_value": null,
+  "ai_salary_min_value": null,
+  "ai_salary_max_value": null,
+  "ai_salary_unit_text": null,
+  "ai_benefits": [
+    "Health insurance",
+    "Dental insurance",
+    "Meal and food allowance",
+    "Childcare assistance",
+    "Extended paternity leave",
+    "Gym and wellness partnership",
+    "Profit sharing",
+    "Life insurance",
+    "Continuous learning platform",
+    "Discount club",
+    "Well-being platform",
+    "Pregnancy and parenting course"
+  ],
+  "ai_experience_level": "5-10",
+  "ai_work_arrangement": "Remote Solely",
+  "ai_work_arrangement_office_days": null,
+  "ai_remote_location": [
+    "Brazil"
+  ],
+  "ai_remote_location_normalized": [
+    "Brazil"
+  ],
+  "ai_key_skills": [
+    "Android development",
+    "Kotlin",
+    "Jetpack Compose",
+    "MVVM",
+    "Clean Architecture",
+    "Kotlin Coroutines",
+    "REST APIs",
+    "Automated testing",
+    "CI/CD",
+    "AI coding agents",
+    "Prompt engineering",
+    "Agentic AI",
+    "Refactoring",
+    "Mobile architecture",
+    "Agile",
+    "Scrum"
+  ],
+  "ai_hiring_manager_name": null,
+  "ai_hiring_manager_email_address": null,
+  "ai_core_responsibilities": "You will own end-to-end mobile delivery and modernization projects, utilizing AI-driven coding agents to accelerate development and improve code quality. Additionally, you will mentor engineering team members and collaborate directly with clients to solve complex mobile architecture and integration challenges.",
+  "ai_requirements_summary": "Candidates must have strong experience in native Android development with Kotlin, Jetpack Compose, and modern mobile architectures. Proficiency in using AI coding agents and a proactive, autonomous approach to software engineering are essential for this role.",
+  "ai_working_hours": 40,
+  "ai_employment_type": [
+    "FULL_TIME"
+  ],
+  "ai_job_language": "English",
+  "ai_visa_sponsorship": false,
+  "ai_keywords": [
+    "Android",
+    "Kotlin",
+    "Jetpack Compose",
+    "MVVM",
+    "Clean Architecture",
+    "Coroutines",
+    "REST API",
+    "JUnit",
+    "MockK",
+    "Espresso",
+    "Roborazzi",
+    "CI/CD",
+    "Gradle",
+    "AI coding agents",
+    "Claude Code",
+    "GitHub Copilot",
+    "Cursor",
+    "Prompt engineering",
+    "Agentic AI",
+    "Agile",
+    "Scrum",
+    "Jira",
+    "Mobile modernization",
+    "Software development lifecycle",
+    "Enterprise applications"
+  ],
+  "ai_taxonomies_a": [
+    "Software",
+    "Technology",
+    "Engineering",
+    "Consulting",
+    "Data & Analytics"
+  ],
+  "ai_education": null,
+  "description_text": "At CI&T, we help large enterprises transform the potential of AI into real business impact with AI Deployment, AI-native execution, and tech-integrated business solutions.\nWith 30 years of experience in technological transformation, we accelerate innovation with expertise in Agentic SDLC, Application modernization, Data & AI, Martech and Business strategy.\nWe are 8,000 CI&Ters across more than 25 countries, collaborating to build solutions with real impact. AI is already part of how we work, evolve, and innovate every day.\n\nWe are hiring a Senior Android Developer to join our Agentic Engineering team. You will combine strong mobile development expertise with AI-driven software development practices.\nIn this role, you will own mobile modernization projects from start to finish — using AI coding agents to speed up development, build modern applications that connect with AI capabilities, and deliver solutions that work reliably in production. You will also mentor other engineers and partner directly with clients to solve complex mobile challenges.\nYou will be autonomous, proactive, and focused on delivering business results without compromising quality or user experience.\nWhat You Will Do\nMobile Delivery & Modernization\nOwn end-to-end mobile delivery: from technical planning through production, using AI to speed up work without compromising quality\nAnalyze, refactor, and modernize legacy mobile codebases and architectures using AI-driven development practices and coding agents\nDesign and build modern mobile applications that seamlessly integrate with AI capabilities, APIs, and enterprise systems\nArchitecture & Technical Leadership\nDefine technical approaches across mobile architecture, AI patterns (how AI interacts with users and systems), and integration strategies\nBalance performance, security, scalability, maintainability, and cost in your design decisions\nEstablish automated testing, monitoring, and safety practices for AI-powered mobile solutions\nTroubleshoot complex production issues across mobile clients, AI models, and backend systems\nClient & Team Impact\nPartner directly with client business and technical teams to unblock critical mobile modernization challenges\nSupport other engineers and contribute to engineering standards and best practices\nMentor engineers on AI-native mobile development\nWhat You Need to Know\nAndroid Engineering (Required)\nStrong experience in native Android development using Kotlin and Android SDK\nExperience with Jetpack Compose (modern UI framework) and traditional Android UI development using XML\nStrong understanding of modern mobile architectures: MVVM (architecture pattern), Clean Architecture, modularization, and SOLID principles (design principles for good code)\nExperience with Kotlin Coroutines and Flow (tools for handling asynchronous tasks — work that happens in the background)\nExperience integrating REST APIs (connecting to backend services) and handling authentication, networking, and local data storage\nStrong experience with automated testing: unit tests, integration tests, and UI tests (using tools like JUnit, MockK, Espresso, Roborazzi)\nExperience with CI/CD pipelines (automated testing and deployment), Gradle, Android build processes, and production release management\nExperience maintaining, refactoring, and modernizing legacy Android applications\nAgentic AI Engineering (Required)\nHands-on experience with AI coding agents (Claude Code, GitHub Copilot, Cursor, or similar tools)\nExperience using AI throughout the entire software development lifecycle: technical discovery, implementation, testing, documentation, code review, and troubleshooting\nAbility to break down complex engineering problems into clear, actionable tasks for AI agents\nUnderstanding of prompt engineering (writing effective instructions for AI) and specification-driven development (writing clear specs before coding)\nAbility to critically review and validate AI-generated code, ensuring it meets architecture, security, and quality standards\nUnderstanding of human-in-the-loop practices (how humans and AI work together) and AI guardrails (safety measures to prevent AI mistakes)\nAbility to evaluate AI-driven outcomes, balancing productivity, quality, and token costs (how much AI processing costs)\nAbility to continuously adapt to emerging AI technologies, models, tools, and practices\nProfessional Skills (Required)\nStrong ownership and accountability for end-to-end delivery\nExcellent communication and collaboration skills\nAbility to interact directly with business and technical stakeholders\nStrong analytical, critical thinking, and problem-solving skills\nAbility to work autonomously in complex and ambiguous environments\nProactive mindset with strong focus on business outcomes and continuous improvement\nAbility to mentor and support other engineers\nExperience working within Agile/Scrum frameworks and tools like Jira\nIntermediate English level or higher\n\n\n#LI-THAI23\n\\n\n\nNice to Have\nExperience developing custom AI agents, skills, and reusable agentic workflows (how AI systems connect and work together)\nExperience with Model Context Protocol (MCP) and agent orchestration frameworks\nExperience integrating Generative AI capabilities (like ChatGPT-style features) into mobile applications\nExperience with LLM evaluation, monitoring, and observability (how to track AI performance)\nExperience with AI model selection and token optimization (choosing the right AI and managing costs)\nExperience with feature flags and progressive rollouts (safely deploying new features)\nExperience with mobile production monitoring (tracking how apps perform in real use)\nPrevious experience in a Forward Deployed Engineer (FDE) role or similar client-facing engineering position\n\nQualifications\nProven experience as a Senior Android Developer or Senior Mobile Engineer\nDemonstrated experience delivering enterprise-grade mobile applications to production\nDemonstrated ability to apply AI-driven engineering practices to real-world software challenges\nStrong technical judgment and ability to make architectural decisions\nAbility to work independently and collaboratively within high-performing, cross-functional teams\nProactive, adaptable, and continuous learning mindset — able to thrive in a fast-paced, AI-driven environment\n\n\\n\nOur benefits:\n-Health and dental insurance\n-Meal and food allowance\n-Childcare assistance\n-Extended paternity leave\n-Partnership with gyms and health and wellness professionals via Wellhub (Gympass) TotalPass;\n-Profit Sharing and Results Participation (PLR);\n-Life insurance\n-Continuous learning platform (CI&T University);\n-Discount club\n-Free online platform dedicated to physical, mental, and overall well-being\n-Pregnancy and responsible parenting course\n-Partnerships with online learning platforms\n-Language learning platform\nAnd many more!\nMore details about our benefits here: https://ciandt.com/br/pt-br/carreiras\nAt CI&T, inclusion starts at the first contact. If you are a person with a disability, it is important to present your assessment during the selection process. See which data needs to be included in the report by clicking here.This way, we can ensure the support and accommodations that you deserve. If you do not yet have the assessment, don't worry: we can support you in obtaining it.\nWe have a dedicated Health and Well-being team, inclusion specialists, and affinity groups who will be with you at every stage. Count on us to make this journey side by side.",
+  "organization_logo": "https://lever-client-logos.s3.us-west-2.amazonaws.com/bd60685b-4d32-480d-b133-37e7461f528d-1723638822495.png",
+  "cities_derived": null,
+  "counties_derived": null,
+  "regions_derived": null,
+  "countries_derived": [
+    "Brazil"
+  ],
+  "locations_derived": [
+    "Brazil"
+  ],
+  "timezones_derived": [
+    "America/Cuiaba"
+  ],
+  "lats_derived": [
+    -10.3333333
+  ],
+  "lngs_derived": [
+    -53.2
+  ],
+  "ai_remote_location_derived": [
+    "Brazil"
+  ]
+}]
