@@ -1,0 +1,178 @@
+[{
+  "url": "https://simplify.jobs/search?searchKeyword=kotlin",
+  "crawl": {
+    "loadedUrl": "https://simplify.jobs/jobs?searchKeyword=kotlin",
+    "loadedTime": "2026-12-16T03:45:57.385Z",
+    "referrerUrl": "https://simplify.jobs/search?searchKeyword=kotlin",
+    "httpStatusCode": 200,
+    "depth": 0,
+    "contentType": "text/html; charset=utf-8"
+  },
+  "metadata": {
+    "canonicalUrl": "https://simplify.jobs/jobs",
+    "title": "Search Jobs and Internships | Simplify",
+    "description": "Search jobs and internships across every role, city and industry. Filter by salary, experience and work arrangement, then apply in one click with Simplify.",
+    "author": null,
+    "keywords": null,
+    "languageCode": "en",
+    "openGraph": [
+      {
+        "property": "og:title",
+        "content": "Search Jobs and Internships | Simplify"
+      },
+      {
+        "property": "og:description",
+        "content": "Search jobs and internships across every role, city and industry. Filter by salary, experience and work arrangement, then apply in one click with Simplify."
+      },
+      {
+        "property": "og:url",
+        "content": "https://simplify.jobs/jobs"
+      },
+      {
+        "property": "og:image",
+        "content": "https://assets.simplify.jobs/og/default.png"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:image:alt",
+        "content": "Simplify Jobs"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Simplify Jobs"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      }
+    ],
+    "jsonLd": null,
+    "headers": {
+      "date": "Wed, 16 Dec 2026 03:45:48 GMT",
+      "content-type": "text/html; charset=utf-8",
+      "cf-ray": "a6aab288bf4bda57-EWR",
+      "cf-cache-status": "DYNAMIC",
+      "access-control-allow-origin": "*",
+      "age": "2127",
+      "cache-control": "public, max-age=0, must-revalidate",
+      "content-disposition": "inline; filename=\"jobs\"",
+      "last-modified": "Wed, 16 Dec 2026 02:49:21 GMT",
+      "server": "cloudflare",
+      "set-cookie": "simplify-consent-geo=granted; Path=/; Expires=Mon, 14 Jun 2027 03:45:48 GMT; Max-Age=15552000; Secure; SameSite=lax",
+      "strict-transport-security": "max-age=63072000",
+      "vary": "accept-encoding",
+      "x-dns-prefetch-control": "on",
+      "x-frame-options": "SAMEORIGIN",
+      "x-matched-path": "/jobs",
+      "x-vercel-cache": "HIT",
+      "x-vercel-id": "iad1:iad1:iad1::kvswl-1797392748928-3c28064063c8",
+      "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=68, cfOrigin;dur=0",
+      "content-encoding": "gzip",
+      "x-firefox-spdy": "h2"
+    }
+  },
+  "screenshotUrl": null,
+  "text": "Search Jobs and Internships | Simplify\nSenior Software Engineer\nMechanize \nSan Francisco, CA, USA · In Person\n$400k/yr · Updated · 2 months ago",
+  "html": null,
+  "htmlUrl": null,
+  "markdown": "# Search Jobs and Internships | Simplify\n\n*   ![](https://storage.googleapis.com/simplify-imgs/companies/f7b830a3-88db-4060-ad90-dfbdf5860e3b/logo.jpg)\n    \n    ### Senior Software Engineer\n    \n    Mechanize \n    \n    San Francisco, CA, USA · In Person\n    \n    $400k/yr · Updated · 2 months ago",
+  "debug": {
+    "requestHandlerMode": "browser"
+  }
+},
+{
+  "url": "https://simplify.jobs/search?searchKeyword=android%20developer",
+  "crawl": {
+    "loadedUrl": "https://simplify.jobs/jobs?searchKeyword=android%20developer",
+    "loadedTime": "2026-12-16T03:45:57.114Z",
+    "referrerUrl": "https://simplify.jobs/search?searchKeyword=android%20developer",
+    "httpStatusCode": 200,
+    "depth": 0,
+    "contentType": "text/html; charset=utf-8"
+  },
+  "metadata": {
+    "canonicalUrl": "https://simplify.jobs/jobs",
+    "title": "Search Jobs and Internships | Simplify",
+    "description": "Search jobs and internships across every role, city and industry. Filter by salary, experience and work arrangement, then apply in one click with Simplify.",
+    "author": null,
+    "keywords": null,
+    "languageCode": "en",
+    "openGraph": [
+      {
+        "property": "og:title",
+        "content": "Search Jobs and Internships | Simplify"
+      },
+      {
+        "property": "og:description",
+        "content": "Search jobs and internships across every role, city and industry. Filter by salary, experience and work arrangement, then apply in one click with Simplify."
+      },
+      {
+        "property": "og:url",
+        "content": "https://simplify.jobs/jobs"
+      },
+      {
+        "property": "og:image",
+        "content": "https://assets.simplify.jobs/og/default.png"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:image:alt",
+        "content": "Simplify Jobs"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Simplify Jobs"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      }
+    ],
+    "jsonLd": null,
+    "headers": {
+      "date": "Wed, 16 Dec 2026 03:45:48 GMT",
+      "content-type": "text/html; charset=utf-8",
+      "cf-ray": "a6aab288bf45da57-EWR",
+      "cf-cache-status": "DYNAMIC",
+      "access-control-allow-origin": "*",
+      "age": "3387",
+      "cache-control": "public, max-age=0, must-revalidate",
+      "content-disposition": "inline; filename=\"jobs\"",
+      "last-modified": "Wed, 16 Dec 2026 02:49:21 GMT",
+      "server": "cloudflare",
+      "set-cookie": "simplify-consent-geo=granted; Path=/; Expires=Mon, 14 Jun 2027 03:45:48 GMT; Max-Age=15552000; Secure; SameSite=lax",
+      "strict-transport-security": "max-age=63072000",
+      "vary": "accept-encoding",
+      "x-dns-prefetch-control": "on",
+      "x-frame-options": "SAMEORIGIN",
+      "x-matched-path": "/jobs",
+      "x-vercel-cache": "HIT",
+      "x-vercel-id": "iad1:iad1:iad1::n8d72-1797392748931-f9017ef445e2",
+      "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=71, cfOrigin;dur=0",
+      "content-encoding": "gzip",
+      "x-firefox-spdy": "h2"
+    }
+  },
+  "screenshotUrl": null,
+  "text": "Search Jobs and Internships | Simplify\nSenior Software Engineer\nMechanize \nSan Francisco, CA, USA · In Person\n$400k/yr · Updated · 2 months ago",
+  "html": null,
+  "htmlUrl": null,
+  "markdown": "# Search Jobs and Internships | Simplify\n\n*   ![](https://storage.googleapis.com/simplify-imgs/companies/f7b830a3-88db-4060-ad90-dfbdf5860e3b/logo.jpg)\n    \n    ### Senior Software Engineer\n    \n    Mechanize \n    \n    San Francisco, CA, USA · In Person\n    \n    $400k/yr · Updated · 2 months ago",
+  "debug": {
+    "requestHandlerMode": "browser"
+  }
+}]

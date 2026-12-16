@@ -1,0 +1,944 @@
+[{
+  "id": 2519851898,
+  "date_posted": "2026-12-15T16:27:35",
+  "date_created": "2026-12-15T17:30:32.4561",
+  "title": "Senior Software Engineer - Java, Kotlin & AI",
+  "organization": "Encora",
+  "organization_url": null,
+  "date_valid_through": null,
+  "locations": [
+    {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "",
+        "addressLocality": "Mexico"
+      }
+    }
+  ],
+  "locations_alt": [
+    "Mexico"
+  ],
+  "location_type": null,
+  "location_requirements": null,
+  "salary": null,
+  "employment_type": null,
+  "url": "https://job-boards.greenhouse.io/encora10/jobs/5289193007",
+  "source_type": "ats",
+  "source": "greenhouse",
+  "source_domain": "job-boards.greenhouse.io",
+  "source_slug": "encora10",
+  "locations_normalized": [
+    "Mexico"
+  ],
+  "locations_normalized_structured": [
+    {
+      "lat": 23.920061,
+      "lon": -102.289691,
+      "borough": null,
+      "borough_a": null,
+      "borough_gid": null,
+      "locality": null,
+      "locality_a": null,
+      "locality_gid": null,
+      "localadmin": null,
+      "localadmin_a": null,
+      "localadmin_gid": null,
+      "county": null,
+      "county_a": null,
+      "county_gid": null,
+      "macrocounty": null,
+      "macrocounty_a": null,
+      "macrocounty_gid": null,
+      "region": null,
+      "region_a": null,
+      "region_gid": null,
+      "macroregion": null,
+      "macroregion_a": null,
+      "macroregion_gid": null,
+      "dependency": null,
+      "dependency_a": null,
+      "dependency_gid": null,
+      "country": "Mexico",
+      "country_a": "MEX",
+      "country_code": "MX",
+      "country_gid": 85633293,
+      "continent": "North America",
+      "continent_gid": 102191575
+    }
+  ],
+  "domain_derived": "encora.com",
+  "org_linkedin_slug": "encorainc",
+  "ai_salary_currency": null,
+  "ai_salary_value": null,
+  "ai_salary_min_value": null,
+  "ai_salary_max_value": null,
+  "ai_salary_unit_text": null,
+  "ai_benefits": null,
+  "ai_experience_level": "5-10",
+  "ai_work_arrangement": "Hybrid",
+  "ai_work_arrangement_office_days": null,
+  "ai_remote_location": null,
+  "ai_remote_location_normalized": null,
+  "ai_key_skills": [
+    "Java",
+    "Kotlin",
+    "AI Agents",
+    "AI Systems",
+    "Python",
+    "AI-Assisted Development",
+    "Backend Development",
+    "Software Architecture",
+    "Scalable System Design",
+    "TypeScript",
+    "LLM-based Applications",
+    "Cloud Environments",
+    "Claude Code",
+    "ChatGPT Codex",
+    "Problem-solving",
+    "Communication"
+  ],
+  "ai_hiring_manager_name": null,
+  "ai_hiring_manager_email_address": null,
+  "ai_core_responsibilities": "Design, develop, and maintain scalable backend applications while integrating intelligent AI agents and systems. Collaborate with product teams to deploy production-ready AI solutions and leverage AI-assisted development tools to enhance engineering productivity.",
+  "ai_requirements_summary": "Requires 6+ years of professional software engineering experience with strong proficiency in Java and Kotlin. Candidates must have proven experience in deploying production-ready AI systems and a solid understanding of backend architecture.",
+  "ai_working_hours": 40,
+  "ai_employment_type": [
+    "FULL_TIME"
+  ],
+  "ai_job_language": "English",
+  "ai_visa_sponsorship": false,
+  "ai_keywords": [
+    "Java",
+    "Kotlin",
+    "AI Agents",
+    "AI Systems",
+    "Python",
+    "TypeScript",
+    "Backend Development",
+    "Software Architecture",
+    "Scalable System Design",
+    "Claude Code",
+    "ChatGPT Codex",
+    "LLM",
+    "Cloud",
+    "Product Engineering",
+    "Claude Foundation",
+    "Claude Architect",
+    "AI Frameworks",
+    "Software Engineering",
+    "Enterprise Platforms",
+    "System Solutions"
+  ],
+  "ai_taxonomies_a": [
+    "Software",
+    "Technology",
+    "Engineering",
+    "Data & Analytics"
+  ],
+  "ai_education": null,
+  "description_text": "Job Title: Senior Software Engineer - Java, Kotlin & AI\nKey Skills: Java, Kotlin, AI Agents, AI Systems, Python, AI-Assisted Development\nExperience: 6+ YOE.\nLocation: Mexico.\nMode: Hybrid.\nWe at Coforge are hiring Senior Software Engineer - Java, Kotlin & AI (#20263-22-1) with the following skill set.\nKey Responsibilities\n· Design, develop, and maintain scalable backend applications using Java and Kotlin.\n· Design, build, and deploy production-ready AI systems and intelligent agents.\n· Integrate AI capabilities into existing applications, services, and enterprise platforms.\n· Contribute to AI architecture, technical design decisions, and scalable system solutions.\n· Leverage and customize AI-assisted development tools such as Claude Code and ChatGPT Codex to improve engineering productivity.\n· Collaborate with Engineering and Product teams to deliver high-quality software solutions.\n· Ensure application performance, reliability, scalability, and maintainability.\n· Participate in code reviews and promote software engineering best practices.\n· Evaluate emerging AI technologies, frameworks, and development tools to enhance existing solutions.\nRequired Skills & Qualifications\n· 6+ years of professional experience in Software Engineering.\n· Strong hands-on experience with Java and Kotlin.\n· Basic working knowledge of Python and/or TypeScript.\n· Proven experience designing, developing, and deploying production-ready AI systems, particularly AI agents.\n· Experience integrating AI capabilities into production applications and backend services.\n· Hands-on experience using and customizing AI-assisted development tools such as Claude Code or ChatGPT Codex.\n· Strong understanding of backend development, software architecture, and scalable system design.\n· Strong analytical, troubleshooting, and problem-solving skills.\n· Excellent communication and collaboration skills.\nPreferred Skills\n· Claude certifications, particularly Claude Foundation or Claude Architect.\n· Experience developing LLM-based applications and working with AI frameworks or platforms.\n· Experience with cloud environments and services.\n· Experience working in fast-paced product engineering teams.\nPosted On: 15-12-2026\nAt Coforge, we hire professionals based solely on their skills and qualifications and do not discriminate based on age, disability, religion, gender, sexual orientation, socioeconomic status, or nationality.",
+  "organization_logo": null,
+  "cities_derived": null,
+  "counties_derived": null,
+  "regions_derived": null,
+  "countries_derived": [
+    "Mexico"
+  ],
+  "locations_derived": [
+    "Mexico"
+  ],
+  "timezones_derived": [
+    "America/Mexico_City"
+  ],
+  "lats_derived": [
+    23.6585116
+  ],
+  "lngs_derived": [
+    -102.0077097
+  ],
+  "ai_remote_location_derived": null
+},
+{
+  "id": 2519813071,
+  "date_posted": "2026-12-15T15:31:13",
+  "date_created": "2026-12-15T17:05:09.061897",
+  "title": "Android Developer Sr",
+  "organization": "Nova Solutions",
+  "organization_url": "https://talento.novasolutionsystems.com",
+  "date_valid_through": null,
+  "locations": [
+    {
+      "@type": "Place",
+      "address": {
+        "streetAddress": "03020",
+        "addressLocality": "Ciudad de México",
+        "postalCode": "03020",
+        "addressCountry": "MX",
+        "addressRegion": "CDMX",
+        "@type": "PostalAddress"
+      }
+    }
+  ],
+  "locations_alt": null,
+  "location_type": null,
+  "location_requirements": null,
+  "salary": null,
+  "employment_type": [
+    "FULL_TIME"
+  ],
+  "url": "https://talento.novasolutionsystems.com/jobs/759864-android-developer-sr",
+  "source_type": "ats",
+  "source": "teamtailor",
+  "source_domain": "talento.novasolutionsystems.com",
+  "source_slug": null,
+  "locations_normalized": [
+    "Mexico City, Mexico City, Mexico"
+  ],
+  "locations_normalized_structured": [
+    {
+      "lat": 19.371422,
+      "lon": -99.150344,
+      "borough": null,
+      "borough_a": null,
+      "borough_gid": null,
+      "locality": "Mexico City",
+      "locality_a": null,
+      "locality_gid": 857683023,
+      "localadmin": null,
+      "localadmin_a": null,
+      "localadmin_gid": null,
+      "county": "Benito Juárez",
+      "county_a": "BJ",
+      "county_gid": 102073737,
+      "macrocounty": null,
+      "macrocounty_a": null,
+      "macrocounty_gid": null,
+      "region": "Mexico City",
+      "region_a": "DF",
+      "region_gid": 85686515,
+      "macroregion": null,
+      "macroregion_a": null,
+      "macroregion_gid": null,
+      "dependency": null,
+      "dependency_a": null,
+      "dependency_gid": null,
+      "country": "Mexico",
+      "country_a": "MEX",
+      "country_code": "MX",
+      "country_gid": 85633293,
+      "continent": "North America",
+      "continent_gid": 102191575
+    }
+  ],
+  "domain_derived": "novasolutionsystems.com",
+  "org_linkedin_slug": "novasolutions-cloud",
+  "ai_salary_currency": null,
+  "ai_salary_value": null,
+  "ai_salary_min_value": null,
+  "ai_salary_max_value": null,
+  "ai_salary_unit_text": null,
+  "ai_benefits": null,
+  "ai_experience_level": "5-10",
+  "ai_work_arrangement": "On-site",
+  "ai_work_arrangement_office_days": null,
+  "ai_remote_location": null,
+  "ai_remote_location_normalized": null,
+  "ai_key_skills": [
+    "Android Development",
+    "Kotlin",
+    "MVVM",
+    "MVI",
+    "Clean Architecture",
+    "RESTful APIs",
+    "Retrofit",
+    "OkHttp",
+    "Unit Testing",
+    "Integration Testing",
+    "Android Keystore",
+    "Mobile Security",
+    "Performance Optimization",
+    "Agile Methodologies",
+    "Code Review"
+  ],
+  "ai_hiring_manager_name": null,
+  "ai_hiring_manager_email_address": null,
+  "ai_core_responsibilities": "Develop and implement Android application features using Kotlin while adhering to defined architectural patterns like MVVM and MVI. Collaborate with cross-functional teams to integrate banking APIs and ensure high performance, security, and code quality.",
+  "ai_requirements_summary": "Requires strong proficiency in Kotlin and experience with Android architectural patterns and security practices. Candidates must be capable of writing robust unit and integration tests and participating in agile development processes.",
+  "ai_working_hours": 40,
+  "ai_employment_type": [
+    "FULL_TIME"
+  ],
+  "ai_job_language": "Spanish",
+  "ai_visa_sponsorship": false,
+  "ai_keywords": [
+    "Android",
+    "Kotlin",
+    "MVVM",
+    "MVI",
+    "Clean Architecture",
+    "RESTful APIs",
+    "Retrofit",
+    "OkHttp",
+    "JSON",
+    "Android Keystore",
+    "OneSpan",
+    "RSA",
+    "PCI DSS",
+    "GDPR",
+    "Unit Testing",
+    "Integration Testing",
+    "Agile",
+    "Sprint Planning",
+    "Mobile Security",
+    "Performance Optimization",
+    "Banking Software",
+    "Software Engineering"
+  ],
+  "ai_taxonomies_a": [
+    "Technology",
+    "Software",
+    "Finance & Accounting",
+    "Security & Safety"
+  ],
+  "ai_education": null,
+  "description_text": "Desarrollo y Implementación de Features\nImplementar features y funcionalidades de la aplicación Android utilizando Kotlin como lenguaje principal.\nTraducir diseños de UX/UI y especificaciones técnicas en código funcional, eficiente y mantenible.\nAplicar los patrones de arquitectura definidos (MVVM, MVI, Clean Architecture) en el desarrollo de nuevas features.\nCalidad de Código y Buenas Prácticas\nEscribir código limpio, modular y bien documentado que siga los lineamientos técnicos establecidos.\nDesarrollar pruebas unitarias y de integración robustas para garantizar la calidad del código.\nParticipar activamente en las revisiones de código (code reviews), tanto dando como recibiendo feedback constructivo.\nIntegración y Consumo de APIs\nConsumir APIs RESTful del backend bancario para integrar funcionalidades como transferencias, consulta de saldos, y movimientos.\nImplementar manejo de respuestas y errores de red de manera resiliente.\nUtilizar librerías como Retrofit, OkHttp y formatos como JSON para la comunicación con servicios.\nSeguridad y Cumplimiento\nImplementar prácticas de seguridad móvil como almacenamiento seguro de datos sensibles usando Android Keystore.\nIntegrar y utilizar SDKs de seguridad bancarios (ej: OneSpan, RSA).\nAsegurar que el código cumple con las normativas de protección de datos (PCI DSS, GDPR).\nPerformance y Optimización\nOptimizar el rendimiento de la aplicación, prestando especial atención al manejo de memoria, consumo de batería y ANRs (Application Not Responding).\nPerfilar y diagnosticar cuellos de botella en la aplicación utilizando las herramientas de Android.\nColaboración y Trabajo en Equipo\nTrabajar en estrecha colaboración con otros desarrolladores (Android, iOS), QA, y UX/UI dentro del squad.\nParticipar activamente en las ceremonias ágiles (Sprint Planning, Dailies, Retrospectivas).",
+  "organization_logo": "https://images.teamtailor-cdn.com/images/s3/teamtailor-na-maroon/logotype-v3/image_uploads/4223935a-5184-4c2d-917a-9607deff1dcb/original.png",
+  "cities_derived": [
+    "Mexico City"
+  ],
+  "counties_derived": null,
+  "regions_derived": [
+    "Mexico City"
+  ],
+  "countries_derived": [
+    "Mexico"
+  ],
+  "locations_derived": [
+    "Mexico City, Mexico City, Mexico"
+  ],
+  "timezones_derived": [
+    "America/Mexico_City"
+  ],
+  "lats_derived": [
+    19.4326296
+  ],
+  "lngs_derived": [
+    -99.1331785
+  ],
+  "ai_remote_location_derived": null
+},
+{
+  "id": 2519641096,
+  "date_posted": "2026-12-15T14:23:53",
+  "date_created": "2026-12-15T14:52:13.233044",
+  "title": "Principal Back-End Engineer (Must: Kotlin, Spring Boot & Temporal)",
+  "organization": "Santex",
+  "organization_url": null,
+  "date_valid_through": null,
+  "locations": [
+    {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "",
+        "addressLocality": "Argentina / Perú"
+      }
+    },
+    {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "",
+        "addressLocality": "México City"
+      }
+    }
+  ],
+  "locations_alt": [
+    "Argentina",
+    "Peru",
+    "Mexico City, Mexico"
+  ],
+  "location_type": null,
+  "location_requirements": null,
+  "salary": null,
+  "employment_type": null,
+  "url": "https://job-boards.greenhouse.io/santex/jobs/8733761002",
+  "source_type": "ats",
+  "source": "greenhouse",
+  "source_domain": "job-boards.greenhouse.io",
+  "source_slug": "santex",
+  "locations_normalized": [
+    "Argentina",
+    "Peru",
+    "Mexico City, Mexico City, Mexico"
+  ],
+  "locations_normalized_structured": [
+    {
+      "lat": -33.527649,
+      "lon": -64.167878,
+      "borough": null,
+      "borough_a": null,
+      "borough_gid": null,
+      "locality": null,
+      "locality_a": null,
+      "locality_gid": null,
+      "localadmin": null,
+      "localadmin_a": null,
+      "localadmin_gid": null,
+      "county": null,
+      "county_a": null,
+      "county_gid": null,
+      "macrocounty": null,
+      "macrocounty_a": null,
+      "macrocounty_gid": null,
+      "region": null,
+      "region_a": null,
+      "region_gid": null,
+      "macroregion": null,
+      "macroregion_a": null,
+      "macroregion_gid": null,
+      "dependency": null,
+      "dependency_a": null,
+      "dependency_gid": null,
+      "country": "Argentina",
+      "country_a": "ARG",
+      "country_code": "AR",
+      "country_gid": 85632505,
+      "continent": "South America",
+      "continent_gid": 102191577
+    },
+    {
+      "lat": -12.980586,
+      "lon": -72.877165,
+      "borough": null,
+      "borough_a": null,
+      "borough_gid": null,
+      "locality": null,
+      "locality_a": null,
+      "locality_gid": null,
+      "localadmin": null,
+      "localadmin_a": null,
+      "localadmin_gid": null,
+      "county": null,
+      "county_a": null,
+      "county_gid": null,
+      "macrocounty": null,
+      "macrocounty_a": null,
+      "macrocounty_gid": null,
+      "region": null,
+      "region_a": null,
+      "region_gid": null,
+      "macroregion": null,
+      "macroregion_a": null,
+      "macroregion_gid": null,
+      "dependency": null,
+      "dependency_a": null,
+      "dependency_gid": null,
+      "country": "Peru",
+      "country_a": "PER",
+      "country_code": "PE",
+      "country_gid": 85632521,
+      "continent": "South America",
+      "continent_gid": 102191577
+    },
+    {
+      "lat": 19.371422,
+      "lon": -99.150344,
+      "borough": null,
+      "borough_a": null,
+      "borough_gid": null,
+      "locality": "Mexico City",
+      "locality_a": null,
+      "locality_gid": 857683023,
+      "localadmin": null,
+      "localadmin_a": null,
+      "localadmin_gid": null,
+      "county": "Benito Juárez",
+      "county_a": "BJ",
+      "county_gid": 102073737,
+      "macrocounty": null,
+      "macrocounty_a": null,
+      "macrocounty_gid": null,
+      "region": "Mexico City",
+      "region_a": "DF",
+      "region_gid": 85686515,
+      "macroregion": null,
+      "macroregion_a": null,
+      "macroregion_gid": null,
+      "dependency": null,
+      "dependency_a": null,
+      "dependency_gid": null,
+      "country": "Mexico",
+      "country_a": "MEX",
+      "country_code": "MX",
+      "country_gid": 85633293,
+      "continent": "North America",
+      "continent_gid": 102191575
+    }
+  ],
+  "domain_derived": "santexcorp.com",
+  "org_linkedin_slug": "santexgroup",
+  "ai_salary_currency": null,
+  "ai_salary_value": null,
+  "ai_salary_min_value": null,
+  "ai_salary_max_value": null,
+  "ai_salary_unit_text": null,
+  "ai_benefits": null,
+  "ai_experience_level": "10+",
+  "ai_work_arrangement": "Remote OK",
+  "ai_work_arrangement_office_days": null,
+  "ai_remote_location": [
+    "Argentina",
+    "Mexico",
+    "Peru"
+  ],
+  "ai_remote_location_normalized": [
+    "Argentina",
+    "Mexico",
+    "Peru"
+  ],
+  "ai_key_skills": [
+    "Kotlin",
+    "Spring Boot",
+    "Temporal.io",
+    "Distributed Systems",
+    "Workflow Orchestration",
+    "API Design",
+    "JPA",
+    "Hibernate",
+    "PostgreSQL",
+    "Docker Compose",
+    "Testcontainers",
+    "Micrometer",
+    "Idempotency",
+    "LLM Integration",
+    "Failure Mode Analysis"
+  ],
+  "ai_hiring_manager_name": null,
+  "ai_hiring_manager_email_address": null,
+  "ai_core_responsibilities": "Design and harden the Kotlin/Spring Boot runtime to execute workflow graphs reliably in production environments. Implement and improve Temporal.io workflows while managing failure modes like retries, idempotency, and partial failures.",
+  "ai_requirements_summary": "Requires strong production experience with Kotlin, Spring Boot, and Temporal.io in distributed systems. Candidates must have experience with multi-module Gradle codebases, contract-first API design, and observability tools.",
+  "ai_working_hours": 40,
+  "ai_employment_type": [
+    "CONTRACTOR"
+  ],
+  "ai_job_language": "English",
+  "ai_visa_sponsorship": false,
+  "ai_keywords": [
+    "Kotlin",
+    "Spring Boot",
+    "Temporal",
+    "Distributed Systems",
+    "Workflow Orchestration",
+    "No-code",
+    "API Design",
+    "JPA",
+    "Hibernate",
+    "PostgreSQL",
+    "Docker Compose",
+    "Testcontainers",
+    "Micrometer",
+    "LLM",
+    "Agentic",
+    "Idempotency",
+    "Gradle",
+    "Reliability Engineering",
+    "Orchestrator",
+    "Python",
+    "FastAPI",
+    "OAuth2",
+    "JWT",
+    "Observability",
+    "Contract-first"
+  ],
+  "ai_taxonomies_a": [
+    "Software",
+    "Technology",
+    "Engineering",
+    "Consulting",
+    "Data & Analytics"
+  ],
+  "ai_education": null,
+  "description_text": "Santex is a global Certified B technology company as well as one of North America's fastest-growing companies, according to the Inc. 5000. It’s present in 18 countries and over 100 cities, and headquartered in Argentina with offices in the United States, Mexico, and Peru.\nIts two service lines — AI Tech Consulting and AI-Optimized Engineering — help organizations comprehensively adopt technology, expand their capabilities, and improve business outcomes at scale.\nThe same approach defines its culture: Santex has 80.4% employee engagement (global average: 21%), 8% annual turnover (tech sector: 20–25%), 9,369 training hours invested in 2025 — more than double the global average —, and a 26.5% year-over-year reduction in carbon footprint, achieving carbon neutrality through offsetting.\nSantex. A company with purpose and judgment. Yes, it's possible.\nWe are an Equal Opportunity Employer and are committed to fostering an inclusive and diverse workplace. We do not discriminate on the basis of race, color, religion, sex, gender identity or expression, sexual orientation, national origin, age, disability, veteran status, genetic information, or any other characteristic protected by applicable law. All qualified applicants will receive consideration for employment without regard to any of these factors. We strongly encourage candidates from all backgrounds to apply.\nWe’re hiring a Principal Kotlin/Spring Boot contractor to help own the execution backbone of a no-code workflow platform. This is not a simple CRUD service. The Orchestrator runtime is a multi-module system that receives workflow execution requests, persists durable state with Temporal, coordinates graph execution, integrates HTTP, agent, LLM, and human-review nodes, and safely executes increasingly AI-generated workflow graphs. You’ll join the squad responsible for the runtime layer that everything else depends on.\nResponsibilities:\n• Design and harden the Kotlin/Spring Boot runtime that executes workflow graphs reliably in production.\n• Implement and improve Temporal.io workflows, activities, signals, queries, retries, and recovery paths.\n• Strengthen contract-first APIs and shared contracts.\n• Own failure-mode thinking across distributed execution retries, idempotency, partial failure, replay safety, pause/resume, and graceful degradation.\n• Work across node types, including HTTP, agentic tool-calling, LLM, and human-in-the-loop review nodes.\n• Improve integration coverage using Test containers and layered Docker Compose profiles.\n• Collaborate closely with Composer and AI/KB teams on execution semantics and runtime behavior.\n• Write clear operational documentation and runbooks for a reliability-critical service.\nQualifications:\n• Strong production Kotlin backend experience.\n• Strong Spring Boot experience in distributed systems or platform services.\n• Hands-on Temporal experience in production.\n• Strong understanding of workflow durability, retries, idempotency, and recovery design.\n• Experience with multi-module Gradle codebases and contract-first API design.\n• Experience with JPA/Hibernate and PostgreSQL.\n• Experience with Docker Compose/Test containers integration testing.\n• Comfort debugging multi-service systems with mixed Kotlin and Python components.\n• Experience with observability tools like micrometer\n• Experience with contract first development\n• Advanced English is required for this position.\nStrong Pluses:\n• Experience with DAG/workflow/orchestration engines.\n• Experience with AI/LLM/agent runtimes or other non-deterministic execution systems.\n• Familiarity with FastAPI-based workers and cross-language integration.\n• Experience with auth/token provider abstractions, OAuth2/JWT, or cached token acquisition.\n• Experience writing operational docs, runbooks, and reliability guidance. \n\n📍Location: Argentina / Mexico (CDMX or Guadalajara) / Peru",
+  "organization_logo": null,
+  "cities_derived": [
+    "Ciudad de México"
+  ],
+  "counties_derived": null,
+  "regions_derived": null,
+  "countries_derived": [
+    "Argentina",
+    "Peru",
+    "Mexico"
+  ],
+  "locations_derived": [
+    "Ciudad de México, Mexico",
+    "Argentina",
+    "Peru"
+  ],
+  "timezones_derived": [
+    "America/Argentina/Cordoba",
+    "America/Lima",
+    "America/Mexico_City"
+  ],
+  "lats_derived": [
+    -34.9964963,
+    -6.8699697,
+    19.4326296
+  ],
+  "lngs_derived": [
+    -64.9672817,
+    -75.0458515,
+    -99.1331785
+  ],
+  "ai_remote_location_derived": [
+    "Argentina",
+    "Mexico",
+    "Peru"
+  ]
+},
+{
+  "id": 2518398193,
+  "date_posted": "2026-12-14T00:00:00",
+  "date_created": "2026-12-14T21:32:55.344039",
+  "title": "Senior Full Stack Mobile Developer, Remote in México",
+  "organization": "Capgemini",
+  "organization_url": null,
+  "date_valid_through": "2027-02-07T06:00:00",
+  "locations": [
+    {
+      "address": {
+        "streetAddress": "Aguascalientes, MX"
+      }
+    }
+  ],
+  "locations_alt": null,
+  "location_type": null,
+  "location_requirements": null,
+  "salary": null,
+  "employment_type": null,
+  "url": "https://careers.capgemini.com/job/Aguascalientes-Senior-Full-Stack-Mobile-Developer%2C-Remote-in-M%C3%A9xico/1466083133/",
+  "source_type": "ats",
+  "source": "successfactors",
+  "source_domain": "careers.capgemini.com",
+  "source_slug": null,
+  "locations_normalized": [
+    "Aguascalientes, Aguascalientes, Mexico"
+  ],
+  "locations_normalized_structured": [
+    {
+      "lat": 21.885071,
+      "lon": -102.284826,
+      "borough": null,
+      "borough_a": null,
+      "borough_gid": null,
+      "locality": "Aguascalientes",
+      "locality_a": null,
+      "locality_gid": 101996839,
+      "localadmin": null,
+      "localadmin_a": null,
+      "localadmin_gid": null,
+      "county": "Aguascalientes",
+      "county_a": "AG",
+      "county_gid": 102077365,
+      "macrocounty": null,
+      "macrocounty_a": null,
+      "macrocounty_gid": null,
+      "region": "Aguascalientes",
+      "region_a": "AGU",
+      "region_gid": 85686637,
+      "macroregion": null,
+      "macroregion_a": null,
+      "macroregion_gid": null,
+      "dependency": null,
+      "dependency_a": null,
+      "dependency_gid": null,
+      "country": "Mexico",
+      "country_a": "MEX",
+      "country_code": "MX",
+      "country_gid": 85633293,
+      "continent": "North America",
+      "continent_gid": 102191575
+    }
+  ],
+  "domain_derived": "capgemini.com",
+  "org_linkedin_slug": "capgemini",
+  "ai_salary_currency": null,
+  "ai_salary_value": null,
+  "ai_salary_min_value": null,
+  "ai_salary_max_value": null,
+  "ai_salary_unit_text": null,
+  "ai_benefits": [
+    "Diverse and inclusive environment",
+    "Opportunities for professional growth",
+    "Exposure to global Fortune 500 projects"
+  ],
+  "ai_experience_level": "5-10",
+  "ai_work_arrangement": "Remote OK",
+  "ai_work_arrangement_office_days": null,
+  "ai_remote_location": [
+    "México"
+  ],
+  "ai_remote_location_normalized": [
+    "Mexico"
+  ],
+  "ai_key_skills": [
+    "C#",
+    ".NET",
+    "ASP.NET Core",
+    "Swift",
+    "iOS Development",
+    "SwiftUI",
+    "UIKit",
+    "RESTful APIs",
+    "Microservices",
+    "Azure",
+    "SQL Server",
+    "Git",
+    "CI/CD",
+    "Automated Testing",
+    "MVVM",
+    "Agile"
+  ],
+  "ai_hiring_manager_name": null,
+  "ai_hiring_manager_email_address": null,
+  "ai_core_responsibilities": "Design, develop, and maintain scalable, secure, and high-performance full stack applications for a luxury brand. Collaborate with international, cross-functional teams to deliver software solutions within an Agile environment.",
+  "ai_requirements_summary": "Requires a Bachelor's degree in a related field and 5+ years of professional software development experience. Candidates must possess advanced proficiency in C#/.NET and native iOS development using Swift.",
+  "ai_working_hours": 40,
+  "ai_employment_type": [
+    "FULL_TIME"
+  ],
+  "ai_job_language": "English",
+  "ai_visa_sponsorship": false,
+  "ai_keywords": [
+    "Full Stack Development",
+    "Mobile Development",
+    "C#",
+    ".NET Core",
+    "Swift",
+    "iOS SDK",
+    "Xcode",
+    "RESTful API",
+    "Microservices",
+    "MVVM",
+    "MVC",
+    "Dependency Injection",
+    "Asynchronous Programming",
+    "SQL Server",
+    "Microsoft Azure",
+    "Git",
+    "CI/CD",
+    "Automated Testing",
+    "Agile",
+    "Scrum",
+    "Software Engineering",
+    "Enterprise Applications",
+    "Responsive Design",
+    "Cloud Platforms"
+  ],
+  "ai_taxonomies_a": [
+    "Software",
+    "Technology",
+    "Engineering"
+  ],
+  "ai_education": [
+    "bachelor degree"
+  ],
+  "description_text": "INTRO\nAt Capgemini Engineering, the world leader in engineering services, we bring together a global team of engineers, scientists, and architects to help the world’s most innovative companies unleash their potential. From autonomous cars to life-saving robots, our digital and software technology experts think outside the box as they provide unique R&D and engineering services across all industries. Join us for a career full of opportunities. Where you can make a difference. Where no two days are the same.YOUR ROLE\nWe are seeking an experienced Senior Full Stack Mobile Developer to join our team supporting a globally recognized luxury brand. The ideal candidate will have strong expertise in backend development using .NET/C# and native iOS mobile development using Swift, with the ability to design, develop, and maintain scalable, secure, and high-performance applications.\nThis role requires strong technical ownership, problem-solving skills, and the ability to collaborate effectively with international, cross-functional teams.YOUR PROFILE\n\nBachelor's degree in Computer Science, Software Engineering, Information Technology, or a related field.\n5+ years of professional software development experience, including strong hands-on expertise in full stack development and building enterprise-level mobile applications.\nAdvanced proficiency in C# and .NET/.NET Core, including ASP.NET Core, RESTful API development, microservices architecture, and backend integration with mobile applications.\nStrong experience in native iOS development using Swift, including SwiftUI and/or UIKit, Xcode, iOS SDK, and implementing responsive, intuitive, high-performance mobile interfaces.\nSolid understanding of mobile application architecture and design patterns, including MVVM, MVC, dependency injection, asynchronous programming, and integration with third-party APIs and services.\nExperience with relational databases (SQL Server or equivalent), cloud platforms (preferably Microsoft Azure), Git, CI/CD pipelines, and automated testing, ensuring application scalability, security, and maintainability.\nAdvanced English communication skills (B2+/C1), with the ability to participate in technical discussions, collaborate with international stakeholders, and work effectively within Agile/Scrum development environments.\nWHAT YOU´LL LOVE ABOUT CAPGEMINI\n-Work on meaningful projects that use technology to solve real-world challenges.-Exposure to top global companies working with Capgemini (145 of the Fortune 500 companies).-Thrive in a diverse, respectful, and inclusive environment.ABOUT CAPGEMINI\nCapgemini is the business transformation partner for enterprises in the age of AI. We help organizations imagine and build an intelligent, sustainable future, combining AI, technology and human ingenuity to transform how they operate, innovate and grow. With unique end-to-end capabilities spanning strategy, technology, engineering and intelligent operations, we bring together deep industry expertise and market-leading capabilities in AI, cloud and data to turn ambition into measurable business outcomes at scale. Supported by a robust ecosystem of partners and nearly 60 years of expertise, Capgemini is a responsible and diverse global organization of over 410,000 team members in more than 50 countries.",
+  "organization_logo": null,
+  "cities_derived": [
+    "Aguascalientes City"
+  ],
+  "counties_derived": [
+    "Municipio de Aguascalientes"
+  ],
+  "regions_derived": [
+    "Aguascalientes"
+  ],
+  "countries_derived": [
+    "Mexico"
+  ],
+  "locations_derived": [
+    "Aguascalientes City, Aguascalientes, Mexico"
+  ],
+  "timezones_derived": [
+    "America/Mexico_City"
+  ],
+  "lats_derived": [
+    21.880487
+  ],
+  "lngs_derived": [
+    -102.2967195
+  ],
+  "ai_remote_location_derived": [
+    "Mexico"
+  ]
+},
+{
+  "id": 2511541319,
+  "date_posted": "2026-12-10T00:00:00",
+  "date_created": "2026-12-10T02:02:52.756768",
+  "title": "Sr Mobile Developer",
+  "organization": "Sonatafy Technology",
+  "organization_url": "https://sonatafytechnology.bamboohr.com/careers",
+  "date_valid_through": null,
+  "locations": [
+    {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Mexico City",
+        "addressRegion": "Mexico",
+        "addressCountry": "Mexico"
+      }
+    }
+  ],
+  "locations_alt": null,
+  "location_type": null,
+  "location_requirements": null,
+  "salary": null,
+  "employment_type": [
+    "Full-Time"
+  ],
+  "url": "https://sonatafytechnology.bamboohr.com/careers/57",
+  "source_type": "ats",
+  "source": "bamboohr",
+  "source_domain": "sonatafytechnology.bamboohr.com",
+  "source_slug": null,
+  "locations_normalized": [
+    "Mexico City, Mexico City, Mexico"
+  ],
+  "locations_normalized_structured": [
+    {
+      "lat": 19.371422,
+      "lon": -99.150344,
+      "borough": null,
+      "borough_a": null,
+      "borough_gid": null,
+      "locality": "Mexico City",
+      "locality_a": null,
+      "locality_gid": 857683023,
+      "localadmin": null,
+      "localadmin_a": null,
+      "localadmin_gid": null,
+      "county": "Benito Juárez",
+      "county_a": "BJ",
+      "county_gid": 102073737,
+      "macrocounty": null,
+      "macrocounty_a": null,
+      "macrocounty_gid": null,
+      "region": "Mexico City",
+      "region_a": "DF",
+      "region_gid": 85686515,
+      "macroregion": null,
+      "macroregion_a": null,
+      "macroregion_gid": null,
+      "dependency": null,
+      "dependency_a": null,
+      "dependency_gid": null,
+      "country": "Mexico",
+      "country_a": "MEX",
+      "country_code": "MX",
+      "country_gid": 85633293,
+      "continent": "North America",
+      "continent_gid": 102191575
+    }
+  ],
+  "domain_derived": "sonatafy.com",
+  "org_linkedin_slug": "sonatafy",
+  "ai_salary_currency": null,
+  "ai_salary_value": null,
+  "ai_salary_min_value": null,
+  "ai_salary_max_value": null,
+  "ai_salary_unit_text": null,
+  "ai_benefits": null,
+  "ai_experience_level": "5-10",
+  "ai_work_arrangement": "Remote OK",
+  "ai_work_arrangement_office_days": null,
+  "ai_remote_location": [
+    "Latin America"
+  ],
+  "ai_remote_location_normalized": null,
+  "ai_key_skills": [
+    "Angular",
+    "TypeScript",
+    "Capacitor",
+    "AWS",
+    "GitLab",
+    "Swift",
+    "Kotlin",
+    "MVP",
+    "MVC",
+    "MVVM",
+    "Clean Architecture",
+    "iOS",
+    "Android",
+    "Hardware sensor API",
+    "Ionic"
+  ],
+  "ai_hiring_manager_name": null,
+  "ai_hiring_manager_email_address": null,
+  "ai_core_responsibilities": "The Senior Mobile Developer will manage the full application lifecycle, including design, development, testing, and release. They will collaborate with front-end developers and designers to build high-performance, well-architected mobile solutions.",
+  "ai_requirements_summary": "Candidates must have 5+ years of mobile development experience with proficiency in Angular, TypeScript, and Capacitor. Strong knowledge of architectural patterns and mobile design guidelines for iOS and Android is required.",
+  "ai_working_hours": 40,
+  "ai_employment_type": [
+    "FULL_TIME"
+  ],
+  "ai_job_language": "English",
+  "ai_visa_sponsorship": false,
+  "ai_keywords": [
+    "Mobile Development",
+    "Angular",
+    "TypeScript",
+    "Capacitor",
+    "AWS",
+    "GitLab",
+    "Swift",
+    "Kotlin",
+    "MVP",
+    "MVC",
+    "MVVM",
+    "Clean Architecture",
+    "iOS",
+    "Android",
+    "Hardware Sensor API",
+    "Ionic",
+    "Software Development",
+    "Nearshore",
+    "Cloud",
+    "Application Lifecycle",
+    "Performance Optimization",
+    "Debugging",
+    "Engineering"
+  ],
+  "ai_taxonomies_a": [
+    "Technology",
+    "Software",
+    "Engineering"
+  ],
+  "ai_education": null,
+  "description_text": "THIS OPENING IS OPEN TO CANDIDATES OF LATIN AMERICA, NOT LIMITED TO ONLY MEXICO.\n\n\nSonatafy Technology, headquartered in Scottsdale, Arizona, is an award-winning nearshore software development company with a strong reputation. They have a dedicated in-house team of engineers, offering end-to-end software solutions and supporting client development staff augmentation. Catering to companies of all sizes and industries, including some of the world’s largest brands, Sonatafy Technology is a trusted provider of nearshore enterprise-level cloud and mobile application software development services.\n\nWe are seeking a Senior Mobile Developer to join our Engineering team. This role is critical to building and evolving our client’s high-quality mobile applications. It focuses on supporting the full application lifecycle (design, development, testing, release, and support) using Angular, TypeScript, and Capacitor, and on turning business requirements into well-architected, high-performance solutions in close collaboration with front-end developers and designers.\n\nResponsibilities:\nSupport the full application lifecycle (design, development, testing, release, and support).\nWrite clean, functional code for mobile applications.\nGather requirements, propose solutions, and ensure performance optimization.\nTroubleshoot, debug and fix bugs to ensure high-quality performance.\nCollaborate with front-end developers and designers to deliver well-architected solutions.\nResearch and recommend new mobile technologies and products.\n\nSkills and Qualifications:\n5+ years of experience as a Mobile Developer.\nProficiency in Angular, TypeScript, AWS, and GitLab.\nExperience with mobile app wrapping using Capacitor.\nFamiliarity with native development (Swift/Kotlin) and third-party libraries.\nStrong knowledge of architectural patterns (MVP, MVC, MVVM, Clean Architecture).\nUnderstanding mobile design guidelines for iOS and Android.\nExperience with hardware sensor API integration.\nIonic experience is a plus.\n\nWhy Work with Sonatafy?\nAt Sonatafy, you’ll join a fast-growing, Inc. 5000-recognized firm with 60+ completed client engagements. You’ll be backed by account-based marketing, executive events, and our Software Leaders Uncensored podcast. We provide the platform and support. You bring the hustle, relationships, and follow-through.\nIf you have reached this point and feel you are our ideal candidate, it’s time for you to apply!\n\nRecruitment Scam Notice:\nSonatafy recruitment communications will only come from @sonatafy.com email addresses. We do not request fees, sensitive financial information, or conduct hiring solely through online forms without interviews. If you receive a suspicious message, contact us at careers@sonatafy.com.",
+  "organization_logo": "https://images7.bamboohr.com/322204/logos/cropped.jpg?v=29",
+  "cities_derived": [
+    "Ciudad de México"
+  ],
+  "counties_derived": null,
+  "regions_derived": null,
+  "countries_derived": [
+    "Mexico"
+  ],
+  "locations_derived": [
+    "Ciudad de México, Mexico"
+  ],
+  "timezones_derived": [
+    "America/Mexico_City"
+  ],
+  "lats_derived": [
+    19.4326296
+  ],
+  "lngs_derived": [
+    -99.1331785
+  ],
+  "ai_remote_location_derived": null
+}]

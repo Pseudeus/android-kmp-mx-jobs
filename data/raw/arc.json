@@ -1,0 +1,1216 @@
+[{
+  "randomKey": "q61ri5k86x",
+  "title": "Software Engineer",
+  "jobSource": "arc-vetted",
+  "url": "https://arc.dev/remote-jobs/details/software-engineer-q61ri5k86x",
+  "applyUrl": null,
+  "companyName": null,
+  "companyUrlString": null,
+  "companyLogoUrl": null,
+  "companyOfficialSiteUrl": null,
+  "companyLinkedinUrl": null,
+  "companyHeadquarters": null,
+  "companyRemoteLevel": null,
+  "companyIndustry": null,
+  "companyEmployeeSizeMin": null,
+  "companyEmployeeSizeMax": null,
+  "description": "### About Softech Associate\n\nSoftech Associate is a software consulting company that partners with businesses to design, develop, and scale reliable software solutions.\n\nWe work with experienced software engineers across multiple technologies and industries, helping companies find the right engineering talent for their projects.\n\n### Position Overview\n\nWe are looking for an active, responsible, and well-organized Technical Interview Support Specialist to work closely with our senior software developers and recruiting team.\n\nIn this role, you will help our developers prepare for technical interviews, coordinate interview schedules, review job requirements, and support communication throughout the recruitment process.\n\n### Key Responsibilities\n\n*   Review job descriptions and understand technical requirements.\n*   Coordinate interview schedules and communicate with recruiters.\n*   Help senior developers prepare for technical interviews.\n*   Research companies and understand their interview processes.\n*   Organize interview materials and technical reference documents.\n*   Maintain communication with our development team.\n*   Provide regular updates on interview progress.\n*   Support recruiting and candidate coordination activities.\n\n### Requirements\n\n*   Good spoken and written English communication skills.\n*   Strong organizational and time-management abilities.\n*   Comfortable communicating with software developers and recruiters.\n*   Basic understanding of software development concepts.\n*   Ability to learn quickly and work independently.\n*   Reliable internet connection and a personal computer.\n*   Responsible, proactive, and detail-oriented.",
+  "descriptionText": "### About Softech Associate\n\nSoftech Associate is a software consulting company that partners with businesses to design, develop, and scale reliable software solutions.\n\nWe work with experienced software engineers across multiple technologies and industries, helping companies find the right engineering talent for their projects.\n\n### Position Overview\n\nWe are looking for an active, responsible, and well-organized Technical Interview Support Specialist to work closely with our senior software developers and recruiting team.\n\nIn this role, you will help our developers prepare for technical interviews, coordinate interview schedules, review job requirements, and support communication throughout the recruitment process.\n\n### Key Responsibilities\n\n*   Review job descriptions and understand technical requirements.\n*   Coordinate interview schedules and communicate with recruiters.\n*   Help senior developers prepare for technical interviews.\n*   Research companies and understand their interview processes.\n*   Organize interview materials and technical reference documents.\n*   Maintain communication with our development team.\n*   Provide regular updates on interview progress.\n*   Support recruiting and candidate coordination activities.\n\n### Requirements\n\n*   Good spoken and written English communication skills.\n*   Strong organizational and time-management abilities.\n*   Comfortable communicating with software developers and recruiters.\n*   Basic understanding of software development concepts.\n*   Ability to learn quickly and work independently.\n*   Reliable internet connection and a personal computer.\n*   Responsible, proactive, and detail-oriented.",
+  "jobType": "fulltime",
+  "experienceLevels": [
+    "mid"
+  ],
+  "discipline": "it/support",
+  "requiredCountries": [],
+  "requiredLocations": [
+    "worldwide"
+  ],
+  "minAnnualSalary": 30000,
+  "maxAnnualSalary": 60000,
+  "minHourlyRate": 0,
+  "maxHourlyRate": 0,
+  "timezone": null,
+  "overlapHours": null,
+  "usVisaRequired": null,
+  "availableHoursPerWeek": null,
+  "estimatedWeeks": null,
+  "numberOfOpenings": 1,
+  "categories": [
+    {
+      "name": "Python",
+      "urlString": "python"
+    },
+    {
+      "name": "Node.js",
+      "urlString": "nodejs"
+    },
+    {
+      "name": "MongoDB",
+      "urlString": "mongodb"
+    },
+    {
+      "name": "JavaScript",
+      "urlString": "javascript"
+    },
+    {
+      "name": "Vue.js",
+      "urlString": "vue"
+    }
+  ],
+  "techStack": [
+    "Python",
+    "Node.js",
+    "MongoDB",
+    "JavaScript",
+    "Vue.js"
+  ],
+  "optionalCategories": [],
+  "postedAt": "2026-12-11T01:00:19.000Z",
+  "scrapedAt": "2026-12-16T03:42:14.085Z"
+},
+{
+  "randomKey": "q55pbv54rg",
+  "title": "Full-Stack Web Developer - PT - NA/LATAM",
+  "jobSource": "arc-vetted",
+  "url": "https://arc.dev/remote-jobs/details/full-stack-web-developer-pt-na-latam-q55pbv54rg",
+  "applyUrl": null,
+  "companyName": null,
+  "companyUrlString": null,
+  "companyLogoUrl": null,
+  "companyOfficialSiteUrl": null,
+  "companyLinkedinUrl": null,
+  "companyHeadquarters": null,
+  "companyRemoteLevel": null,
+  "companyIndustry": null,
+  "companyEmployeeSizeMin": null,
+  "companyEmployeeSizeMax": null,
+  "description": "### Role Overview\n\nBuild and improve a live field service CRM for home service and pressure-washing businesses. This product-minded role focuses on frontend polish, full-stack feature development, backend security, and reliable deployment on Vercel, in collaboration with the founders.\n\n#### Responsibilities\n\n- Review the existing interface, identify UI and user-experience gaps, and deliver improvements.\n- Build and enhance CRM features across the frontend and backend using JavaScript and TypeScript.\n- Collaborate with the founders to shape and deliver updates for home service operators.\n- Improve backend security, particularly for Stripe payments, webhooks, and WAP integrations.\n- Fix bugs and support the reliability of the application.\n- Support the live deployment environment on Vercel.\n- Proactively identify opportunities to improve product workflows, architecture, and user experience.\n\n#### Required Skills\n\n- Production-level full-stack web development experience.\n- Strong JavaScript and TypeScript skills across frontend and backend environments.\n- Experience supporting deployments on Vercel.\n- Hands-on experience integrating and securing payment gateways, specifically Stripe, and handling sensitive customer and billing data.\n- Fluent English and the ability to collaborate with a US-based founding team.\n- Autonomy, product judgment, and experience taking ownership in a fast-moving startup environment.\n\n#### Nice to Have\n\n- Experience with field service CRM products or software for home service businesses.\n- Familiarity with webhook integrations, including WAP.\n- Experience improving an existing application while also contributing to its longer-term architecture.",
+  "descriptionText": "### Role Overview\n\nBuild and improve a live field service CRM for home service and pressure-washing businesses. This product-minded role focuses on frontend polish, full-stack feature development, backend security, and reliable deployment on Vercel, in collaboration with the founders.\n\n#### Responsibilities\n\n- Review the existing interface, identify UI and user-experience gaps, and deliver improvements.\n- Build and enhance CRM features across the frontend and backend using JavaScript and TypeScript.\n- Collaborate with the founders to shape and deliver updates for home service operators.\n- Improve backend security, particularly for Stripe payments, webhooks, and WAP integrations.\n- Fix bugs and support the reliability of the application.\n- Support the live deployment environment on Vercel.\n- Proactively identify opportunities to improve product workflows, architecture, and user experience.\n\n#### Required Skills\n\n- Production-level full-stack web development experience.\n- Strong JavaScript and TypeScript skills across frontend and backend environments.\n- Experience supporting deployments on Vercel.\n- Hands-on experience integrating and securing payment gateways, specifically Stripe, and handling sensitive customer and billing data.\n- Fluent English and the ability to collaborate with a US-based founding team.\n- Autonomy, product judgment, and experience taking ownership in a fast-moving startup environment.\n\n#### Nice to Have\n\n- Experience with field service CRM products or software for home service businesses.\n- Familiarity with webhook integrations, including WAP.\n- Experience improving an existing application while also contributing to its longer-term architecture.",
+  "jobType": "contract",
+  "experienceLevels": [
+    "senior"
+  ],
+  "discipline": "full-stack",
+  "requiredCountries": [
+    "TT",
+    "CA",
+    "PE",
+    "PY",
+    "SV",
+    "US",
+    "PR",
+    "JM",
+    "VE",
+    "BS",
+    "UY",
+    "HN",
+    "BB",
+    "MX",
+    "CL",
+    "AG",
+    "AR",
+    "NI",
+    "EC",
+    "BR",
+    "PA",
+    "HT",
+    "BZ",
+    "BL",
+    "DO",
+    "UM",
+    "MQ",
+    "GP",
+    "CU",
+    "CR",
+    "CO",
+    "MF",
+    "AN",
+    "GF",
+    "BO",
+    "GT"
+  ],
+  "requiredLocations": [
+    "US",
+    "North America",
+    "LATAM"
+  ],
+  "minAnnualSalary": null,
+  "maxAnnualSalary": null,
+  "minHourlyRate": 30,
+  "maxHourlyRate": 55,
+  "timezone": "Eastern Time (US & Canada)",
+  "overlapHours": null,
+  "usVisaRequired": null,
+  "availableHoursPerWeek": 25,
+  "estimatedWeeks": 12,
+  "numberOfOpenings": 1,
+  "categories": [
+    {
+      "name": "JavaScript",
+      "urlString": "javascript"
+    },
+    {
+      "name": "TypeScript",
+      "urlString": "typescript"
+    },
+    {
+      "name": "Vercel",
+      "urlString": "vercel"
+    }
+  ],
+  "techStack": [
+    "JavaScript",
+    "TypeScript",
+    "Vercel",
+    "CRM",
+    "Stripe"
+  ],
+  "optionalCategories": [
+    {
+      "name": "CRM",
+      "urlString": "crm"
+    },
+    {
+      "name": "Stripe",
+      "urlString": "stripe"
+    }
+  ],
+  "postedAt": "2026-12-07T11:48:51.000Z",
+  "scrapedAt": "2026-12-16T03:42:13.903Z"
+},
+{
+  "randomKey": "q4az885i6l",
+  "title": "Senior Full-Stack & Desktop Engineer (C++, JavaScript), PT - WW",
+  "jobSource": "arc-vetted",
+  "url": "https://arc.dev/remote-jobs/details/senior-full-stack-desktop-engineer-c-javascript-pt-ww-q4az885i6l",
+  "applyUrl": null,
+  "companyName": null,
+  "companyUrlString": null,
+  "companyLogoUrl": null,
+  "companyOfficialSiteUrl": null,
+  "companyLinkedinUrl": null,
+  "companyHeadquarters": null,
+  "companyRemoteLevel": null,
+  "companyIndustry": null,
+  "companyEmployeeSizeMin": null,
+  "companyEmployeeSizeMax": null,
+  "description": "### Role Overview\n\nJoin a startup founded by experienced game-audio professionals to build a full-stack tool for game development. The tool will let users add dialogue text and audio files to a game project and display or trigger those elements at the appropriate time while the project is running.\n\n#### Responsibilities\n\n- Build the tool’s front-end and back-end, bringing the team’s product vision to life.\n- Develop a desktop application and its user interface.\n- Support workflows for adding dialogue text and audio assets to game projects and displaying or triggering them during gameplay.\n- Design and implement a sound software architecture and system design.\n- Independently plan and manage development milestones, and build toward a functional MVP.\n- Debug, test, and solve problems throughout development.\n- Communicate clearly in English and manage work effectively.\n\n#### Required Skills\n\n- Proficiency in **C++** and **JavaScript**.\n- Full-stack development experience across front end and back end.\n- Proven ability to independently build and ship software applications from scratch.\n- Strong software architecture and systems-design skills.\n- Experience developing desktop applications and user interfaces.\n- Strong debugging, testing, and problem-solving abilities.\n- Ability to manage development milestones independently and deliver a functional MVP.\n- Effective English communication.\n\n#### Nice to Have\n\n- Database experience with **SQL**, **MongoDB**, or **PostgreSQL**.\n- Server-side experience with **Node.js** or **Java**.\n- Configuration experience with **Bash**, shell scripting, or **Docker**.\n- Experience with game engines such as **Unity** or **Unreal Engine**.\n- Familiarity with audio assets, audio programming, or digital signal processing (DSP).\n- Experience with audio middleware such as **Wwise** or **FMOD**.\n- Experience developing APIs, SDKs, software integrations, audio production tools, or plugins.",
+  "descriptionText": "### Role Overview\n\nJoin a startup founded by experienced game-audio professionals to build a full-stack tool for game development. The tool will let users add dialogue text and audio files to a game project and display or trigger those elements at the appropriate time while the project is running.\n\n#### Responsibilities\n\n- Build the tool’s front-end and back-end, bringing the team’s product vision to life.\n- Develop a desktop application and its user interface.\n- Support workflows for adding dialogue text and audio assets to game projects and displaying or triggering them during gameplay.\n- Design and implement a sound software architecture and system design.\n- Independently plan and manage development milestones, and build toward a functional MVP.\n- Debug, test, and solve problems throughout development.\n- Communicate clearly in English and manage work effectively.\n\n#### Required Skills\n\n- Proficiency in **C++** and **JavaScript**.\n- Full-stack development experience across front end and back end.\n- Proven ability to independently build and ship software applications from scratch.\n- Strong software architecture and systems-design skills.\n- Experience developing desktop applications and user interfaces.\n- Strong debugging, testing, and problem-solving abilities.\n- Ability to manage development milestones independently and deliver a functional MVP.\n- Effective English communication.\n\n#### Nice to Have\n\n- Database experience with **SQL**, **MongoDB**, or **PostgreSQL**.\n- Server-side experience with **Node.js** or **Java**.\n- Configuration experience with **Bash**, shell scripting, or **Docker**.\n- Experience with game engines such as **Unity** or **Unreal Engine**.\n- Familiarity with audio assets, audio programming, or digital signal processing (DSP).\n- Experience with audio middleware such as **Wwise** or **FMOD**.\n- Experience developing APIs, SDKs, software integrations, audio production tools, or plugins.",
+  "jobType": "contract",
+  "experienceLevels": [
+    "senior"
+  ],
+  "discipline": "full-stack",
+  "requiredCountries": [],
+  "requiredLocations": [
+    "worldwide"
+  ],
+  "minAnnualSalary": null,
+  "maxAnnualSalary": null,
+  "minHourlyRate": 30,
+  "maxHourlyRate": 55,
+  "timezone": "Pacific Time (US & Canada)",
+  "overlapHours": 4,
+  "usVisaRequired": null,
+  "availableHoursPerWeek": 20,
+  "estimatedWeeks": 24,
+  "numberOfOpenings": 1,
+  "categories": [
+    {
+      "name": "C++",
+      "urlString": "c_plus_plus"
+    },
+    {
+      "name": "JavaScript",
+      "urlString": "javascript"
+    },
+    {
+      "name": "Unity",
+      "urlString": "unity"
+    }
+  ],
+  "techStack": [
+    "C++",
+    "JavaScript",
+    "Unity",
+    "SQL",
+    "MongoDB",
+    "PostgreSQL",
+    "Node.js",
+    "Bash",
+    "Docker",
+    "Unity Engine",
+    "Unreal Engine",
+    "Unreal Engine 5"
+  ],
+  "optionalCategories": [
+    {
+      "name": "SQL",
+      "urlString": "sql"
+    },
+    {
+      "name": "MongoDB",
+      "urlString": "mongodb"
+    },
+    {
+      "name": "PostgreSQL",
+      "urlString": "postgresql"
+    },
+    {
+      "name": "Node.js",
+      "urlString": "nodejs"
+    },
+    {
+      "name": "Bash",
+      "urlString": "bash"
+    },
+    {
+      "name": "Docker",
+      "urlString": "docker"
+    },
+    {
+      "name": "Unity Engine",
+      "urlString": "unity-engine"
+    },
+    {
+      "name": "Unreal Engine",
+      "urlString": "unreal-engine"
+    },
+    {
+      "name": "Unreal Engine 5",
+      "urlString": "unreal-engine-5"
+    }
+  ],
+  "postedAt": "2026-12-04T02:10:18.000Z",
+  "scrapedAt": "2026-12-16T03:42:13.895Z"
+},
+{
+  "randomKey": "q4710cnx5s",
+  "title": "FullStack ColdFusion Engineer (API, Javascript) - PT - WW",
+  "jobSource": "arc-vetted",
+  "url": "https://arc.dev/remote-jobs/details/fullstack-coldfusion-engineer-api-javascript-pt-ww-q4710cnx5s",
+  "applyUrl": null,
+  "companyName": null,
+  "companyUrlString": null,
+  "companyLogoUrl": null,
+  "companyOfficialSiteUrl": null,
+  "companyLinkedinUrl": null,
+  "companyHeadquarters": null,
+  "companyRemoteLevel": null,
+  "companyIndustry": null,
+  "companyEmployeeSizeMin": null,
+  "companyEmployeeSizeMax": null,
+  "description": "### Role Overview\n\nWe’re seeking a ColdFusion Engineer to modernize and maintain a full-stack application. The role focuses on upgrading REST APIs, improving the user interface, and building automated tests to support reliable deployments and system stability.\n\n#### Responsibilities\n\n- Design, build, and upgrade RESTful APIs in ColdFusion to support integrations and improve backend performance.\n- Deliver iterative UI and UX improvements, connecting front-end technologies with the ColdFusion backend.\n- Establish and maintain automated testing for ColdFusion applications, including integration with CI/CD pipelines.\n- Review and refactor legacy CFML code to improve security, performance, and maintainability.\n\n#### Required Skills\n\n- Full-stack development experience with Adobe ColdFusion or Lucee.\n- Strong understanding of REST API design, JSON, and secure data integration.\n- Proficiency in JavaScript, HTML5, and CSS3, with knowledge of responsive design.\n- Hands-on experience implementing automated tests for ColdFusion applications and integrating them into CI/CD pipelines.\n- Ability to work autonomously, focus on delivery, and manage rapid development iterations.\n\n#### Nice to Have\n\n- Experience modernizing legacy ColdFusion applications.\n- Experience connecting modern front-end frameworks to a ColdFusion backend.",
+  "descriptionText": "### Role Overview\n\nWe’re seeking a ColdFusion Engineer to modernize and maintain a full-stack application. The role focuses on upgrading REST APIs, improving the user interface, and building automated tests to support reliable deployments and system stability.\n\n#### Responsibilities\n\n- Design, build, and upgrade RESTful APIs in ColdFusion to support integrations and improve backend performance.\n- Deliver iterative UI and UX improvements, connecting front-end technologies with the ColdFusion backend.\n- Establish and maintain automated testing for ColdFusion applications, including integration with CI/CD pipelines.\n- Review and refactor legacy CFML code to improve security, performance, and maintainability.\n\n#### Required Skills\n\n- Full-stack development experience with Adobe ColdFusion or Lucee.\n- Strong understanding of REST API design, JSON, and secure data integration.\n- Proficiency in JavaScript, HTML5, and CSS3, with knowledge of responsive design.\n- Hands-on experience implementing automated tests for ColdFusion applications and integrating them into CI/CD pipelines.\n- Ability to work autonomously, focus on delivery, and manage rapid development iterations.\n\n#### Nice to Have\n\n- Experience modernizing legacy ColdFusion applications.\n- Experience connecting modern front-end frameworks to a ColdFusion backend.",
+  "jobType": "contract",
+  "experienceLevels": [
+    "senior"
+  ],
+  "discipline": "full-stack",
+  "requiredCountries": [],
+  "requiredLocations": [
+    "worldwide"
+  ],
+  "minAnnualSalary": null,
+  "maxAnnualSalary": null,
+  "minHourlyRate": 35,
+  "maxHourlyRate": 55,
+  "timezone": null,
+  "overlapHours": null,
+  "usVisaRequired": null,
+  "availableHoursPerWeek": 20,
+  "estimatedWeeks": 12,
+  "numberOfOpenings": 1,
+  "categories": [
+    {
+      "name": "RESTful API",
+      "urlString": "restful-api"
+    },
+    {
+      "name": "ColdFusion",
+      "urlString": "coldfusion"
+    },
+    {
+      "name": "JavaScript",
+      "urlString": "javascript"
+    },
+    {
+      "name": "CI/CD",
+      "urlString": "ci-cd"
+    }
+  ],
+  "techStack": [
+    "RESTful API",
+    "ColdFusion",
+    "JavaScript",
+    "CI/CD",
+    "Cypress",
+    "Playwright",
+    "Jest",
+    "SQL",
+    "MySQL",
+    "Microsoft SQL Server",
+    "PostgreSQL",
+    "React",
+    "Vue.js",
+    "TypeScript",
+    "Responsive Web Development",
+    "Code Refactoring",
+    "Legacy systems",
+    "Git",
+    "Docker"
+  ],
+  "optionalCategories": [
+    {
+      "name": "Cypress",
+      "urlString": "cypress"
+    },
+    {
+      "name": "Playwright",
+      "urlString": "playwright"
+    },
+    {
+      "name": "Jest",
+      "urlString": "jest"
+    },
+    {
+      "name": "SQL",
+      "urlString": "sql"
+    },
+    {
+      "name": "MySQL",
+      "urlString": "mysql"
+    },
+    {
+      "name": "Microsoft SQL Server",
+      "urlString": "microsoft-sql-server"
+    },
+    {
+      "name": "PostgreSQL",
+      "urlString": "postgresql"
+    },
+    {
+      "name": "React",
+      "urlString": "reactjs"
+    },
+    {
+      "name": "Vue.js",
+      "urlString": "vue"
+    },
+    {
+      "name": "TypeScript",
+      "urlString": "typescript"
+    },
+    {
+      "name": "Responsive Web Development",
+      "urlString": "responsive-web-development"
+    },
+    {
+      "name": "Code Refactoring",
+      "urlString": "code-refactoring"
+    },
+    {
+      "name": "Legacy systems",
+      "urlString": "legacy-systems"
+    },
+    {
+      "name": "Git",
+      "urlString": "git"
+    },
+    {
+      "name": "Docker",
+      "urlString": "docker"
+    }
+  ],
+  "postedAt": "2026-12-03T15:40:27.000Z",
+  "scrapedAt": "2026-12-16T03:42:14.099Z"
+},
+{
+  "randomKey": "pwxt4tdjcn",
+  "title": "Full-Stack Developer WW-PT",
+  "jobSource": "arc-vetted",
+  "url": "https://arc.dev/remote-jobs/details/full-stack-developer-ww-pt-pwxt4tdjcn",
+  "applyUrl": null,
+  "companyName": null,
+  "companyUrlString": null,
+  "companyLogoUrl": null,
+  "companyOfficialSiteUrl": null,
+  "companyLinkedinUrl": null,
+  "companyHeadquarters": null,
+  "companyRemoteLevel": null,
+  "companyIndustry": null,
+  "companyEmployeeSizeMin": null,
+  "companyEmployeeSizeMax": null,
+  "description": "### Role Overview\n\nSeeking a developer to improve and maintain an in-house CRM built with Supabase, PostgreSQL, and a plain HTML/JavaScript front end. The work includes strengthening security, launching a partner portal, integrating with RXNT, and extending the system while retaining its existing technology stack.\n\n#### Responsibilities\n\n- Review and strengthen CRM and portal security, including Supabase Auth, row-level security, and HIPAA-related configuration.\n- Support the portal and updated CRM launch while protecting existing data and minimizing disruption to staff.\n- Integrate RXNT’s scheduling API to automate updates to appointment information and outcomes.\n- Maintain the CRM and develop features for referral intake, scheduling, case management, call center operations, marketing, and staff reporting.\n- Support future billing and deposition scheduling features.\n- Use backups, testing, and rollback plans when changing live systems.\n- Explain technical decisions clearly to a non-technical owner.\n\n#### Required Skills\n\n- Strong experience with Supabase, especially row-level security, Auth, Edge Functions, and Storage.\n- Strong PostgreSQL skills.\n- Experience handling healthcare data and working with HIPAA requirements.\n- Proficiency in plain JavaScript and comfort working with an HTML/JavaScript front end without a framework.\n- Experience integrating third-party APIs.\n- A careful, reliable approach to live-system changes, including backups, testing, and rollback planning.\n- Clear communication of technical decisions to non-technical stakeholders.\n\n#### Nice to Have\n\n- Experience integrating EHR systems, particularly RXNT.\n- Experience with medical billing or workers’ compensation and personal injury workflows.",
+  "descriptionText": "### Role Overview\n\nSeeking a developer to improve and maintain an in-house CRM built with Supabase, PostgreSQL, and a plain HTML/JavaScript front end. The work includes strengthening security, launching a partner portal, integrating with RXNT, and extending the system while retaining its existing technology stack.\n\n#### Responsibilities\n\n- Review and strengthen CRM and portal security, including Supabase Auth, row-level security, and HIPAA-related configuration.\n- Support the portal and updated CRM launch while protecting existing data and minimizing disruption to staff.\n- Integrate RXNT’s scheduling API to automate updates to appointment information and outcomes.\n- Maintain the CRM and develop features for referral intake, scheduling, case management, call center operations, marketing, and staff reporting.\n- Support future billing and deposition scheduling features.\n- Use backups, testing, and rollback plans when changing live systems.\n- Explain technical decisions clearly to a non-technical owner.\n\n#### Required Skills\n\n- Strong experience with Supabase, especially row-level security, Auth, Edge Functions, and Storage.\n- Strong PostgreSQL skills.\n- Experience handling healthcare data and working with HIPAA requirements.\n- Proficiency in plain JavaScript and comfort working with an HTML/JavaScript front end without a framework.\n- Experience integrating third-party APIs.\n- A careful, reliable approach to live-system changes, including backups, testing, and rollback planning.\n- Clear communication of technical decisions to non-technical stakeholders.\n\n#### Nice to Have\n\n- Experience integrating EHR systems, particularly RXNT.\n- Experience with medical billing or workers’ compensation and personal injury workflows.",
+  "jobType": "contract",
+  "experienceLevels": [
+    "senior"
+  ],
+  "discipline": "full-stack",
+  "requiredCountries": [],
+  "requiredLocations": [
+    "worldwide"
+  ],
+  "minAnnualSalary": null,
+  "maxAnnualSalary": null,
+  "minHourlyRate": 35,
+  "maxHourlyRate": 55,
+  "timezone": "Eastern Time (US & Canada)",
+  "overlapHours": null,
+  "usVisaRequired": null,
+  "availableHoursPerWeek": 15,
+  "estimatedWeeks": 6,
+  "numberOfOpenings": 1,
+  "categories": [
+    {
+      "name": "HTML/CSS",
+      "urlString": "html_css"
+    },
+    {
+      "name": "Supabase",
+      "urlString": "supabase"
+    },
+    {
+      "name": "JavaScript",
+      "urlString": "javascript"
+    }
+  ],
+  "techStack": [
+    "HTML/CSS",
+    "Supabase",
+    "JavaScript"
+  ],
+  "optionalCategories": [],
+  "postedAt": "2026-11-04T17:33:45.000Z",
+  "scrapedAt": "2026-12-16T03:42:14.076Z"
+},
+{
+  "randomKey": "oz1pcly4gi",
+  "title": "Integrations Backend Developer WW-PT",
+  "jobSource": "arc-vetted",
+  "url": "https://arc.dev/remote-jobs/details/integrations-backend-developer-ww-pt-oz1pcly4gi",
+  "applyUrl": null,
+  "companyName": null,
+  "companyUrlString": null,
+  "companyLogoUrl": null,
+  "companyOfficialSiteUrl": null,
+  "companyLinkedinUrl": null,
+  "companyHeadquarters": null,
+  "companyRemoteLevel": null,
+  "companyIndustry": null,
+  "companyEmployeeSizeMin": null,
+  "companyEmployeeSizeMax": null,
+  "description": "### Role Overview\n\nDUER is seeking a talented and motivated Integrations Developer to join our dynamic team. In this role, you will be responsible for developing, maintaining & simplifying back-end systems & integrations within DUER's own tech stack. The ideal candidate will have a passion for technology, a deep understanding of the retail industry, willingness to learn the business and the ability to translate business requirements into scalable technical solutions. As an Integrations and Backend Developer at DUER, you will play a critical role in the enhancement & evolution of our technical landscape to support our growing business needs. Fluency in English is essential & fantastic communication skills with various audience levels is a must-have.\n\n### **Responsibilities:**\n\nIntegration & Backend Development:\n\n*   Collaborate with internal teams & business analysts to understand, gather & address business requirements to translate into scalable technical solutions.\n*   Conduct work in an agile way, using best practice workflows and methodologies.\n*   Communicate dependencies, deadlines, due dates and requests in a clear & digestible manner.\n*   Develop and maintain APIs & integrations between DUER's internal/external software applications with a focus on Workato integration, ensuring seamless data flow and interoperability.\n*   Utilize industry-standard protocols and technologies such as REST, SOAP, GraphQL, and others to facilitate smooth communication between different systems.\n*   Leverage your understanding of ERP & omnichannel retail systems to build, maintain and optimize our tech stack.\n*   Implement authentication and authorization mechanisms to ensure secure data transfer and access control across integrated platforms.\n*   Handle data mapping and transformation tasks to ensure compatibility and consistency between disparate data sources and formats.\n*   Provide guidance to business stakeholders and teams on best practice and feasibility from a system/software perspective.\n*   Implement robust error handling and logging mechanisms to facilitate effective monitoring and debugging of backend processes.\n*   In collaboration with the technology team, ensure tickets are prioritized and support is provided based on urgency.\n*   Provide IT support and guidance to internal stakeholders, assisting with system configurations, troubleshooting, and performance optimization as needed.\n*   Architect and implement solutions to automate repetitive tasks and manual processes, increasing operational efficiency and reducing reliance on manual intervention.\n*   Collaborate with cross-functional teams to define and implement data governance policies and standards, ensuring data integrity and compliance across integrated systems.\n*   Write clean, efficient, and maintainable code using best practices for software development.\n*   Build and optimize queries in data warehouse platforms like Snowflake to extract, transform, and load internal data for integration purposes, simplifying integrations & data queries.\n*   Perform thorough testing of all integrations and backend systems to ensure functionality, performance, and reliability.\n*   Conduct and maintain accurate documentation for all development & integration work within our project management tools.\n*   Such other duties as the company may assign from time to time.\n\n### Performance Optimization\n\n*   Evaluate existing integration connections and identify opportunities to streamline and simplify complex integrations, moving our tech stack towards a plug-and-play environment.\n*   Optimize integration workflows to minimize latency and maximize throughput, enhancing overall system performance.\n*   Monitor integration processes and performance metrics, proactively identifying and addressing bottlenecks or issues to maintain system reliability.\n*   Stay informed about emerging technologies and trends in backend development, actively researching and proposing innovative solutions to enhance DUER's backend infrastructure.\n\n### **Qualifications:**\n\n*   Bachelor’s or master’s degree in computer science, Software Engineering, or a related field.\n*   Proven experience as a Backend Engineer, with a focus on retail-specific projects.\n*   In-depth knowledge of backend technologies, databases, and frameworks.\n*   Extensive experience working with Workato for integration and workflow automation.\n*   Strong understanding of retail industry processes, challenges, and best practices.\n*   Excellent problem-solving skills and ability to work in a fast-paced, collaborative environment.\n*   Ability to communicate effectively and to various audiences",
+  "descriptionText": "### Role Overview\n\nDUER is seeking a talented and motivated Integrations Developer to join our dynamic team. In this role, you will be responsible for developing, maintaining & simplifying back-end systems & integrations within DUER's own tech stack. The ideal candidate will have a passion for technology, a deep understanding of the retail industry, willingness to learn the business and the ability to translate business requirements into scalable technical solutions. As an Integrations and Backend Developer at DUER, you will play a critical role in the enhancement & evolution of our technical landscape to support our growing business needs. Fluency in English is essential & fantastic communication skills with various audience levels is a must-have.\n\n### **Responsibilities:**\n\nIntegration & Backend Development:\n\n*   Collaborate with internal teams & business analysts to understand, gather & address business requirements to translate into scalable technical solutions.\n*   Conduct work in an agile way, using best practice workflows and methodologies.\n*   Communicate dependencies, deadlines, due dates and requests in a clear & digestible manner.\n*   Develop and maintain APIs & integrations between DUER's internal/external software applications with a focus on Workato integration, ensuring seamless data flow and interoperability.\n*   Utilize industry-standard protocols and technologies such as REST, SOAP, GraphQL, and others to facilitate smooth communication between different systems.\n*   Leverage your understanding of ERP & omnichannel retail systems to build, maintain and optimize our tech stack.\n*   Implement authentication and authorization mechanisms to ensure secure data transfer and access control across integrated platforms.\n*   Handle data mapping and transformation tasks to ensure compatibility and consistency between disparate data sources and formats.\n*   Provide guidance to business stakeholders and teams on best practice and feasibility from a system/software perspective.\n*   Implement robust error handling and logging mechanisms to facilitate effective monitoring and debugging of backend processes.\n*   In collaboration with the technology team, ensure tickets are prioritized and support is provided based on urgency.\n*   Provide IT support and guidance to internal stakeholders, assisting with system configurations, troubleshooting, and performance optimization as needed.\n*   Architect and implement solutions to automate repetitive tasks and manual processes, increasing operational efficiency and reducing reliance on manual intervention.\n*   Collaborate with cross-functional teams to define and implement data governance policies and standards, ensuring data integrity and compliance across integrated systems.\n*   Write clean, efficient, and maintainable code using best practices for software development.\n*   Build and optimize queries in data warehouse platforms like Snowflake to extract, transform, and load internal data for integration purposes, simplifying integrations & data queries.\n*   Perform thorough testing of all integrations and backend systems to ensure functionality, performance, and reliability.\n*   Conduct and maintain accurate documentation for all development & integration work within our project management tools.\n*   Such other duties as the company may assign from time to time.\n\n### Performance Optimization\n\n*   Evaluate existing integration connections and identify opportunities to streamline and simplify complex integrations, moving our tech stack towards a plug-and-play environment.\n*   Optimize integration workflows to minimize latency and maximize throughput, enhancing overall system performance.\n*   Monitor integration processes and performance metrics, proactively identifying and addressing bottlenecks or issues to maintain system reliability.\n*   Stay informed about emerging technologies and trends in backend development, actively researching and proposing innovative solutions to enhance DUER's backend infrastructure.\n\n### **Qualifications:**\n\n*   Bachelor’s or master’s degree in computer science, Software Engineering, or a related field.\n*   Proven experience as a Backend Engineer, with a focus on retail-specific projects.\n*   In-depth knowledge of backend technologies, databases, and frameworks.\n*   Extensive experience working with Workato for integration and workflow automation.\n*   Strong understanding of retail industry processes, challenges, and best practices.\n*   Excellent problem-solving skills and ability to work in a fast-paced, collaborative environment.\n*   Ability to communicate effectively and to various audiences",
+  "jobType": "contract",
+  "experienceLevels": [
+    "mid"
+  ],
+  "discipline": "data-engineer",
+  "requiredCountries": [
+    "KH",
+    "CO",
+    "AN",
+    "AS",
+    "GF",
+    "GT",
+    "RU",
+    "MM",
+    "TK",
+    "PE",
+    "PY",
+    "SV",
+    "SG",
+    "PN",
+    "US",
+    "CK",
+    "KR",
+    "JP",
+    "NZ",
+    "VE",
+    "BS",
+    "TL",
+    "GU",
+    "UZ",
+    "UY",
+    "HN",
+    "TV",
+    "MH",
+    "AU",
+    "CL",
+    "IN",
+    "CN",
+    "VN",
+    "BN",
+    "NF",
+    "AR",
+    "NI",
+    "BR",
+    "TJ",
+    "VU",
+    "BZ",
+    "BL",
+    "MY",
+    "LA",
+    "HK",
+    "MV",
+    "NP",
+    "MQ",
+    "MP",
+    "SB",
+    "MF",
+    "LK",
+    "BT",
+    "PW",
+    "PK",
+    "TW",
+    "BO",
+    "FM",
+    "TT",
+    "CA",
+    "PR",
+    "JM",
+    "FJ",
+    "PG",
+    "PF",
+    "BB",
+    "MX",
+    "NU",
+    "AG",
+    "PH",
+    "WF",
+    "NR",
+    "NC",
+    "EC",
+    "TM",
+    "KG",
+    "ID",
+    "MN",
+    "WS",
+    "BD",
+    "KI",
+    "PA",
+    "AF",
+    "HT",
+    "DO",
+    "TO",
+    "UM",
+    "TH",
+    "GP",
+    "CU",
+    "CR"
+  ],
+  "requiredLocations": [
+    "North America",
+    "LATAM",
+    "APAC",
+    "Oceania"
+  ],
+  "minAnnualSalary": null,
+  "maxAnnualSalary": null,
+  "minHourlyRate": 30,
+  "maxHourlyRate": 45,
+  "timezone": "no-preference",
+  "overlapHours": null,
+  "usVisaRequired": null,
+  "availableHoursPerWeek": 30,
+  "estimatedWeeks": 12,
+  "numberOfOpenings": 1,
+  "categories": [
+    {
+      "name": "ERP",
+      "urlString": "erp"
+    },
+    {
+      "name": "EDI",
+      "urlString": "edi"
+    },
+    {
+      "name": "Shopify",
+      "urlString": "shopify"
+    },
+    {
+      "name": "Wms implementation",
+      "urlString": "wms-implementation"
+    },
+    {
+      "name": "API Integration",
+      "urlString": "api-integration"
+    }
+  ],
+  "techStack": [
+    "ERP",
+    "EDI",
+    "Shopify",
+    "Wms implementation",
+    "API Integration",
+    "System design",
+    "JavaScript",
+    "SQL",
+    "Python",
+    "Java",
+    "Document Design",
+    "Support",
+    "Jira/confluence",
+    "Asana",
+    "Workflow Automation",
+    "Celigo integration"
+  ],
+  "optionalCategories": [
+    {
+      "name": "System design",
+      "urlString": "system-design"
+    },
+    {
+      "name": "JavaScript",
+      "urlString": "javascript"
+    },
+    {
+      "name": "SQL",
+      "urlString": "sql"
+    },
+    {
+      "name": "Python",
+      "urlString": "python"
+    },
+    {
+      "name": "Java",
+      "urlString": "java"
+    },
+    {
+      "name": "Document Design",
+      "urlString": "document-design"
+    },
+    {
+      "name": "Support",
+      "urlString": "support"
+    },
+    {
+      "name": "Jira/confluence",
+      "urlString": "jira-confluence"
+    },
+    {
+      "name": "Asana",
+      "urlString": "asana"
+    },
+    {
+      "name": "Workflow Automation",
+      "urlString": "workflow-automation"
+    },
+    {
+      "name": "Celigo integration",
+      "urlString": "celigo-integration"
+    }
+  ],
+  "postedAt": "2026-06-22T15:29:35.000Z",
+  "scrapedAt": "2026-12-16T03:42:13.859Z"
+},
+{
+  "randomKey": "q6w1n2aa6d",
+  "title": "Quant ML & Wavelet Specialist (Futures Trading System) - PT - Worldwide",
+  "jobSource": "arc-vetted",
+  "url": "https://arc.dev/remote-jobs/details/quant-ml-wavelet-specialist-futures-trading-system-pt-worldwide-q6w1n2aa6d",
+  "applyUrl": null,
+  "companyName": null,
+  "companyUrlString": null,
+  "companyLogoUrl": null,
+  "companyOfficialSiteUrl": null,
+  "companyLinkedinUrl": null,
+  "companyHeadquarters": null,
+  "companyRemoteLevel": null,
+  "companyIndustry": null,
+  "companyEmployeeSizeMin": null,
+  "companyEmployeeSizeMax": null,
+  "description": "#### Project Overview\nThe client is completing an automated futures trading system built in C#/.NET on the Quantower platform. A C# developer handles platform integration and execution. You will own the quantitative layer: building and validating the ML model and wavelet signal processing that feed the trading strategy, then handing over a production-ready model the C# system can run.\n\n#### Key Responsibilities\n- Build the ML training pipeline: historical futures data → preprocessing → feature engineering → training → validation → export\n- Implement Triple Barrier Method labeling for training data\n- Design wavelet-based features and denoising for model inputs (multi-resolution decomposition, appropriate wavelet family and level selection)\n- Verify wavelet IDWT round-trip integrity (reconstructed signal vs. original input), and document error tolerances\n- Validate the model rigorously: walk-forward/out-of-sample testing, guards against look-ahead bias and data leakage, and robustness checks across market regimes\n- Export trained models in a format the C# system can run (e.g., ONNX), with clear input/output specifications\n- Assess signal quality, and help define how the model signal is weighted within the strategy's confluence framework (model signal, technical indicators, support/resistance)\n- Work with the C# developer to make sure features computed in production match those used in training\n- Document methodology and results in plain language for a non-technical founder\n\n#### Required Experience\n- 4+ years of applied ML on financial time series, with production or live-trading exposure strongly preferred\n- Advanced wavelet analysis applied to financial data, demonstrated through the work sample\n- Hands-on experience with financial ML labeling and validation methods (Triple Barrier, meta-labeling, purged/embargoed cross-validation, or similar)\n- Strong Python: NumPy, pandas, PyWavelets, scikit-learn, and PyTorch or XGBoost/LightGBM\n- Has exported models for use in other runtimes (ONNX or equivalent)\n- Understands futures market data: contract rolls, continuous contracts, session boundaries, tick/bar construction\n- Can explain quantitative decisions clearly to a non-technical stakeholder\n\n#### Nice to Have\n- C#/.NET reading ability, or experience with ML.NET / ONNX Runtime\n- Experience with Quantower, NinjaTrader, or similar platforms\n- Personal futures trading experience\n\n#### Selection Process\n- Work sample review: a mandatory screen before any interview\n- Client interview: Live walkthrough of your submitted code",
+  "descriptionText": "#### Project Overview\nThe client is completing an automated futures trading system built in C#/.NET on the Quantower platform. A C# developer handles platform integration and execution. You will own the quantitative layer: building and validating the ML model and wavelet signal processing that feed the trading strategy, then handing over a production-ready model the C# system can run.\n\n#### Key Responsibilities\n- Build the ML training pipeline: historical futures data → preprocessing → feature engineering → training → validation → export\n- Implement Triple Barrier Method labeling for training data\n- Design wavelet-based features and denoising for model inputs (multi-resolution decomposition, appropriate wavelet family and level selection)\n- Verify wavelet IDWT round-trip integrity (reconstructed signal vs. original input), and document error tolerances\n- Validate the model rigorously: walk-forward/out-of-sample testing, guards against look-ahead bias and data leakage, and robustness checks across market regimes\n- Export trained models in a format the C# system can run (e.g., ONNX), with clear input/output specifications\n- Assess signal quality, and help define how the model signal is weighted within the strategy's confluence framework (model signal, technical indicators, support/resistance)\n- Work with the C# developer to make sure features computed in production match those used in training\n- Document methodology and results in plain language for a non-technical founder\n\n#### Required Experience\n- 4+ years of applied ML on financial time series, with production or live-trading exposure strongly preferred\n- Advanced wavelet analysis applied to financial data, demonstrated through the work sample\n- Hands-on experience with financial ML labeling and validation methods (Triple Barrier, meta-labeling, purged/embargoed cross-validation, or similar)\n- Strong Python: NumPy, pandas, PyWavelets, scikit-learn, and PyTorch or XGBoost/LightGBM\n- Has exported models for use in other runtimes (ONNX or equivalent)\n- Understands futures market data: contract rolls, continuous contracts, session boundaries, tick/bar construction\n- Can explain quantitative decisions clearly to a non-technical stakeholder\n\n#### Nice to Have\n- C#/.NET reading ability, or experience with ML.NET / ONNX Runtime\n- Experience with Quantower, NinjaTrader, or similar platforms\n- Personal futures trading experience\n\n#### Selection Process\n- Work sample review: a mandatory screen before any interview\n- Client interview: Live walkthrough of your submitted code",
+  "jobType": "contract",
+  "experienceLevels": [
+    "senior"
+  ],
+  "discipline": "data-science",
+  "requiredCountries": [],
+  "requiredLocations": [
+    "worldwide"
+  ],
+  "minAnnualSalary": null,
+  "maxAnnualSalary": null,
+  "minHourlyRate": 35,
+  "maxHourlyRate": 75,
+  "timezone": "Pacific Time (US & Canada)",
+  "overlapHours": null,
+  "usVisaRequired": null,
+  "availableHoursPerWeek": 20,
+  "estimatedWeeks": 4,
+  "numberOfOpenings": 1,
+  "categories": [
+    {
+      "name": "Python",
+      "urlString": "python"
+    },
+    {
+      "name": "Machine Learning",
+      "urlString": "machine-learning"
+    },
+    {
+      "name": "Wavelet analysis",
+      "urlString": "wavelet-analysis"
+    },
+    {
+      "name": "Time Series Analysis",
+      "urlString": "time-series-analysis"
+    }
+  ],
+  "techStack": [
+    "Python",
+    "Machine Learning",
+    "Wavelet analysis",
+    "Time Series Analysis",
+    "C#",
+    ".NET",
+    "NinjaTrader"
+  ],
+  "optionalCategories": [
+    {
+      "name": "C#",
+      "urlString": "c_sharp"
+    },
+    {
+      "name": ".NET",
+      "urlString": "dot_net"
+    },
+    {
+      "name": "NinjaTrader",
+      "urlString": "ninjatrader"
+    }
+  ],
+  "postedAt": "2026-12-14T09:28:11.000Z",
+  "scrapedAt": "2026-12-16T03:42:18.544Z"
+},
+{
+  "randomKey": "q48n4xjo4d",
+  "title": "Outbound AI Voice Agent Engineer – Audit & Build PT - WW",
+  "jobSource": "arc-vetted",
+  "url": "https://arc.dev/remote-jobs/details/outbound-ai-voice-agent-engineer-audit-build-pt-ww-q48n4xjo4d",
+  "applyUrl": null,
+  "companyName": null,
+  "companyUrlString": null,
+  "companyLogoUrl": null,
+  "companyOfficialSiteUrl": null,
+  "companyLinkedinUrl": null,
+  "companyHeadquarters": null,
+  "companyRemoteLevel": null,
+  "companyIndustry": null,
+  "companyEmployeeSizeMin": null,
+  "companyEmployeeSizeMax": null,
+  "description": "### Role Overview\n\nBuild, fix, or rebuild a production-ready outbound AI voice agent for an established contingency-based asset and estate-beneficiary recovery business. The role starts by auditing an existing no/low-code prototype built with Twilio, Retool, and Cal.com (which currently suffers from high latency, reliability glitches, and slow communication) and delivering a practical recommendation on whether to refactor/improve it or replace it with a reliable, code-first system. The goal is to deliver natural, low-latency, compliant outbound calls that build trust, handle objections, qualify leads, and book discovery appointments—while keeping architecture and scope practical and cost-conscious.\n\n#### Responsibilities\n\n- Audit the existing Twilio, Retool, and Cal.com prototype, pinpoint sources of latency, state/webhook issues, and maintenance friction, and provide a clear fix/refactor vs. code-first rebuild recommendation with a realistic hour estimate\n- Develop and deploy an outbound voice agent with natural conversation, low latency, responsive turn-taking, and barge-in/interruption handling\n- Craft dialogue and objection-handling flows tailored to skeptical cold-call recipients—clearly explaining contingency-based asset recovery (no upfront fees, commission upon recovery) and qualifying prospects for human specialists\n- Integrate streaming speech-to-text, low-latency LLMs or speech-to-speech models, and natural, fast text-to-speech providers with balanced cost and quality\n- Connect the agent to telephony and outbound dialing workflows, including call-state management, answering machine detection (AMD), and call/transcript logging\n- Integrate calendar APIs (such as Cal.com) to check real-time availability and book qualified discovery calls\n- Implement compliance safeguards, including pre-dial Do Not Call (DNC) checks, immediate opt-out capture, and area-code/country-code/time-zone lookup for local calling windows and statutory/cultural holidays\n- Build backend services, relational data storage, and a straightforward internal dashboard for uploading lead CSVs, reviewing call outcomes/logs, and managing basic settings without requiring developer intervention for routine tasks\n- Deliver clean, maintainable code, clear operating documentation, and—where needed—phased delivery and light ongoing hourly support post-launch\n\n#### Required Skills\n\n- Proven experience building and shipping production voice agents with demonstrable examples (such as audio samples, recordings, or live demos)\n- Practical experience diagnosing, debugging, and improving voice/telephony workflows built with Twilio, Retool, Cal.com, or similar tools\n- Strong understanding of real-time audio and conversational mechanics, including WebSockets, WebRTC, SIP, voice activity detection (VAD), endpointing, and barge-in handling\n- Hands-on experience with voice-agent frameworks or platforms such as Retell AI, Vapi, Bland AI, LiveKit Agents, or Pipecat\n- Experience integrating streaming STT, low-latency LLM or speech-to-speech services, and low-latency TTS providers\n- Practical familiarity with telephony APIs such as Twilio, Telnyx, or Vonage, including webhooks, answering machine detection, and call/transcript logs\n- Solid backend development skills in Node.js/TypeScript or Python, plus relational database design (such as PostgreSQL)\n- Experience with LLM function calling and calendar API integrations (such as Cal.com, Calendly, or Google Calendar)\n- Ability to build a clean, practical internal dashboard using React, Next.js, or a lightweight admin tool\n- Clear, easy-to-understand spoken and written English, paired with proactive, responsive communication and reliable progress updates\n\n#### Nice to Have\n- Experience with area-code/country-code lookups, time-zone mapping, and holiday calendars for location-aware calling rules\n- Experience building internal lead/campaign tools supporting CSV uploads, call monitoring/logs, and settings management\n- Familiarity with compliance workflows involving suppression/DNC lists, immediate opt-outs, and audit trails\n- Availability for occasional part-time/hourly maintenance or refinements after initial delivery",
+  "descriptionText": "### Role Overview\n\nBuild, fix, or rebuild a production-ready outbound AI voice agent for an established contingency-based asset and estate-beneficiary recovery business. The role starts by auditing an existing no/low-code prototype built with Twilio, Retool, and Cal.com (which currently suffers from high latency, reliability glitches, and slow communication) and delivering a practical recommendation on whether to refactor/improve it or replace it with a reliable, code-first system. The goal is to deliver natural, low-latency, compliant outbound calls that build trust, handle objections, qualify leads, and book discovery appointments—while keeping architecture and scope practical and cost-conscious.\n\n#### Responsibilities\n\n- Audit the existing Twilio, Retool, and Cal.com prototype, pinpoint sources of latency, state/webhook issues, and maintenance friction, and provide a clear fix/refactor vs. code-first rebuild recommendation with a realistic hour estimate\n- Develop and deploy an outbound voice agent with natural conversation, low latency, responsive turn-taking, and barge-in/interruption handling\n- Craft dialogue and objection-handling flows tailored to skeptical cold-call recipients—clearly explaining contingency-based asset recovery (no upfront fees, commission upon recovery) and qualifying prospects for human specialists\n- Integrate streaming speech-to-text, low-latency LLMs or speech-to-speech models, and natural, fast text-to-speech providers with balanced cost and quality\n- Connect the agent to telephony and outbound dialing workflows, including call-state management, answering machine detection (AMD), and call/transcript logging\n- Integrate calendar APIs (such as Cal.com) to check real-time availability and book qualified discovery calls\n- Implement compliance safeguards, including pre-dial Do Not Call (DNC) checks, immediate opt-out capture, and area-code/country-code/time-zone lookup for local calling windows and statutory/cultural holidays\n- Build backend services, relational data storage, and a straightforward internal dashboard for uploading lead CSVs, reviewing call outcomes/logs, and managing basic settings without requiring developer intervention for routine tasks\n- Deliver clean, maintainable code, clear operating documentation, and—where needed—phased delivery and light ongoing hourly support post-launch\n\n#### Required Skills\n\n- Proven experience building and shipping production voice agents with demonstrable examples (such as audio samples, recordings, or live demos)\n- Practical experience diagnosing, debugging, and improving voice/telephony workflows built with Twilio, Retool, Cal.com, or similar tools\n- Strong understanding of real-time audio and conversational mechanics, including WebSockets, WebRTC, SIP, voice activity detection (VAD), endpointing, and barge-in handling\n- Hands-on experience with voice-agent frameworks or platforms such as Retell AI, Vapi, Bland AI, LiveKit Agents, or Pipecat\n- Experience integrating streaming STT, low-latency LLM or speech-to-speech services, and low-latency TTS providers\n- Practical familiarity with telephony APIs such as Twilio, Telnyx, or Vonage, including webhooks, answering machine detection, and call/transcript logs\n- Solid backend development skills in Node.js/TypeScript or Python, plus relational database design (such as PostgreSQL)\n- Experience with LLM function calling and calendar API integrations (such as Cal.com, Calendly, or Google Calendar)\n- Ability to build a clean, practical internal dashboard using React, Next.js, or a lightweight admin tool\n- Clear, easy-to-understand spoken and written English, paired with proactive, responsive communication and reliable progress updates\n\n#### Nice to Have\n- Experience with area-code/country-code lookups, time-zone mapping, and holiday calendars for location-aware calling rules\n- Experience building internal lead/campaign tools supporting CSV uploads, call monitoring/logs, and settings management\n- Familiarity with compliance workflows involving suppression/DNC lists, immediate opt-outs, and audit trails\n- Availability for occasional part-time/hourly maintenance or refinements after initial delivery",
+  "jobType": "contract",
+  "experienceLevels": [
+    "senior"
+  ],
+  "discipline": "full-stack",
+  "requiredCountries": [],
+  "requiredLocations": [
+    "worldwide"
+  ],
+  "minAnnualSalary": null,
+  "maxAnnualSalary": null,
+  "minHourlyRate": 30,
+  "maxHourlyRate": 50,
+  "timezone": null,
+  "overlapHours": null,
+  "usVisaRequired": null,
+  "availableHoursPerWeek": 20,
+  "estimatedWeeks": 4,
+  "numberOfOpenings": 1,
+  "categories": [
+    {
+      "name": "Twilio",
+      "urlString": "twilio"
+    },
+    {
+      "name": "Node.js",
+      "urlString": "nodejs"
+    },
+    {
+      "name": "Python",
+      "urlString": "python"
+    },
+    {
+      "name": "API",
+      "urlString": "api"
+    },
+    {
+      "name": "Voice AI",
+      "urlString": "voice-ai"
+    }
+  ],
+  "techStack": [
+    "Twilio",
+    "Node.js",
+    "Python",
+    "API",
+    "Voice AI",
+    "PostgreSQL",
+    "Retool",
+    "WebSocket",
+    "OpenAI",
+    "LLM",
+    "Llm agents"
+  ],
+  "optionalCategories": [
+    {
+      "name": "PostgreSQL",
+      "urlString": "postgresql"
+    },
+    {
+      "name": "Retool",
+      "urlString": "retool"
+    },
+    {
+      "name": "WebSocket",
+      "urlString": "websocket"
+    },
+    {
+      "name": "OpenAI",
+      "urlString": "openai"
+    },
+    {
+      "name": "LLM",
+      "urlString": "llm"
+    },
+    {
+      "name": "Llm agents",
+      "urlString": "llm-agents"
+    }
+  ],
+  "postedAt": "2026-12-03T19:57:53.000Z",
+  "scrapedAt": "2026-12-16T03:42:19.532Z"
+},
+{
+  "randomKey": "q3glsx4e84",
+  "title": "Senior AI Engineer (RAG, Backend Architecture & DevOps) - Fulltime - EMEA/LATAM",
+  "jobSource": "arc-vetted",
+  "url": "https://arc.dev/remote-jobs/details/senior-ai-engineer-rag-backend-architecture-devops-fulltime-emea-latam-q3glsx4e84",
+  "applyUrl": null,
+  "companyName": null,
+  "companyUrlString": null,
+  "companyLogoUrl": null,
+  "companyOfficialSiteUrl": null,
+  "companyLinkedinUrl": null,
+  "companyHeadquarters": null,
+  "companyRemoteLevel": null,
+  "companyIndustry": null,
+  "companyEmployeeSizeMin": null,
+  "companyEmployeeSizeMax": null,
+  "description": "#### About the role\nA leading private equity firm is building AI capabilities into its investment operations. It has a defined roadmap and needs a senior engineer to own the technical side of it. You’ll work directly with the firm’s AI lead and its deal teams. You’ll design, build, deploy and secure production AI systems. Some components are inherited from external consultants, including RAG components and a deck builder. The rest will be built from scratch.\n\nWe’re looking for a technical partner who shapes the architecture and makes sure the solutions are production-ready and trustworthy. This is not a “hands-only” implementer role.\n\n#### What you’ll do\n- Design and build RAG systems for internal use cases, including the ingestion, retrieval and evaluation layers\n- Build OCR and document-processing pipelines, with a focus on data accuracy and validation\n- Take over the consultant-built components, extend them and get them ready for production\n- Own deployment, CI/CD, security and monitoring on Azure (some Cloudflare)\n- Work with the deal teams to turn their needs into technical solutions, and join stakeholder conversations\n- Use AI coding tools (Claude Code) as part of your daily development workflow\n\n#### Must-haves\n- 5+ years of backend engineering experience, mainly in Python\n- Has built and deployed RAG systems in production and designed their architecture\n- Strong DevOps experience on Azure: infrastructure, CI/CD, security\n- Experience with OCR and document-processing pipelines\n- Takes ownership and communicates clearly with non-technical stakeholders\n\n#### Nice-to-haves\n- Agentic workflows and frameworks (LangChain, LangGraph, Langfuse, ReAct-style agents)\n- Data engineering or warehousing (Snowflake, Databricks)\n- Experience in financial services, private equity or other regulated environments\n\n#### Interview process\n- Interview with the AI lead\n- Second-opinion interview with an internal counterpart",
+  "descriptionText": "#### About the role\nA leading private equity firm is building AI capabilities into its investment operations. It has a defined roadmap and needs a senior engineer to own the technical side of it. You’ll work directly with the firm’s AI lead and its deal teams. You’ll design, build, deploy and secure production AI systems. Some components are inherited from external consultants, including RAG components and a deck builder. The rest will be built from scratch.\n\nWe’re looking for a technical partner who shapes the architecture and makes sure the solutions are production-ready and trustworthy. This is not a “hands-only” implementer role.\n\n#### What you’ll do\n- Design and build RAG systems for internal use cases, including the ingestion, retrieval and evaluation layers\n- Build OCR and document-processing pipelines, with a focus on data accuracy and validation\n- Take over the consultant-built components, extend them and get them ready for production\n- Own deployment, CI/CD, security and monitoring on Azure (some Cloudflare)\n- Work with the deal teams to turn their needs into technical solutions, and join stakeholder conversations\n- Use AI coding tools (Claude Code) as part of your daily development workflow\n\n#### Must-haves\n- 5+ years of backend engineering experience, mainly in Python\n- Has built and deployed RAG systems in production and designed their architecture\n- Strong DevOps experience on Azure: infrastructure, CI/CD, security\n- Experience with OCR and document-processing pipelines\n- Takes ownership and communicates clearly with non-technical stakeholders\n\n#### Nice-to-haves\n- Agentic workflows and frameworks (LangChain, LangGraph, Langfuse, ReAct-style agents)\n- Data engineering or warehousing (Snowflake, Databricks)\n- Experience in financial services, private equity or other regulated environments\n\n#### Interview process\n- Interview with the AI lead\n- Second-opinion interview with an internal counterpart",
+  "jobType": "contract",
+  "experienceLevels": [
+    "senior"
+  ],
+  "discipline": "back-end",
+  "requiredCountries": [
+    "RU",
+    "DK",
+    "SV",
+    "SN",
+    "SI",
+    "CZ",
+    "VE",
+    "BS",
+    "CL",
+    "QA",
+    "MZ",
+    "GE",
+    "EE",
+    "AT",
+    "TD",
+    "LI",
+    "CI",
+    "KW",
+    "AR",
+    "NI",
+    "MG",
+    "BR",
+    "RW",
+    "NA",
+    "PL",
+    "LR",
+    "BZ",
+    "MT",
+    "MC",
+    "BY",
+    "EH",
+    "GI",
+    "EG",
+    "MF",
+    "SA",
+    "SM",
+    "DE",
+    "TT",
+    "SK",
+    "SS",
+    "LT",
+    "JM",
+    "MU",
+    "CY",
+    "BB",
+    "SZ",
+    "HU",
+    "AG",
+    "FI",
+    "ST",
+    "RS",
+    "EC",
+    "AO",
+    "TG",
+    "MR",
+    "IE",
+    "JE",
+    "RE",
+    "DJ",
+    "UA",
+    "DO",
+    "ES",
+    "NO",
+    "BA",
+    "TN",
+    "TR",
+    "PS",
+    "BH",
+    "CU",
+    "MA",
+    "AL",
+    "SY",
+    "CO",
+    "BE",
+    "DZ",
+    "AN",
+    "VA",
+    "GF",
+    "AZ",
+    "GT",
+    "PE",
+    "PY",
+    "KE",
+    "YE",
+    "UG",
+    "LY",
+    "KZ",
+    "SL",
+    "UY",
+    "HN",
+    "AE",
+    "IR",
+    "IQ",
+    "CF",
+    "NL",
+    "GQ",
+    "NE",
+    "ME",
+    "GM",
+    "ZM",
+    "LS",
+    "ET",
+    "CD",
+    "SD",
+    "BL",
+    "KM",
+    "MQ",
+    "BW",
+    "SE",
+    "GH",
+    "CH",
+    "BF",
+    "LU",
+    "BO",
+    "ML",
+    "PR",
+    "FR",
+    "LV",
+    "MX",
+    "RO",
+    "GG",
+    "TZ",
+    "BI",
+    "SO",
+    "ZW",
+    "ER",
+    "FO",
+    "IM",
+    "GA",
+    "OM",
+    "AM",
+    "PA",
+    "LB",
+    "MD",
+    "HT",
+    "ZA",
+    "AD",
+    "PT",
+    "GN",
+    "UM",
+    "NG",
+    "IL",
+    "JO",
+    "IT",
+    "GB",
+    "BG",
+    "IS",
+    "GP",
+    "CR",
+    "HR",
+    "MK",
+    "GR",
+    "MW",
+    "BJ",
+    "CM",
+    "GW",
+    "CV"
+  ],
+  "requiredLocations": [
+    "Europe",
+    "EMEA",
+    "LATAM"
+  ],
+  "minAnnualSalary": null,
+  "maxAnnualSalary": null,
+  "minHourlyRate": 35,
+  "maxHourlyRate": 55,
+  "timezone": "London",
+  "overlapHours": null,
+  "usVisaRequired": null,
+  "availableHoursPerWeek": 40,
+  "estimatedWeeks": 12,
+  "numberOfOpenings": 1,
+  "categories": [
+    {
+      "name": "Python",
+      "urlString": "python"
+    },
+    {
+      "name": "DevOps",
+      "urlString": "devops"
+    },
+    {
+      "name": "RAG",
+      "urlString": "rag"
+    },
+    {
+      "name": "Azure",
+      "urlString": "azure"
+    }
+  ],
+  "techStack": [
+    "Python",
+    "DevOps",
+    "RAG",
+    "Azure",
+    "Software architecture",
+    "Snowflake",
+    "Databricks",
+    "FinTech",
+    "OCR"
+  ],
+  "optionalCategories": [
+    {
+      "name": "Software architecture",
+      "urlString": "software-architecture"
+    },
+    {
+      "name": "Snowflake",
+      "urlString": "snowflake"
+    },
+    {
+      "name": "Databricks",
+      "urlString": "databricks"
+    },
+    {
+      "name": "FinTech",
+      "urlString": "fintech"
+    },
+    {
+      "name": "OCR",
+      "urlString": "ocr"
+    }
+  ],
+  "postedAt": "2026-11-30T17:27:52.000Z",
+  "scrapedAt": "2026-12-16T03:42:19.935Z"
+},
+{
+  "randomKey": "q26od2eaef",
+  "title": "Senior Audio ML Engineer FT-WW",
+  "jobSource": "arc-vetted",
+  "url": "https://arc.dev/remote-jobs/details/senior-audio-ml-engineer-ft-ww-q26od2eaef",
+  "applyUrl": null,
+  "companyName": null,
+  "companyUrlString": null,
+  "companyLogoUrl": null,
+  "companyOfficialSiteUrl": null,
+  "companyLinkedinUrl": null,
+  "companyHeadquarters": null,
+  "companyRemoteLevel": null,
+  "companyIndustry": null,
+  "companyEmployeeSizeMin": null,
+  "companyEmployeeSizeMax": null,
+  "description": "# Senior Audio ML Engineer\n\n### Role Overview\n\nWe’re seeking a Senior Audio ML Engineer to develop and improve wake-word and acoustic event detection for an intelligent connected device. You’ll build reliable, efficient streaming audio models that run on-device in real-world indoor environments, enabling privacy-preserving ambient sensing and natural user interaction.\n\n### Responsibilities\n\n- Review and improve existing wake-word architectures and streaming pipelines to reduce false accepts and false rejects.\n- Design compact models for non-speech sound detection, define acoustic event categories, and build suitable training and evaluation datasets.\n- Create reproducible training pipelines using synthetic and real-world recordings, challenging negative examples, and audio augmentation techniques such as noise mixing, room impulse responses, and signal transformations.\n- Identify gaps in existing datasets and determine where additional real-world recordings are needed.\n- Evaluate wake-word and acoustic event detection performance using metrics such as FRR, FA/hr, F1, PSDS, and latency.\n- Optimize causal streaming inference for on-device latency, memory, and CPU utilization, and prepare models and calibration data for INT8 quantization.\n- Ensure consistency between training and deployment environments and validate on-device model performance under realistic acoustic conditions.\n- Integrate model updates through reviewed Git and CI workflows, maintain separation between training, validation, and test datasets, and document experiments, configurations, performance measurements, and deployment results.\n- Assess existing models, datasets, evaluation pipelines, and device performance. Establish an initial acoustic event taxonomy and baseline model, delivering reproducible workflows, model artifacts, deployment instructions, and evaluation results.\n\n### Required Skills\n\n- At least 5 years of professional experience applying machine learning to audio or speech processing.\n- Experience shipping wake-word, keyword-spotting, or sound event detection models to embedded or mobile devices.\n- Strong Python and PyTorch skills, including experience designing efficient streaming audio models and causal architectures.\n- Strong understanding of audio signal processing, including log-mel features, FFT/DFT, sample rates, and preprocessing.\n- Experience with noise augmentation, far-field audio, and real-world acoustic conditions.\n- Experience optimizing and deploying models with ONNX Runtime.\n- Understanding of evaluation metrics such as FRR, FA/hr, DET curves, and event-level detection metrics.\n- Familiarity with audio datasets such as AudioSet, DCASE, ESC-50, or FSD50K.\n- Experience with cloud-based ML training environments, Git, and CI pipelines.\n- Strong debugging, analytical, and technical documentation skills.\n- Ability to work independently and collaborate effectively with a remote engineering team.\n\n### Nice to Have\n\n- Experience with model quantization for embedded devices.\n- Experience using text-to-speech (TTS) or voice-cloning systems to generate synthetic training data.\n- Familiarity with NVIDIA NeMo, torchaudio, or similar audio ML frameworks.\n- Knowledge of pretrained audio architectures such as PANNs, BEATs, or AST.\n- Experience with speech enhancement, denoising, or microphone signal processing.\n- Experience evaluating model performance across accents, genders, and speaking styles.\n- Experience developing audio AI for connected devices, consumer electronics, healthcare, or ambient-sensing applications.",
+  "descriptionText": "# Senior Audio ML Engineer\n\n### Role Overview\n\nWe’re seeking a Senior Audio ML Engineer to develop and improve wake-word and acoustic event detection for an intelligent connected device. You’ll build reliable, efficient streaming audio models that run on-device in real-world indoor environments, enabling privacy-preserving ambient sensing and natural user interaction.\n\n### Responsibilities\n\n- Review and improve existing wake-word architectures and streaming pipelines to reduce false accepts and false rejects.\n- Design compact models for non-speech sound detection, define acoustic event categories, and build suitable training and evaluation datasets.\n- Create reproducible training pipelines using synthetic and real-world recordings, challenging negative examples, and audio augmentation techniques such as noise mixing, room impulse responses, and signal transformations.\n- Identify gaps in existing datasets and determine where additional real-world recordings are needed.\n- Evaluate wake-word and acoustic event detection performance using metrics such as FRR, FA/hr, F1, PSDS, and latency.\n- Optimize causal streaming inference for on-device latency, memory, and CPU utilization, and prepare models and calibration data for INT8 quantization.\n- Ensure consistency between training and deployment environments and validate on-device model performance under realistic acoustic conditions.\n- Integrate model updates through reviewed Git and CI workflows, maintain separation between training, validation, and test datasets, and document experiments, configurations, performance measurements, and deployment results.\n- Assess existing models, datasets, evaluation pipelines, and device performance. Establish an initial acoustic event taxonomy and baseline model, delivering reproducible workflows, model artifacts, deployment instructions, and evaluation results.\n\n### Required Skills\n\n- At least 5 years of professional experience applying machine learning to audio or speech processing.\n- Experience shipping wake-word, keyword-spotting, or sound event detection models to embedded or mobile devices.\n- Strong Python and PyTorch skills, including experience designing efficient streaming audio models and causal architectures.\n- Strong understanding of audio signal processing, including log-mel features, FFT/DFT, sample rates, and preprocessing.\n- Experience with noise augmentation, far-field audio, and real-world acoustic conditions.\n- Experience optimizing and deploying models with ONNX Runtime.\n- Understanding of evaluation metrics such as FRR, FA/hr, DET curves, and event-level detection metrics.\n- Familiarity with audio datasets such as AudioSet, DCASE, ESC-50, or FSD50K.\n- Experience with cloud-based ML training environments, Git, and CI pipelines.\n- Strong debugging, analytical, and technical documentation skills.\n- Ability to work independently and collaborate effectively with a remote engineering team.\n\n### Nice to Have\n\n- Experience with model quantization for embedded devices.\n- Experience using text-to-speech (TTS) or voice-cloning systems to generate synthetic training data.\n- Familiarity with NVIDIA NeMo, torchaudio, or similar audio ML frameworks.\n- Knowledge of pretrained audio architectures such as PANNs, BEATs, or AST.\n- Experience with speech enhancement, denoising, or microphone signal processing.\n- Experience evaluating model performance across accents, genders, and speaking styles.\n- Experience developing audio AI for connected devices, consumer electronics, healthcare, or ambient-sensing applications.",
+  "jobType": "contract",
+  "experienceLevels": [
+    "senior"
+  ],
+  "discipline": "full-stack",
+  "requiredCountries": [],
+  "requiredLocations": [
+    "worldwide"
+  ],
+  "minAnnualSalary": null,
+  "maxAnnualSalary": null,
+  "minHourlyRate": 45,
+  "maxHourlyRate": 60,
+  "timezone": null,
+  "overlapHours": null,
+  "usVisaRequired": null,
+  "availableHoursPerWeek": 40,
+  "estimatedWeeks": 12,
+  "numberOfOpenings": 1,
+  "categories": [
+    {
+      "name": "Python",
+      "urlString": "python"
+    },
+    {
+      "name": "Keyword Research",
+      "urlString": "keyword-research"
+    },
+    {
+      "name": "Speech Technology",
+      "urlString": "speech-technology"
+    },
+    {
+      "name": "PyTorch",
+      "urlString": "pytorch"
+    },
+    {
+      "name": "ONNX",
+      "urlString": "onnx"
+    },
+    {
+      "name": "Audio Design",
+      "urlString": "audio-design"
+    }
+  ],
+  "techStack": [
+    "Python",
+    "Keyword Research",
+    "Speech Technology",
+    "PyTorch",
+    "ONNX",
+    "Audio Design"
+  ],
+  "optionalCategories": [],
+  "postedAt": "2026-11-25T15:25:19.000Z",
+  "scrapedAt": "2026-12-16T03:42:17.892Z"
+}]
