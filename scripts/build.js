@@ -173,6 +173,6 @@ const html = `<!DOCTYPE html>
 </body>
 </html>
 `;
-fs.mkdirSync(path.join(ROOT, "site"), { recursive: true });
-fs.writeFileSync(path.join(ROOT, "site", "index.html"), html);
-console.log("site/index.html:", fs.statSync(path.join(ROOT, "site", "index.html")).size, "bytes");
+
+fs.writeFileSync(path.join(ROOT, "index.html"), html);
+console.log("site/index.html:", fs.statSync(path.join(ROOT, "index.html")).size, "bytes");
